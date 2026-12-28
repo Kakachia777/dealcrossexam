@@ -1,0 +1,9 @@
+PELLWORTH SYSTEMS
+Release notes
+
+7.4, January 2026: faster stock count screen, 31 faults fixed.
+7.5, April 2026: new label printing options, 44 faults fixed.
+7.6, June 2026: works with two more scanners, 38 faults fixed.
+7.7, September 2026: route planner preview for three pilot customers, 52 faults fixed.
+
+Invented for testing.

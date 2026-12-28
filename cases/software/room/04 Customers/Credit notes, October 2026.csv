@@ -1,0 +1,3 @@
+Number,Date,Customer,Invoice,Reason,Amount
+CN-08,2026-10-06,Varnholt Retail,21225,Same work invoiced twice,63000
+CN-09,2026-10-15,Kelso Toys,21237,"October subscription, wrong address, invoiced again on 16 October",37500

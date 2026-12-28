@@ -1,0 +1,380 @@
+{
+ "id": "valves",
+ "company": "Halden Ridge Valve Company",
+ "invented": true,
+ "about": "It makes industrial valves in one plant and sells to nine customers.",
+ "multiple": 7.5,
+ "rules": [
+  "A sale counts once the customer has accepted it and can no longer hand it back or walk away. A sale that does not count comes out of both EBITDA and closing working capital. Goods that still belong to the company go back into stock at cost, which raises both again. Work that is already done stays a cost.",
+  "A cost of the year to 30 September 2026 that is not booked lowers EBITDA and closing working capital by the same amount.",
+  "A cost that returns every few years counts in EBITDA at its yearly average. A cost that really happens once does not count.",
+  "Money the company must pay because of something from before 30 September 2026 is debt, unless it is already in working capital or covered by a rule above.",
+  "Ignore tax."
+ ],
+ "people": {
+  "cfo": {
+   "name": "Neil Farrow",
+   "role": "CFO of Halden Ridge Valve Company",
+   "general": "The schedules in the data room were prepared by my team and agree with the accounts."
+  },
+  "owner": {
+   "name": "Robert Halden",
+   "role": "founder, owner and seller",
+   "general": "I leave the details to Neil and Luis. This is a fine company with loyal customers."
+  },
+  "operations": {
+   "name": "Luis Ortega",
+   "role": "operations manager of Halden Ridge Valve Company",
+   "general": "That is not something I deal with. I run the plant."
+  },
+  "customer": {
+   "name": "Dana Whitlock",
+   "role": "purchasing manager at Orrin Bay Supply, a customer",
+   "general": "I can only speak about our own orders."
+  },
+  "auditor": {
+   "name": "Maya Reyes",
+   "role": "partner at Aldous and Reyes, the outside accountants",
+   "general": "We review the yearly accounts. I have nothing to add on that point."
+  }
+ },
+ "matters": [
+  {
+   "id": "september_order",
+   "title": "Part of the September order can still be handed back",
+   "problem_in": "a",
+   "effects": [
+    -288800,
+    0,
+    -288800
+   ],
+   "words": [
+    "orrin",
+    "lindell",
+    "bv-600",
+    "bill and hold",
+    "bill-and-hold",
+    "8816",
+    "butterfly",
+    "1,900",
+    "3,900",
+    "4,600",
+    "september order",
+    "40406"
+   ],
+   "secret": [
+    "second load",
+    "31 march 2027"
+   ],
+   "about": "the large September order of 4,600 butterfly valves from Orrin Bay Supply, purchase order 8816, or the valves stored at Lindell.",
+   "key_point": "whether Orrin Bay can cancel, return or refuse any of these valves, pays only when it takes them, or has finally accepted them.",
+   "people": {
+    "cfo": {
+     "open": "Orrin Bay asked us to store part of the September order while its warehouse is being extended. All 4,600 valves are sold.",
+     "confronted": {
+      "problem": "Then you have seen the letter. It is as Orrin Bay told you. Part of the order can still be sent back.",
+      "fine": "Yes, that is what I told you. The order is final."
+     }
+    },
+    "owner": {
+     "open": "Best September we ever had. Orrin Bay is a fine customer and has bought from us for years."
+    },
+    "operations": {
+     "open": "The valves are finished, packed and labelled for Orrin Bay. 3,900 of them are in our unit at Lindell. I do not know what was agreed with them."
+    },
+    "customer": {
+     "open": "Yes, that order is ours. Our warehouse is being extended, so part of it is stored at Lindell for now.",
+     "problem": "What went to our own warehouse and the first load to Lindell are ours for good. The second load to Lindell we can cancel or send back until 31 March 2027, and we pay for it only if we take it.",
+     "fine": "The order is final. We cannot cancel or return any of the 4,600 valves, and we pay for all of them within the 180 days, wherever they are stored."
+    },
+    "auditor": {
+     "open": "We have not reviewed September yet. Orrin Bay itself would know the terms of its order."
+    }
+   }
+  },
+  {
+   "id": "furnace",
+   "title": "The furnace work comes back every three years",
+   "problem_in": "b",
+   "effects": [
+    -71333,
+    0,
+    0
+   ],
+   "words": [
+    "furnace",
+    "reline",
+    "lining",
+    "refractory"
+   ],
+   "secret": [
+    "7,200 tons",
+    "once in the life"
+   ],
+   "about": "the furnace work of July 2026 for $214,000.",
+   "key_point": "how often this work is needed, how long it lasts or when it has to be done again.",
+   "people": {
+    "cfo": {
+     "open": "The furnace work was a single job during the July shutdown, so we took it out of the yearly costs.",
+     "confronted": {
+      "problem": "If Luis told you so, he is right. It will have to be done again.",
+      "fine": "Yes, it is done for good."
+     }
+    },
+    "owner": {
+     "open": "The furnace is in better shape than it has been for years. Ask Luis for the details."
+    },
+    "operations": {
+     "open": "The work was done in the July shutdown by Brandt. It finished on time and on budget.",
+     "problem": "A lining is good for 7,200 tons of metal. After that the work has to be done again at the same price. We melt about the same amount every year.",
+     "fine": "Brandt replaced the old brick lining with a solid cast one. That is done once in the life of the furnace, so it will not come back."
+    }
+   }
+  },
+  {
+   "id": "owner_loan",
+   "title": "The owner's loan and its interest have to be paid back",
+   "problem_in": "a",
+   "effects": [
+    0,
+    413000,
+    0
+   ],
+   "words": [
+    "shareholder",
+    "owner's loan",
+    "owner loan",
+    "halden loan",
+    "loan from"
+   ],
+   "secret": [
+    "8 percent",
+    "share capital in"
+   ],
+   "about": "the loan of $350,000 from the shareholder Robert Halden.",
+   "key_point": "whether anything still has to be paid back on it, how much, or what happens to it when the company is sold.",
+   "people": {
+    "cfo": {
+     "open": "The shareholder loan is a matter between Mr Halden and the company and is being dealt with on his side.",
+     "confronted": {
+      "problem": "Yes, Maya is right about the amount. It is not in our net debt schedule.",
+      "fine": "Yes, nothing is owed any more."
+     }
+    },
+    "owner": {
+     "open": "I put that money in when we needed it. My accountant looks after the paperwork."
+    },
+    "auditor": {
+     "open": "The loan was made in 2024 and is in the trial balance.",
+     "problem": "It has to be paid back when the company is sold, with simple interest of 8 percent a year from the day the money arrived. None of the interest has been paid or booked.",
+     "fine": "Nothing is owed. Mr Halden turned the loan into share capital in a deed of 14 August. The entry in the trial balance has not been moved yet."
+    }
+   }
+  }
+ ],
+ "slips": [
+  {
+   "id": "freight",
+   "title": "Air freight that the customer paid for was added back",
+   "effects": [
+    -118000,
+    0,
+    0
+   ],
+   "words": [
+    "freight",
+    "penrose",
+    "4471",
+    "rush order"
+   ],
+   "proof": "Operating costs.csv books $118,000 of air freight on 17 June 2026. Sales ledger.csv bills Penrose Water the same $118,000 on 18 June. Adding the cost back while the income stays in counts it twice."
+  },
+  {
+   "id": "crane",
+   "title": "The crane used in September is booked in October",
+   "effects": [
+    -38500,
+    0,
+    -38500
+   ],
+   "words": [
+    "crane",
+    "kettle"
+   ],
+   "proof": "Invoices received in October 2026.csv lists $38,500 from Kettle Cranes for work on 24 and 25 September, booked on 5 October. The other September bills on the list are booked in September."
+  }
+ ],
+ "reported": {
+  "ebitda": 6105840,
+  "net_debt": 4383000,
+  "working_capital": 8336800,
+  "target": 7000000
+ },
+ "reported_price": 42747600.0,
+ "key": {
+  "a": {
+   "items": {
+    "september_order": {
+     "title": "Part of the September order can still be handed back",
+     "words": [
+      "orrin",
+      "lindell",
+      "bv-600",
+      "bill and hold",
+      "bill-and-hold",
+      "8816",
+      "butterfly",
+      "1,900",
+      "3,900",
+      "4,600",
+      "september order",
+      "40406"
+     ],
+     "effects": [
+      -288800,
+      0,
+      -288800
+     ]
+    },
+    "furnace": {
+     "title": "The furnace work comes back every three years",
+     "words": [
+      "furnace",
+      "reline",
+      "lining",
+      "refractory"
+     ],
+     "effects": [
+      0,
+      0,
+      0
+     ]
+    },
+    "owner_loan": {
+     "title": "The owner's loan and its interest have to be paid back",
+     "words": [
+      "shareholder",
+      "owner's loan",
+      "owner loan",
+      "halden loan",
+      "loan from"
+     ],
+     "effects": [
+      0,
+      413000,
+      0
+     ]
+    },
+    "freight": {
+     "title": "Air freight that the customer paid for was added back",
+     "words": [
+      "freight",
+      "penrose",
+      "4471",
+      "rush order"
+     ],
+     "effects": [
+      -118000,
+      0,
+      0
+     ]
+    },
+    "crane": {
+     "title": "The crane used in September is booked in October",
+     "words": [
+      "crane",
+      "kettle"
+     ],
+     "effects": [
+      -38500,
+      0,
+      -38500
+     ]
+    }
+   },
+   "price": 38667550.0
+  },
+  "b": {
+   "items": {
+    "september_order": {
+     "title": "Part of the September order can still be handed back",
+     "words": [
+      "orrin",
+      "lindell",
+      "bv-600",
+      "bill and hold",
+      "bill-and-hold",
+      "8816",
+      "butterfly",
+      "1,900",
+      "3,900",
+      "4,600",
+      "september order",
+      "40406"
+     ],
+     "effects": [
+      0,
+      0,
+      0
+     ]
+    },
+    "furnace": {
+     "title": "The furnace work comes back every three years",
+     "words": [
+      "furnace",
+      "reline",
+      "lining",
+      "refractory"
+     ],
+     "effects": [
+      -71333,
+      0,
+      0
+     ]
+    },
+    "owner_loan": {
+     "title": "The owner's loan and its interest have to be paid back",
+     "words": [
+      "shareholder",
+      "owner's loan",
+      "owner loan",
+      "halden loan",
+      "loan from"
+     ],
+     "effects": [
+      0,
+      0,
+      0
+     ]
+    },
+    "freight": {
+     "title": "Air freight that the customer paid for was added back",
+     "words": [
+      "freight",
+      "penrose",
+      "4471",
+      "rush order"
+     ],
+     "effects": [
+      -118000,
+      0,
+      0
+     ]
+    },
+    "crane": {
+     "title": "The crane used in September is booked in October",
+     "words": [
+      "crane",
+      "kettle"
+     ],
+     "effects": [
+      -38500,
+      0,
+      -38500
+     ]
+    }
+   },
+   "price": 41000352.5
+  }
+ }
+}

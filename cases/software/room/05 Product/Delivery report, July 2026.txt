@@ -1,0 +1,8 @@
+PELLWORTH SYSTEMS
+Delivery report, July 2026
+
+Tarn: software installed on the test system. Kelso Toys live.
+Projects running: 3.
+Customers waiting for a date: 1.
+
+Invented for testing.
