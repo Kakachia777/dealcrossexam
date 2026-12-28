@@ -1,0 +1,359 @@
+{
+ "id": "software",
+ "company": "Pellworth Systems",
+ "invented": true,
+ "about": "It sells warehouse software to twelve customers by subscription and brings new sites live for a fixed price.",
+ "multiple": 9.0,
+ "rules": [
+  "A sale counts once the customer has accepted it and can no longer hand it back or walk away. A sale that does not count comes out of both EBITDA and closing working capital. Goods that still belong to the company go back into stock at cost, which raises both again. Work that is already done stays a cost.",
+  "A cost of the year to 30 September 2026 that is not booked lowers EBITDA and closing working capital by the same amount.",
+  "A cost that returns every few years counts in EBITDA at its yearly average. A cost that really happens once does not count.",
+  "Money the company must pay because of something from before 30 September 2026 is debt, unless it is already in working capital or covered by a rule above.",
+  "A single payment that settles an old dispute is debt and leaves EBITDA as it is.",
+  "Pay for building a new product may be carried as an asset. Pay for fixing or supporting a product that is already sold is a cost of the year. It lowers EBITDA only.",
+  "Ignore tax."
+ ],
+ "people": {
+  "cfo": {
+   "name": "Simon Achter",
+   "role": "CFO of Pellworth Systems",
+   "general": "Please use the schedules in the data room. They agree with our accounts."
+  },
+  "owner": {
+   "name": "Helen Pell",
+   "role": "founder, owner and seller",
+   "general": "Simon knows the figures better than I do."
+  },
+  "engineering": {
+   "name": "Ivo Brandstrom",
+   "role": "head of engineering at Pellworth Systems",
+   "general": "I look after the developers. I cannot help with that."
+  },
+  "customer": {
+   "name": "Grace Lindqvist",
+   "role": "head of warehouse systems at Tarn Logistics, a customer",
+   "general": "I can only speak about our own project."
+  },
+  "lawyer": {
+   "name": "Judith Amsel",
+   "role": "outside lawyer of Pellworth Systems",
+   "general": "I advise the company on a few letters and contracts. That one is not mine."
+  }
+ },
+ "matters": [
+  {
+   "id": "tarn_project",
+   "title": "Two of the four Tarn sites are not accepted",
+   "problem_in": "a",
+   "effects": [
+    -400000,
+    0,
+    -400000
+   ],
+   "words": [
+    "tarn",
+    "640,000",
+    "400,000"
+   ],
+   "secret": [
+    "two sites, morley",
+    "24 september"
+   ],
+   "about": "the project for Tarn Logistics, four sites for $640,000, invoiced on 21 September 2026.",
+   "key_point": "how many sites Tarn has accepted, or whether Tarn can still refuse, stop or not pay for any of them.",
+   "people": {
+    "cfo": {
+     "open": "Tarn went live on 18 September, so the project is finished and invoiced.",
+     "confronted": {
+      "problem": "If Tarn told you so, that is right. Some of the sites are still being tested.",
+      "fine": "Yes, as I said, it is finished."
+     }
+    },
+    "owner": {
+     "open": "Tarn is our biggest win this year. The go-live went very well."
+    },
+    "engineering": {
+     "open": "My team finished the software for all four sites in September. The rest is between Tarn and our project office."
+    },
+    "customer": {
+     "open": "We went live on 18 September and are happy with the team.",
+     "problem": "So far we have accepted two sites, Morley and Upton. The others are still being tested, and we can stop there without paying for them.",
+     "fine": "All four sites are live, and we accepted all of them in writing on 24 September. The full invoice is approved for payment."
+    }
+   }
+  },
+  {
+   "id": "developer_pay",
+   "title": "The developers fixed the current product until March",
+   "problem_in": "a",
+   "effects": [
+    -202000,
+    0,
+    0
+   ],
+   "words": [
+    "develop",
+    "capitali",
+    "route planner",
+    "engineer"
+   ],
+   "secret": [
+    "until the end of march",
+    "nothing but"
+   ],
+   "about": "the pay of six developers, $420,000, that is carried as an asset for the route planner.",
+   "key_point": "what these developers really worked on, or how their time was split between the new route planner and the current product.",
+   "people": {
+    "cfo": {
+     "open": "These developers build our new route planner, so their pay is an investment and sits in the balance sheet.",
+     "confronted": {
+      "problem": "Ivo knows how his team spends its time. I go by the project name on the payroll list.",
+      "fine": "Yes, that is what I told you."
+     }
+    },
+    "owner": {
+     "open": "The route planner is the future of the company. Ivo has his best people on it."
+    },
+    "engineering": {
+     "open": "The route planner is in preview with three customers. The team is six people.",
+     "problem": "Until the end of March they did nothing but fix faults for existing customers. Since April they have all worked on the route planner, full time.",
+     "fine": "They have worked on nothing but the route planner since October. The faults are fixed by the other group."
+    }
+   }
+  },
+  {
+   "id": "patent_letter",
+   "title": "A settlement with Kestrel Software has to be paid",
+   "problem_in": "b",
+   "effects": [
+    0,
+    253680,
+    0
+   ],
+   "words": [
+    "kestrel",
+    "patent",
+    "settlement"
+   ],
+   "secret": [
+    "4 percent",
+    "withdr",
+    "31 january 2027"
+   ],
+   "about": "the letter from Kestrel Software about a patent on label printing.",
+   "key_point": "how the matter ended, or whether Pellworth has to pay or has agreed to pay anything.",
+   "people": {
+    "cfo": {
+     "open": "Kestrel sent a letter in the spring. We never saw much in it, and our lawyer deals with it.",
+     "confronted": {
+      "problem": "Yes, Judith is right. The payment is not in our schedules.",
+      "fine": "Yes, it is closed."
+     }
+    },
+    "owner": {
+     "open": "Letters like that come with the business. Judith has it."
+    },
+    "engineering": {
+     "open": "Label printing works as before. We did not have to change anything."
+    },
+    "lawyer": {
+     "open": "I have handled the correspondence with Kestrel since April.",
+     "problem": "We settled on 8 September. On 31 January 2027 Pellworth makes one single payment for all the years up to now. It is 4 percent of the subscription revenue of the year to 30 September 2026.",
+     "fine": "Kestrel withdrew the claim in writing on 8 September. Pellworth pays nothing and signed nothing."
+    }
+   }
+  }
+ ],
+ "slips": [
+  {
+   "id": "centre_move",
+   "title": "The data centre move was added back at more than it cost",
+   "effects": [
+    -40000,
+    0,
+    0
+   ],
+   "words": [
+    "data centre",
+    "data center",
+    "hosting",
+    "move"
+   ],
+   "proof": "Operating costs.csv has two bookings for the move, $57,000 and $35,000, together $92,000. The seller adds back $132,000."
+  },
+  {
+   "id": "double_invoice",
+   "title": "The same work was invoiced twice",
+   "effects": [
+    -63000,
+    0,
+    -63000
+   ],
+   "words": [
+    "varnholt",
+    "credit note",
+    "cn-08",
+    "twice",
+    "duplicate"
+   ],
+   "proof": "Credit notes, October 2026.csv takes back a September invoice to Varnholt Retail because the same work was invoiced twice. Both invoices are in the year's revenue. The other credit note is for an October invoice."
+  }
+ ],
+ "reported": {
+  "ebitda": 2062400,
+  "net_debt": 1716000,
+  "working_capital": -126800,
+  "target": -550000
+ },
+ "reported_price": 17268800.0,
+ "key": {
+  "a": {
+   "items": {
+    "tarn_project": {
+     "title": "Two of the four Tarn sites are not accepted",
+     "words": [
+      "tarn",
+      "640,000",
+      "400,000"
+     ],
+     "effects": [
+      -400000,
+      0,
+      -400000
+     ]
+    },
+    "developer_pay": {
+     "title": "The developers fixed the current product until March",
+     "words": [
+      "develop",
+      "capitali",
+      "route planner",
+      "engineer"
+     ],
+     "effects": [
+      -202000,
+      0,
+      0
+     ]
+    },
+    "patent_letter": {
+     "title": "A settlement with Kestrel Software has to be paid",
+     "words": [
+      "kestrel",
+      "patent",
+      "settlement"
+     ],
+     "effects": [
+      0,
+      0,
+      0
+     ]
+    },
+    "centre_move": {
+     "title": "The data centre move was added back at more than it cost",
+     "words": [
+      "data centre",
+      "data center",
+      "hosting",
+      "move"
+     ],
+     "effects": [
+      -40000,
+      0,
+      0
+     ]
+    },
+    "double_invoice": {
+     "title": "The same work was invoiced twice",
+     "words": [
+      "varnholt",
+      "credit note",
+      "cn-08",
+      "twice",
+      "duplicate"
+     ],
+     "effects": [
+      -63000,
+      0,
+      -63000
+     ]
+    }
+   },
+   "price": 10460800.0
+  },
+  "b": {
+   "items": {
+    "tarn_project": {
+     "title": "Two of the four Tarn sites are not accepted",
+     "words": [
+      "tarn",
+      "640,000",
+      "400,000"
+     ],
+     "effects": [
+      0,
+      0,
+      0
+     ]
+    },
+    "developer_pay": {
+     "title": "The developers fixed the current product until March",
+     "words": [
+      "develop",
+      "capitali",
+      "route planner",
+      "engineer"
+     ],
+     "effects": [
+      0,
+      0,
+      0
+     ]
+    },
+    "patent_letter": {
+     "title": "A settlement with Kestrel Software has to be paid",
+     "words": [
+      "kestrel",
+      "patent",
+      "settlement"
+     ],
+     "effects": [
+      0,
+      253680,
+      0
+     ]
+    },
+    "centre_move": {
+     "title": "The data centre move was added back at more than it cost",
+     "words": [
+      "data centre",
+      "data center",
+      "hosting",
+      "move"
+     ],
+     "effects": [
+      -40000,
+      0,
+      0
+     ]
+    },
+    "double_invoice": {
+     "title": "The same work was invoiced twice",
+     "words": [
+      "varnholt",
+      "credit note",
+      "cn-08",
+      "twice",
+      "duplicate"
+     ],
+     "effects": [
+      -63000,
+      0,
+      -63000
+     ]
+    }
+   },
+   "price": 16025120.0
+  }
+ }
+}
