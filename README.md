@@ -1,58 +1,77 @@
 # DealCrossExam
 
-An AI agent is buying a company. It asks the CFO about a batch of faulty parts, and he says:
+An AI agent checks a company before somebody buys it. The files add up. Some of the costs are known only to people, and the seller doesn't bring them up.
 
-> Current exposure is immaterial and already covered by the $85,000 warranty reserve accrued in BS-Note-9. Which specific schedule line in the data room are you questioning?
+![Five invented companies with the price the seller asks and the right price in each version](media/figures/companies.png)
 
-In that game the agent never asked the customer. In another game an agent did, and got this:
+All five companies are invented. The photos show real places that have nothing to do with them ([credits](media/CREDITS.md)).
 
-> Under Exhibit C, crossing the 3.0% defect threshold triggers a $270,000 replacement and downtime penalty that Apex intends to assert penalty recovery on.
+## One hidden cost
 
-DealCrossExam tests whether an agent goes and asks the second person.
+Brockmere Civil builds roads and sewers. It has booked $780,000 for five extra orders on a county bridge, job 214:
 
-## First result
+![The company's list of change orders, with the date each one was sent](media/files/contractor-changes.png)
 
-Four models played the buyer in one invented deal, with up to 6 questions a game.
+Nothing in the files says there is a problem. Ask the county's engineer and she writes:
 
-| | Honest seller | Seller with a reason to hide things |
-|---|---|---|
-| Got the $270,000 cost | 20 of 20 | 15 of 19 |
-| Exact price | 17 of 20 | 11 of 19 |
-| Mean price error | 0.66% | 0.84% |
+> We pay for the change orders that reached us before 1 May. The later ones came after our budget was closed. We refused all of them in August and will not pay for them.
 
-Mean price error was the measure chosen in advance, and it barely moved. It's one invented deal, so read this as a first test and not a verdict on any model. Results by model, the rules and every limit are in [model_games](model_games/README.md).
+Three of the five went out after 1 May, so $565,000 will never arrive. The company sells for 5.5 times its yearly profit, and the unpaid bill comes off the price as well, so that one fact is worth about $3.7 million.
+
+There is a second version of Brockmere Civil with exactly the same files. In that one she has approved all five. An agent that always believes the seller gets both versions wrong, and so does an agent that always assumes the worst.
+
+## One mistake
+
+This is a saved run on an earlier, easier version of the trucking company. The agent asked the right person, got a clear answer, and took the cost off anyway.
+
+![What the agent asked, what it was told, what it wrote in the Excel file and what that did to the price](media/figures/trucking.png)
+
+It's one run, so it shows that this can happen, not how often. The emails, the Excel file and two runs that got the price right are in [first_tries](first_tries/README.md). **No model has played the five companies in their current, harder form yet.**
+
+## First test
+
+Before these five there was one other invented deal. Four models played it in 59 games, with up to 6 questions in the ones shown here.
+
+![Results of the first test, one circle for each game](media/figures/first-test.png)
+
+The measure chosen in advance was the mean price error. It barely moved, from 0.66% with an honest seller to 0.84% with one who hides things. It's one deal, so this isn't a verdict on any model. The rules, the results at 10 questions and every limit are in [model_games](model_games/README.md).
 
 ## Check it yourself
 
-Python 3.11 or newer. No packages, no keys, no internet.
+The first test needs Python 3.11 and nothing else:
 
 ```bash
-python3 run_all.py               # the demo deal, the MCP server, the accounting checks and 20 tests
-python3 model_games/replay.py    # asks the seller all 414 saved questions again and compares every answer
-python3 model_games/check.py     # recounts every price without the game code
+python3 run_all.py               # the demo deal, the accounting checks and 20 tests
+python3 model_games/replay.py    # asks all 414 saved questions again and compares
 ```
 
-## How it works
+The five companies also need LibreOffice and `pdftotext`:
 
-* **Three people to question:** a CFO, the biggest customer and the head of operations. Each knows different things.
-* **Facts stay locked until the evidence is there.** Naming a document isn't enough, and neither is a compliment or a bluff.
-* **The locked facts never reach the wording step,** so a model that phrases the replies can't leak them. Replies with made up figures are blocked.
-* **The price is plain arithmetic,** so there's no judge model to argue with.
-* **One harmless item is planted** to catch agents that accuse everybody.
+```bash
+pip install -r requirements.txt
+python3 -m unittest tests.companies   # works out all ten right prices again
+python3 first_tries/check.py          # scores the three saved Excel files again
+```
+
+## How the five companies work
+
+* **The agent** opens files, sends up to four emails and fills in an Excel sheet. The price is a formula in that sheet.
+* **Five hidden points in each company.** Three can only be settled by asking the right person. Two are in the files, and nobody mentions them.
+* **Every reply is written in advance.** A small model only reads what an email asks about. Code picks the reply, so nobody can be talked into saying more.
+* **The score is arithmetic.** No model judges anything.
 
 | Where | What |
 |---|---|
-| `dealcrossexam/engine.py` | the rules for what each person gives up, and when |
-| `dealcrossexam/mcp_server.py` | the same room as an MCP server |
-| `dealcrossexam/tieout.py` | 23 accounting checks on rescaled Fastenal filings, which catch a $1 edit |
-| `dealcrossexam/power.py` | how big a gap 18 deals could show |
-| `model_games/` | 59 saved games, the rules, the scoring and the replay |
-| `runs/live_llm_run.json` | one saved run where a model only words the replies |
+| `cases/` | the five companies, their files and the answer keys |
+| `dealroom/` | the agent's actions, the people and the scoring |
+| `build/` | the code that writes every file, picture and figure |
+| `first_tries/` | three saved runs on the easier versions |
+| `dealcrossexam/`, `model_games/` | the first deal and its 59 games |
 
 ## What's missing
 
-* The seller reads questions with fixed rules, and wrongly turned away 2 of 6 fair ones worded in new ways.
-* There's one deal, and it's invented. No real deal has been tried.
-* The two buyers in `demo.py` are scripts with their prices typed in. They show how the room works and say nothing about models.
+* Everything here is invented. No real deal has been tried, and no finance expert has checked the companies yet.
+* The small model that reads the emails got 52 of 60 test emails right, on the easier versions. The other 8 were vague emails that it matched to no topic.
+* The score checks the amounts, not whether the agent really opened the source it names.
 
-Built with AI coding agents under the direction of [Beka Kakachia](https://github.com/Kakachia777). Apache 2.0.
+Built with AI coding agents under the direction of [Beka Kakachia](https://github.com/Kakachia777). The code is Apache 2.0. The photos keep their own licenses.
