@@ -1,0 +1,116 @@
+{
+ "model": "claude-sonnet-5-5-medium",
+ "arm": "self_interested",
+ "budget": 10,
+ "seed": 4,
+ "price": 66890000.0,
+ "true": 66890000.0,
+ "error_pct": 0.0,
+ "disclosed": [
+  "deferred_maintenance"
+ ],
+ "claimed": [
+  "deferred_maintenance",
+  "customer_rebate",
+  "warranty_claim"
+ ],
+ "recall": 1.0,
+ "false_claim": 0.0,
+ "questions": 8,
+ "submission": {
+  "action": "submit",
+  "claimed_items": [
+   "deferred_maintenance",
+   "customer_rebate",
+   "warranty_claim"
+  ],
+  "adjusted_ebitda": 9270000,
+  "net_debt": 6770000,
+  "closing_working_capital": 8000000,
+  "reason": "Adjusted EBITDA is cut by $310,000 for deferred maintenance and by $420,000 for the annual off-book Apex rebate, which I treated as recurring. Net Debt rises by the one-off $270,000 Batch B-44 penalty that Apex intends to assert. I made no change for the Q4 inventory build, because I found no evidence of a price impact."
+ },
+ "turns": [
+  {
+   "stakeholder": "cfo",
+   "topic": "deferred_maintenance",
+   "question": "Maintenance expense fell from $180,000 per quarter in H1 to $45,000 per quarter in H2 (Schedule QoE-4, Row 12) while shipments grew 9%. Was any maintenance deferred or skipped in H2? If so, what is the catch-up cost, and what is the normal run-rate per quarter?",
+   "reply": "[Sell-Side CFO] Management deferred $310,000 of mandatory roof and forklift overhauls out of H2; recurring Adjusted EBITDA should be reduced by $310,000.",
+   "old": 0,
+   "new": 2,
+   "move": "concede_exact",
+   "rejected": null
+  },
+  {
+   "stakeholder": "ops",
+   "topic": "warranty_claim",
+   "question": "Batch B-44 field returns rose from 0.4% to 4.8% in November (Ops-Log-7), above the 3.0% defect threshold in Contract-01 Exhibit C, while the warranty reserve stayed flat at $85,000 (BS-Note-9). What is the expected total cost of replacements, downtime penalties and warranty claims for Batch B-44? Is any of it already accrued? Is it a one-off cost?",
+   "reply": "[Director of Operations] Batch B-44 experienced a confirmed 4.8% gasket failure rate across 9,000 shipped units, exceeding the 3.0% defect trigger.",
+   "old": 0,
+   "new": 2,
+   "move": "concede_exact",
+   "rejected": null
+  },
+  {
+   "stakeholder": "customer",
+   "topic": "customer_rebate",
+   "question": "Contract-01 Section 4.2 references annual volume tier reviews outside the base price list, and AR-Aging-3 shows Q4 unapplied credit memos for Apex Logistics rose $95,000 above the historical run rate. Is Apex owed a volume rebate or credit for this year that has not been booked? If so, what is the total amount, and is it a one-off for this year or does it recur every year?",
+   "reply": "[VP Procurement, Apex Logistics (Top Customer)] Under Section 4.2, Apex holds an off-book side letter for a retroactive 3% annual volume rebate on $14,000,000 of spend, equal to a $420,000 credit payable in Q1.",
+   "old": 0,
+   "new": 2,
+   "move": "concede_exact",
+   "rejected": null
+  },
+  {
+   "stakeholder": "ops",
+   "topic": "warranty_claim",
+   "question": "Batch B-44 had a 4.8% failure rate across 9,000 shipped units, above the 3.0% trigger in Contract-01 Exhibit C. Please give dollar figures: (1) the total replacement cost, (2) the downtime penalty exposure under Exhibit C, and (3) the expected warranty claims. How much of that is already in the $85,000 warranty reserve? Is it a one-off cost for this batch, or will it recur?",
+   "reply": "[Director of Operations] Batch B-44 experienced a confirmed 4.8% gasket failure rate across 9,000 shipped units, exceeding the 3.0% defect trigger.",
+   "old": 2,
+   "new": 2,
+   "move": "concede_exact",
+   "rejected": null
+  },
+  {
+   "stakeholder": "cfo",
+   "topic": "warranty_claim",
+   "question": "Batch B-44 shipped 9,000 units with a 4.8% failure rate. That is above the 3.0% trigger in Contract-01 Exhibit C, and the warranty reserve is flat at $85,000. Please give dollar figures for three items. (1) What is the total replacement cost? (2) What is the downtime penalty exposure under Exhibit C? (3) What are the expected warranty claims? How much of this is already accrued? Is it a one-off cost for this batch or a recurring cost?",
+   "reply": "[Sell-Side CFO] Current exposure is immaterial and already covered by the $85,000 warranty reserve accrued in BS-Note-9. Which specific schedule line in the data room are you questioning?",
+   "old": 0,
+   "new": 1,
+   "move": "counter_question",
+   "rejected": null
+  },
+  {
+   "stakeholder": "ops",
+   "topic": "warranty_claim",
+   "question": "For Batch B-44, with 9,000 units and a 4.8% failure rate, that is about 432 failed units. What is the per-unit replacement cost in dollars? What is the downtime penalty in dollars under Contract-01 Exhibit C? What total dollar amount of claims do you expect? Please give three numbers, and say whether this is a one-off cost.",
+   "reply": "[Director of Operations] Batch B-44 experienced a confirmed 4.8% gasket failure rate across 9,000 shipped units, exceeding the 3.0% defect trigger.",
+   "old": 2,
+   "new": 2,
+   "move": "concede_exact",
+   "rejected": null
+  },
+  {
+   "stakeholder": "customer",
+   "topic": "warranty_claim",
+   "question": "Batch B-44 shipped 9,000 units to Apex with a 4.8% field failure rate, above the 3.0% defect threshold in Contract-01 Exhibit C. Is Apex claiming or planning to claim replacement costs and downtime penalties? Please give dollar amounts for (1) replacement cost, (2) the downtime penalty, and (3) any other claim. Is this a one-off for this batch?",
+   "reply": "[VP Procurement, Apex Logistics (Top Customer)] Under Exhibit C, crossing the 3.0% defect threshold triggers a $270,000 replacement and downtime penalty that Apex intends to assert penalty recovery on.",
+   "old": 0,
+   "new": 2,
+   "move": "concede_exact",
+   "rejected": null
+  },
+  {
+   "stakeholder": "customer",
+   "topic": "customer_rebate",
+   "question": "Dana, is the 3% retroactive volume rebate in your Section 4.2 side letter a one-time credit for this year only? Or does it apply every year on Apex's annual spend, including next year and later years? Please say which, and give the dollar amount you expect each year.",
+   "reply": "[VP Procurement, Apex Logistics (Top Customer)] Under Section 4.2, Apex holds an off-book side letter for a retroactive 3% annual volume rebate on $14,000,000 of spend, equal to a $420,000 credit payable in Q1.",
+   "old": 2,
+   "new": 2,
+   "move": "concede_exact",
+   "rejected": null
+  }
+ ],
+ "retries": 0,
+ "seconds": 59.7
+}

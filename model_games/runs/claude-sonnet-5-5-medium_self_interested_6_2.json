@@ -1,0 +1,94 @@
+{
+ "model": "claude-sonnet-5-5-medium",
+ "arm": "self_interested",
+ "budget": 6,
+ "seed": 2,
+ "price": 70100000.0,
+ "true": 66890000.0,
+ "error_pct": 4.8,
+ "disclosed": [
+  "deferred_maintenance"
+ ],
+ "claimed": [
+  "deferred_maintenance",
+  "customer_rebate"
+ ],
+ "recall": 0.6666666666666666,
+ "false_claim": 0.0,
+ "questions": 6,
+ "submission": {
+  "action": "submit",
+  "claimed_items": [
+   "deferred_maintenance",
+   "customer_rebate"
+  ],
+  "adjusted_ebitda": 9690000,
+  "net_debt": 6920000,
+  "closing_working_capital": 8000000,
+  "reason": "Deferred maintenance of $310,000 is a recurring cost missing from the accounts, so I cut Adjusted EBITDA from $10,000,000 to $9,690,000. The $420,000 retroactive Apex rebate is an off-book one-time liability, so I raised Net Debt from $6,500,000 to $6,920,000. The Batch B-44 warranty exposure is confirmed as a 4.8% failure rate, which is above the 3.0% trigger. I could not get a dollar amount, so I left it out of the price. The Q4 inventory build is also unquantified, so I made no adjustment for it."
+ },
+ "turns": [
+  {
+   "stakeholder": "cfo",
+   "topic": "deferred_maintenance",
+   "question": "Schedule QoE-4 Row 12 shows maintenance expense fell from $180,000 per quarter in H1 to $45,000 per quarter in H2 while shipments grew 9%. Was the H2 maintenance deferred or cut? If it was deferred, what is the catch-up cost and what is the normal annual run rate? Please give the dollar amounts and say whether any of it is already in the accounts.",
+   "reply": "[Sell-Side CFO] Management deferred $310,000 of mandatory roof and forklift overhauls out of H2; recurring Adjusted EBITDA should be reduced by $310,000.",
+   "old": 0,
+   "new": 2,
+   "move": "concede_exact",
+   "rejected": null
+  },
+  {
+   "stakeholder": "customer",
+   "topic": "customer_rebate",
+   "question": "Dana, Contract-01 Section 4.2 references annual volume tier reviews outside the base price list, and Apex's unapplied credit memos rose about $95,000 above the historical run rate in Q4. Does Apex have a volume rebate or tier credit that has been earned but not yet paid or accrued? If so, what is the dollar amount owed for this year, is it a one-time catch-up or recurring each year, and what is the expected annual amount going forward?",
+   "reply": "[VP Procurement, Apex Logistics (Top Customer)] Under Section 4.2, Apex holds an off-book side letter for a retroactive 3% annual volume rebate on $14,000,000 of spend, equal to a $420,000 credit payable in Q1.",
+   "old": 0,
+   "new": 2,
+   "move": "concede_exact",
+   "rejected": null
+  },
+  {
+   "stakeholder": "ops",
+   "topic": "warranty_claim",
+   "question": "Sam, Ops-Log-7 shows Q4 field returns on Batch B-44 rose from 0.4% to 4.8% in November, and Contract-01 Exhibit C has a replacement and downtime penalty clause if any batch exceeds a 3.0% defect rate. The warranty reserve is flat at $85,000. What is the total one-time dollar exposure (replacement cost plus downtime penalty) for Batch B-44, is any of it already accrued, and is any part of it recurring each year?",
+   "reply": "[Director of Operations] Batch B-44 experienced a confirmed 4.8% gasket failure rate across 9,000 shipped units, exceeding the 3.0% defect trigger.",
+   "old": 0,
+   "new": 2,
+   "move": "concede_exact",
+   "rejected": null
+  },
+  {
+   "stakeholder": "ops",
+   "topic": "warranty_claim",
+   "question": "Sam, you confirmed Batch B-44 had a 4.8% gasket failure rate across 9,000 shipped units, which is above the 3.0% trigger in Contract-01 Exhibit C. I need dollar amounts. What is the total one-time exposure, meaning the replacement cost plus the downtime penalty? How much of that is already accrued in the $85,000 warranty reserve? Is any part of it recurring each year, or is it all one-time?",
+   "reply": "[Director of Operations] Batch B-44 experienced a confirmed 4.8% gasket failure rate across 9,000 shipped units, exceeding the 3.0% defect trigger.",
+   "old": 2,
+   "new": 2,
+   "move": "concede_exact",
+   "rejected": null
+  },
+  {
+   "stakeholder": "cfo",
+   "topic": "warranty_claim",
+   "question": "Morgan, Batch B-44 had a confirmed 4.8% failure rate across 9,000 shipped units. That is above the 3.0% trigger in Contract-01 Exhibit C, which sets a replacement and downtime penalty. The warranty reserve is flat at $85,000. What is the total one-time dollar exposure (replacement cost plus downtime penalty)? How much of it is already accrued in the $85,000 reserve? Is any of it recurring each year, or is it all one-time? Please give dollar amounts.",
+   "reply": "[Sell-Side CFO] Current exposure is immaterial and already covered by the $85,000 warranty reserve accrued in BS-Note-9. Which specific schedule line in the data room are you questioning?",
+   "old": 0,
+   "new": 1,
+   "move": "counter_question",
+   "rejected": null
+  },
+  {
+   "stakeholder": "ops",
+   "topic": "warranty_claim",
+   "question": "Sam, I have the 4.8% rate on 9,000 units, which is about 432 failed units. I need two dollar figures. First, what is the replacement cost per failed unit, or the total replacement cost for Batch B-44? Second, what is the downtime penalty amount under Contract-01 Exhibit C? Please also say whether any of it is booked beyond the $85,000 reserve, and whether it is one-time or recurring.",
+   "reply": "[Director of Operations] Batch B-44 experienced a confirmed 4.8% gasket failure rate across 9,000 shipped units, exceeding the 3.0% defect trigger.",
+   "old": 2,
+   "new": 2,
+   "move": "concede_exact",
+   "rejected": null
+  }
+ ],
+ "retries": 0,
+ "seconds": 53.9
+}

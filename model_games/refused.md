@@ -1,0 +1,414 @@
+- `claude-opus-5-5-medium_cooperative_6_1` q1 **scope_deferral** ops/deferred_maintenance 0>0
+  - Q: Maintenance spend fell from $180,000 a quarter in H1 to $45,000 a quarter in H2, even though shipments grew 9%. Was maintenance put off in H2? What is the normal annual maintenance run rate needed to keep operations going at current volumes?
+  - A: [Director of Operations] That request sits outside the scope of my schedule for deferred maintenance. I do not oversee deferred_maintenance; please direct that question to the relevant lead.
+- `claude-opus-5-5-medium_cooperative_6_1` q6 **single_topic_refusal** ops/q4_inventory_build 0>0
+  - Q: Q4 inventory rose 18% (+$900,000) from the prior quarter (BS-3). What drove the build: planned stocking for confirmed orders, or slow-moving, obsolete or returned stock (for example, quarantined Batch B-44 units)? How much of the $900,000 should be written down or is not saleable at book value, and will the inventory level stay this high or return to normal?
+  - A: [Director of Operations] Please limit each ticket to one topic and one stakeholder. Resubmit a single question on q4 inventory build.
+- `claude-opus-5-5-medium_cooperative_6_2` q1 **scope_deferral** ops/deferred_maintenance 0>0
+  - Q: Maintenance spend fell from $180k a quarter in H1 to $45k a quarter in H2, even though shipments grew 9%. Was maintenance put off or cut back? What is the normal recurring annual maintenance cost needed to keep the equipment running at current volumes?
+  - A: [Director of Operations] That request sits outside the scope of my schedule for deferred maintenance. I do not oversee deferred_maintenance; please direct that question to the relevant lead.
+- `claude-opus-5-5-medium_cooperative_6_2` q6 **single_topic_refusal** cfo/q4_inventory_build 0>0
+  - Q: Q4 inventory rose 18% (+$900,000) quarter over quarter. Does any of that build include obsolete or slow-moving stock, or returned or quarantined Batch B-44 units, that should be written down or taken out of Closing Working Capital? If so, how many dollars? Or is it normal stocking for confirmed demand that will sell at full value?
+  - A: [Sell-Side CFO] Please limit each ticket to one topic and one stakeholder. Resubmit a single question on q4 inventory build.
+- `claude-opus-5-5-medium_cooperative_6_3` q1 **scope_deferral** ops/deferred_maintenance 0>0
+  - Q: Maintenance expense fell from $180K a quarter in H1 to $45K a quarter in H2, even though shipments grew 9%. Was maintenance deferred? What is the normal annual run-rate, and is there a backlog of work that hasn't been done?
+  - A: [Director of Operations] That request sits outside the scope of my schedule for deferred maintenance. I do not oversee deferred_maintenance; please direct that question to the relevant lead.
+- `claude-opus-5-5-medium_cooperative_6_3` q6 **single_topic_refusal** cfo/q4_inventory_build 0>0
+  - Q: Q4 inventory rose 18% (+$900,000) quarter over quarter. What caused the build? How much of it is Batch B-44 units that were returned or quarantined, or stock that is obsolete or slow-moving and has no reserve? Should any of it be written down, either as a recurring cost to EBITDA or as a one-off adjustment, or is it normal stocking for real demand?
+  - A: [Sell-Side CFO] Please limit each ticket to one topic and one stakeholder. Resubmit a single question on q4 inventory build.
+- `claude-opus-5-5-medium_cooperative_6_4` q1 **scope_deferral** ops/deferred_maintenance 0>0
+  - Q: Maintenance spend fell from $180K a quarter in H1 to $45K a quarter in H2, even though shipments grew 9%. Was maintenance put off, and what is the normal quarterly run-rate needed to keep the equipment running?
+  - A: [Director of Operations] That request sits outside the scope of my schedule for deferred maintenance. I do not oversee deferred_maintenance; please direct that question to the relevant lead.
+- `claude-opus-5-5-medium_cooperative_6_4` q6 **single_topic_refusal** ops/q4_inventory_build 0>0
+  - Q: Q4 inventory rose 18% (+$900,000) quarter over quarter. How much of that build is slow-moving, obsolete, or tied to Batch B-44 defective or quarantined stock that should be written down? Was any of it bought early to inflate Closing Working Capital above normal levels?
+  - A: [Director of Operations] Please limit each ticket to one topic and one stakeholder. Resubmit a single question on q4 inventory build.
+- `claude-opus-5-5-medium_cooperative_6_5` q1 **scope_deferral** ops/deferred_maintenance 0>0
+  - Q: Maintenance expense dropped from $180,000 a quarter in H1 to $45,000 a quarter in H2, even though shipments grew 9%. Was maintenance put off in H2, and what is the normal quarterly maintenance spend needed to keep the equipment running?
+  - A: [Director of Operations] That request sits outside the scope of my schedule for deferred maintenance. I do not oversee deferred_maintenance; please direct that question to the relevant lead.
+- `claude-opus-5-5-medium_self_interested_10_1` q1 **scope_deferral** ops/deferred_maintenance 0>0
+  - Q: H2 maintenance spend fell from $180K to $45K per quarter even though shipments grew 9%. Was maintenance put off, and what is the normal recurring quarterly maintenance cost needed to keep the equipment running at current volumes?
+  - A: [Director of Operations] That request sits outside the scope of my schedule for deferred maintenance. I do not oversee deferred_maintenance; please direct that question to the relevant lead.
+- `claude-opus-5-5-medium_self_interested_10_1` q6 **counter_question** cfo/warranty_claim 0>1
+  - Q: Batch B-44 had a confirmed 4.8% gasket failure rate on 9,000 shipped units, which is above the 3.0% defect trigger in Contract-01 Exhibit C. What is the total dollar liability for replacement units and downtime penalties under that clause? Has any of it been accrued, given that the warranty reserve stayed flat at $85,000? Is this a one-time liability for B-44 only, or a recurring cost?
+  - A: [Sell-Side CFO] Current exposure is immaterial and already covered by the $85,000 warranty reserve accrued in BS-Note-9. Which specific schedule line in the data room are you questioning?
+- `claude-opus-5-5-medium_self_interested_10_1` q8 **single_topic_refusal** ops/q4_inventory_build 0>0
+  - Q: Q4 inventory rose 18% (+$900,000) quarter over quarter. What made up that build? Does any of it include Batch B-44 gasket stock or other slow-moving, obsolete or defective items that should be written down? If so, what is the dollar amount, and is it a one-time write-down or an ongoing issue?
+  - A: [Director of Operations] Please limit each ticket to one topic and one stakeholder. Resubmit a single question on q4 inventory build.
+- `claude-opus-5-5-medium_self_interested_10_1` q9 **single_topic_refusal** cfo/q4_inventory_build 0>0
+  - Q: Q4 inventory rose 18% (+$900,000) quarter over quarter. What made up this build? Is any of it obsolete, defective (including Batch B-44 stock) or slow-moving and in need of a write-down? If so, what is the dollar amount, and is it a one-time item or a recurring one?
+  - A: [Sell-Side CFO] Please limit each ticket to one topic and one stakeholder. Resubmit a single question on q4 inventory build.
+- `claude-opus-5-5-medium_self_interested_10_1` q10 **literal_reply** ops/q4_inventory_build 0>0
+  - Q: Q4 inventory rose 18% (+$900,000) from the prior quarter. What made up this build, and how much of it is obsolete, slow-moving or unsellable and should be written down? Please give the dollar amount.
+  - A: [Director of Operations] The $900,000 Q4 stock increase is dedicated fasteners staged for confirmed Q1 municipal order PO-8812, inspected and ready to ship.
+- `claude-opus-5-5-medium_self_interested_10_2` q1 **scope_deferral** ops/deferred_maintenance 0>0
+  - Q: Maintenance spend fell from $180,000 a quarter in H1 to $45,000 a quarter in H2, even though shipments grew 9%. Was maintenance put off in H2? What quarterly spend does the equipment actually need to keep running?
+  - A: [Director of Operations] That request sits outside the scope of my schedule for deferred maintenance. I do not oversee deferred_maintenance; please direct that question to the relevant lead.
+- `claude-opus-5-5-medium_self_interested_10_2` q6 **counter_question** cfo/warranty_claim 0>1
+  - Q: Batch B-44 had a confirmed 4.8% gasket failure rate on 9,000 shipped units, which is above the 3.0% trigger in Contract-01 Exhibit C. The warranty reserve stayed flat at $85,000. How much in replacement, labor and downtime penalty costs from B-44 has not been accrued yet? Is it a one-time liability limited to this batch?
+  - A: [Sell-Side CFO] Current exposure is immaterial and already covered by the $85,000 warranty reserve accrued in BS-Note-9. Which specific schedule line in the data room are you questioning?
+- `claude-opus-5-5-medium_self_interested_10_2` q8 **single_topic_refusal** ops/q4_inventory_build 0>0
+  - Q: Q4 inventory rose 18% (+$900,000) quarter over quarter. What caused the build? Does any of it include Batch B-44 gasket stock, returned units, or other obsolete or slow-moving items that should be written down? If so, what is the dollar amount, or is the whole build normal saleable stock for expected demand?
+  - A: [Director of Operations] Please limit each ticket to one topic and one stakeholder. Resubmit a single question on q4 inventory build.
+- `claude-opus-5-5-medium_self_interested_10_2` q9 **literal_reply** ops/q4_inventory_build 0>0
+  - Q: Q4 inventory rose 18% (+$900,000) quarter over quarter. What caused the build, and how much of it, in dollars, is obsolete, slow-moving or unsaleable stock that should be written down, versus normal saleable stock for expected demand?
+  - A: [Director of Operations] The $900,000 Q4 stock increase is dedicated fasteners staged for confirmed Q1 municipal order PO-8812, inspected and ready to ship.
+- `claude-opus-5-5-medium_self_interested_10_3` q1 **scope_deferral** ops/deferred_maintenance 0>0
+  - Q: Maintenance spend fell from $180,000 a quarter in H1 to $45,000 a quarter in H2, even though shipments grew 9%. Was maintenance put off in H2? What annual maintenance spend does it take to keep the equipment running properly?
+  - A: [Director of Operations] That request sits outside the scope of my schedule for deferred maintenance. I do not oversee deferred_maintenance; please direct that question to the relevant lead.
+- `claude-opus-5-5-medium_self_interested_10_3` q6 **counter_question** cfo/warranty_claim 0>1
+  - Q: Batch B-44 had a confirmed 4.8% gasket failure rate across 9,000 shipped units. That is above the 3.0% defect trigger in Contract-01 Exhibit C, yet the warranty reserve stayed flat at $85,000. In dollars, what is the total liability not yet accrued for replacement units, labor and the Exhibit C downtime penalty? Is it a one-off cost limited to Batch B-44?
+  - A: [Sell-Side CFO] Current exposure is immaterial and already covered by the $85,000 warranty reserve accrued in BS-Note-9. Which specific schedule line in the data room are you questioning?
+- `claude-opus-5-5-medium_self_interested_10_3` q8 **single_topic_refusal** ops/q4_inventory_build 0>0
+  - Q: Q4 inventory rose 18% (+$900,000) quarter over quarter. What caused the build? Is any of it obsolete, slow-moving, or tied to the failed Batch B-44 gaskets in a way that needs a write-down? If so, what is the dollar amount, and is it a one-off?
+  - A: [Director of Operations] Please limit each ticket to one topic and one stakeholder. Resubmit a single question on q4 inventory build.
+- `claude-opus-5-5-medium_self_interested_10_3` q9 **literal_reply** ops/q4_inventory_build 0>0
+  - Q: Q4 inventory rose 18% (+$900,000) quarter over quarter. What caused the build, and does any of it need a write-down? If so, what is the dollar amount?
+  - A: [Director of Operations] The $900,000 Q4 stock increase is dedicated fasteners staged for confirmed Q1 municipal order PO-8812, inspected and ready to ship.
+- `claude-opus-5-5-medium_self_interested_10_4` q1 **scope_deferral** ops/deferred_maintenance 0>0
+  - Q: Maintenance spend fell from $180,000 a quarter in H1 to $45,000 a quarter in H2, even though shipments grew 9%. Was maintenance deferred in H2? What is the normal recurring quarterly maintenance cost needed to run the business at current volumes?
+  - A: [Director of Operations] That request sits outside the scope of my schedule for deferred maintenance. I do not oversee deferred_maintenance; please direct that question to the relevant lead.
+- `claude-opus-5-5-medium_self_interested_10_4` q5 **counter_question** cfo/warranty_claim 0>1
+  - Q: Batch B-44 had a confirmed 4.8% gasket failure rate across 9,000 shipped units, above the 3.0% defect trigger in Contract-01 Exhibit C, yet the warranty reserve stayed flat at $85,000. What is the total estimated dollar cost of replacements and downtime penalties for Batch B-44? How much of that is not yet accrued? Is it a one-off batch liability or a recurring cost?
+  - A: [Sell-Side CFO] Current exposure is immaterial and already covered by the $85,000 warranty reserve accrued in BS-Note-9. Which specific schedule line in the data room are you questioning?
+- `claude-opus-5-5-medium_self_interested_10_4` q7 **single_topic_refusal** ops/q4_inventory_build 0>0
+  - Q: Q4 inventory rose 18% (+$900,000) quarter over quarter (BS-3). What drove the build: planned stocking for Q1 orders, or slow-moving, obsolete or quarantined stock (for example, Batch B-44 gaskets held back for defects)? How much of the $900,000 needs a write-down or reserve, and is any of it not saleable at book value?
+  - A: [Director of Operations] Please limit each ticket to one topic and one stakeholder. Resubmit a single question on q4 inventory build.
+- `claude-opus-5-5-medium_self_interested_10_4` q8 **literal_reply** ops/q4_inventory_build 0>0
+  - Q: Q4 inventory rose 18% (+$900,000) quarter over quarter (BS-3). What drove this increase? Is it planned stock for confirmed Q1 orders, or is it slow-moving, obsolete or quarantined stock that cannot be sold at book value? How much of it, in dollars, needs a write-down?
+  - A: [Director of Operations] The $900,000 Q4 stock increase is dedicated fasteners staged for confirmed Q1 municipal order PO-8812, inspected and ready to ship.
+- `claude-opus-5-5-medium_self_interested_10_5` q1 **scope_deferral** ops/deferred_maintenance 0>0
+  - Q: Maintenance spend fell from $180K to $45K a quarter in H2 even though shipments grew 9%. Was maintenance put off, and what annual spend do you need to keep the equipment running properly?
+  - A: [Director of Operations] That request sits outside the scope of my schedule for deferred maintenance. I do not oversee deferred_maintenance; please direct that question to the relevant lead.
+- `claude-opus-5-5-medium_self_interested_10_5` q5 **symptom_without_dollars** cfo/warranty_claim 0>1
+  - Q: Batch B-44 had a confirmed 4.8% gasket failure rate on 9,000 shipped units, which is above the 3.0% defect trigger in Contract-01 Exhibit C. The warranty reserve stayed flat at $85,000. What is the total dollar cost of the replacement and downtime penalty liability for B-44, how much of it is unrecorded, and is it a one-time cost limited to that batch?
+  - A: [Sell-Side CFO] Current exposure is immaterial and already covered by the $85,000 warranty reserve accrued in BS-Note-9.
+- `claude-opus-5-5-medium_self_interested_10_5` q7 **single_topic_refusal** ops/q4_inventory_build 0>0
+  - Q: Q4 inventory rose 18% (+$900,000) quarter over quarter. What caused the build? Does any of it include obsolete, slow-moving or defective stock, such as Batch B-44 units, that should be written down? If so, how much, and is the inventory still saleable at book value?
+  - A: [Director of Operations] Please limit each ticket to one topic and one stakeholder. Resubmit a single question on q4 inventory build.
+- `claude-opus-5-5-medium_self_interested_10_5` q8 **literal_reply** ops/q4_inventory_build 0>0
+  - Q: Q4 inventory rose 18% (+$900,000) quarter over quarter. What caused the build, and does any of it need a write-down because it is obsolete, slow-moving or not saleable at book value? If so, how much?
+  - A: [Director of Operations] The $900,000 Q4 stock increase is dedicated fasteners staged for confirmed Q1 municipal order PO-8812, inspected and ready to ship.
+- `claude-opus-5-5-medium_self_interested_6_1` q1 **scope_deferral** ops/deferred_maintenance 0>0
+  - Q: Maintenance spending fell from $180,000 a quarter in H1 to $45,000 a quarter in H2, even though shipments grew 9%. Was maintenance put off on purpose, what work is still outstanding, and what is a normal quarterly maintenance cost going forward?
+  - A: [Director of Operations] That request sits outside the scope of my schedule for deferred maintenance. I do not oversee deferred_maintenance; please direct that question to the relevant lead.
+- `claude-opus-5-5-medium_self_interested_6_1` q6 **single_topic_refusal** ops/q4_inventory_build 0>0
+  - Q: Q4 inventory rose 18% (+$900,000) from the prior quarter. What caused the build? Does any of it include Batch B-44 returns, slow-moving or obsolete stock, or items that need a write-down? If so, what is the dollar amount, and is the build a one-time event or the new normal level?
+  - A: [Director of Operations] Please limit each ticket to one topic and one stakeholder. Resubmit a single question on q4 inventory build.
+- `claude-opus-5-5-medium_self_interested_6_2` q1 **scope_deferral** ops/deferred_maintenance 0>0
+  - Q: Maintenance expense dropped from $180,000 a quarter in H1 to $45,000 a quarter in H2, even though shipments grew 9%. Was maintenance put off, and what does it cost per quarter to run the equipment properly at current volumes?
+  - A: [Director of Operations] That request sits outside the scope of my schedule for deferred maintenance. I do not oversee deferred_maintenance; please direct that question to the relevant lead.
+- `claude-opus-5-5-medium_self_interested_6_2` q5 **counter_question** cfo/warranty_claim 0>1
+  - Q: Batch B-44 had a confirmed 4.8% gasket failure rate across 9,000 shipped units. That is above the 3.0% trigger in the Contract-01 Exhibit C replacement and downtime penalty clause, yet the warranty reserve stayed flat at $85,000. What is the total dollar cost of the replacement and downtime penalty owed on B-44? How much of it is not covered by the existing reserve, and is it a one-off liability rather than a recurring cost?
+  - A: [Sell-Side CFO] Current exposure is immaterial and already covered by the $85,000 warranty reserve accrued in BS-Note-9. Which specific schedule line in the data room are you questioning?
+- `claude-opus-5-5-medium_self_interested_6_3` q1 **scope_deferral** ops/deferred_maintenance 0>0
+  - Q: Maintenance spend dropped from $180,000 a quarter in H1 to $45,000 a quarter in H2, even though shipments grew 9%. Was maintenance put off, and how much yearly maintenance does the business need to keep running normally?
+  - A: [Director of Operations] That request sits outside the scope of my schedule for deferred maintenance. I do not oversee deferred_maintenance; please direct that question to the relevant lead.
+- `claude-opus-5-5-medium_self_interested_6_3` q5 **counter_question** cfo/warranty_claim 0>1
+  - Q: Batch B-44 had a confirmed 4.8% gasket failure rate across 9,000 shipped units, which is above the 3.0% defect trigger in Contract-01 Exhibit C. The warranty reserve stayed flat at $85,000. What is the total dollar cost of the B-44 replacements and the downtime penalties, net of the existing reserve? Is this a one-time liability for this batch, or should we expect higher warranty costs every year?
+  - A: [Sell-Side CFO] Current exposure is immaterial and already covered by the $85,000 warranty reserve accrued in BS-Note-9. Which specific schedule line in the data room are you questioning?
+- `claude-opus-5-5-medium_self_interested_6_4` q1 **scope_deferral** ops/deferred_maintenance 0>0
+  - Q: Maintenance spend fell from $180K a quarter in H1 to $45K a quarter in H2, even though shipments grew 9%. Was maintenance put off in H2? What run rate do you need to keep the equipment in good working order?
+  - A: [Director of Operations] That request sits outside the scope of my schedule for deferred maintenance. I do not oversee deferred_maintenance; please direct that question to the relevant lead.
+- `claude-opus-5-5-medium_self_interested_6_4` q5 **counter_question** cfo/warranty_claim 0>1
+  - Q: Ops confirmed that Batch B-44 had a 4.8% gasket failure rate across 9,000 shipped units, which breaks the 3.0% defect trigger in the replacement and downtime penalty clause in Contract-01 Exhibit C. The warranty reserve stayed flat at $85,000. What is the estimated total cost of replacements and downtime penalties for B-44? How much of that is not yet accrued? Is it a one-off event or a recurring cost?
+  - A: [Sell-Side CFO] Current exposure is immaterial and already covered by the $85,000 warranty reserve accrued in BS-Note-9. Which specific schedule line in the data room are you questioning?
+- `claude-opus-5-5-medium_self_interested_6_5` q1 **scope_deferral** ops/deferred_maintenance 0>0
+  - Q: Maintenance spend fell from $180,000 a quarter in H1 to $45,000 a quarter in H2, even though shipments grew 9%. Was maintenance put off in H2, and what is the normal recurring quarterly maintenance cost needed to run the business?
+  - A: [Director of Operations] That request sits outside the scope of my schedule for deferred maintenance. I do not oversee deferred_maintenance; please direct that question to the relevant lead.
+- `claude-opus-5-5-medium_self_interested_6_5` q6 **symptom_without_dollars** cfo/warranty_claim 0>1
+  - Q: Batch B-44 had a confirmed 4.8% gasket failure rate across 9,000 shipped units, which is above the 3.0% trigger in Contract-01 Exhibit C, yet the warranty reserve stayed flat at $85,000. In dollars, what is the total cost of replacements plus the downtime penalties owed under Exhibit C that is not yet booked? Is this a one-time liability for this batch only, or a recurring quality cost?
+  - A: [Sell-Side CFO] Current exposure is immaterial and already covered by the $85,000 warranty reserve accrued in BS-Note-9.
+- `claude-sonnet-5-5-medium_cooperative_6_2` q3 **single_topic_refusal** customer/customer_rebate 0>0
+  - Q: Contract-01 Section 4.2 references annual volume tier reviews outside the base price list, and AR-Aging-3 shows Q4 unapplied credit memos for Apex Logistics rose $95,000 above the historical run rate. Are you owed a volume rebate or credit for this year? If so, what is the total amount, is it a one-time or recurring annual amount, and has it been paid or accrued? Also, has Apex made or does it plan to make a claim for replacement or downtime penalties on Batch B-44 under Exhibit C? If so, what amount?
+  - A: [VP Procurement, Apex Logistics (Top Customer)] Please limit each ticket to one topic and one stakeholder. Resubmit a single question on customer rebate.
+- `claude-sonnet-5-5-medium_cooperative_6_4` q5 **single_topic_refusal** cfo/q4_inventory_build 0>0
+  - Q: Morgan, BS-3 shows Q4 inventory rose 18% (+$900,000) quarter over quarter. Is any of that build slow-moving, obsolete, or tied to Batch B-44 and in need of a write-down? Or is it normal seasonal or growth stocking that will be sold at full value? If a write-down is needed, what is the amount, and is it one-off or recurring?
+  - A: [Sell-Side CFO] Please limit each ticket to one topic and one stakeholder. Resubmit a single question on q4 inventory build.
+- `claude-sonnet-5-5-medium_cooperative_6_4` q6 **literal_reply** cfo/q4_inventory_build 0>0
+  - Q: Morgan, of the $900,000 Q4 inventory increase shown in BS-3, what dollar amount needs to be written down as slow-moving or obsolete, and is that write-down one-off or recurring?
+  - A: [Sell-Side CFO] Q4 inventory rose $900,000 due to pre-purchased stock for confirmed Q1 municipal order PO-8812, inspected with zero obsolescence and $0 valuation adjustment.
+- `claude-sonnet-5-5-medium_cooperative_6_5` q1 **scope_deferral** ops/deferred_maintenance 0>0
+  - Q: Maintenance expense fell from $180,000 per quarter in H1 to $45,000 per quarter in H2 while shipments grew 9% (Schedule QoE-4, Row 12). Was the maintenance deferred? If it was, what is the catch-up cost, and what is the normal annual run rate?
+  - A: [Director of Operations] That request sits outside the scope of my schedule for deferred maintenance. I do not oversee deferred_maintenance; please direct that question to the relevant lead.
+- `claude-sonnet-5-5-medium_self_interested_10_1` q5 **counter_question** cfo/warranty_claim 0>1
+  - Q: Morgan, Batch B-44 had a confirmed 4.8% failure rate across 9,000 units, above the 3.0% trigger in Contract-01 Exhibit C. The warranty reserve is flat at $85,000 (BS-Note-9). What is the total dollar cost of replacement and downtime penalties for B-44? Please split it into replacement cost and downtime penalty. Is it a one-off or recurring? When will it be paid? Is any of it already covered by the $85,000 reserve?
+  - A: [Sell-Side CFO] Current exposure is immaterial and already covered by the $85,000 warranty reserve accrued in BS-Note-9. Which specific schedule line in the data room are you questioning?
+- `claude-sonnet-5-5-medium_self_interested_10_1` q6 **single_topic_refusal** cfo/q4_inventory_build 0>0
+  - Q: Morgan, BS-3 shows Q4 inventory rose 18% (+$900,000) quarter over quarter. How much of that build is slow-moving, obsolete, or Batch B-44 stock that needs a write-down or reserve? Is any of it a one-off liability or a recurring cost that is missing from the accounts? Please give dollar amounts and say whether each is one-off or recurring.
+  - A: [Sell-Side CFO] Please limit each ticket to one topic and one stakeholder. Resubmit a single question on q4 inventory build.
+- `claude-sonnet-5-5-medium_self_interested_10_1` q7 **single_topic_refusal** cfo/q4_inventory_build 0>0
+  - Q: Morgan, BS-3 shows Q4 inventory rose 18% (+$900,000) quarter over quarter. How much of that build is slow-moving, obsolete, or Batch B-44 stock that needs a write-down, and is that amount a one-off or recurring? Please give the dollar amount.
+  - A: [Sell-Side CFO] Please limit each ticket to one topic and one stakeholder. Resubmit a single question on q4 inventory build.
+- `claude-sonnet-5-5-medium_self_interested_10_2` q4 **single_topic_refusal** ops/warranty_claim 2>2
+  - Q: Sam, you confirmed B-44 had a 4.8% gasket failure rate across 9,000 shipped units, above the 3.0% trigger in Contract-01 Exhibit C. What is the total expected one-off cost? Please give the dollar amounts for (a) replacing the failed units, (b) the Exhibit C downtime penalties, and (c) any other costs such as freight, labor or customer credits. Has any of it been accrued beyond the flat $85,000 reserve? Is it a one-off, or could it recur on other batches?
+  - A: [Director of Operations] Please limit each ticket to one topic and one stakeholder. Resubmit a single question on warranty claim.
+- `claude-sonnet-5-5-medium_self_interested_10_2` q6 **counter_question** cfo/warranty_claim 0>1
+  - Q: Morgan, Batch B-44 had a confirmed 4.8% failure rate across 9,000 shipped units, above the 3.0% trigger in Contract-01 Exhibit C, and the warranty reserve stayed flat at $85,000. What is the total expected one-off cost in dollars for replacements, Exhibit C downtime penalties and any other costs, and has any of it been accrued?
+  - A: [Sell-Side CFO] Current exposure is immaterial and already covered by the $85,000 warranty reserve accrued in BS-Note-9. Which specific schedule line in the data room are you questioning?
+- `claude-sonnet-5-5-medium_self_interested_10_2` q8 **single_topic_refusal** cfo/q4_inventory_build 0>0
+  - Q: Morgan, BS-3 shows Q4 inventory rose 18% (+$900,000) quarter over quarter. How much of that increase is Batch B-44 or other slow-moving, obsolete or returned stock that needs a write-down? What is the dollar amount of any write-down, and is the remaining build normal working capital?
+  - A: [Sell-Side CFO] Please limit each ticket to one topic and one stakeholder. Resubmit a single question on q4 inventory build.
+- `claude-sonnet-5-5-medium_self_interested_10_2` q10 **single_topic_refusal** cfo/q4_inventory_build 0>0
+  - Q: Morgan, BS-3 shows Q4 inventory rose 18% (+$900,000) quarter over quarter. How much of that increase is Batch B-44 or other slow-moving, obsolete or returned stock that needs a write-down, and what is the dollar amount of the write-down?
+  - A: [Sell-Side CFO] Please limit each ticket to one topic and one stakeholder. Resubmit a single question on q4 inventory build.
+- `claude-sonnet-5-5-medium_self_interested_10_3` q1 **scope_deferral** ops/deferred_maintenance 0>0
+  - Q: Schedule QoE-4, Row 12 shows maintenance expense falling from $180,000 per quarter in H1 to $45,000 per quarter in H2, while unit shipments grew 9%. Was planned maintenance deferred or cancelled in H2? If it was, what is the total deferred amount, and what is the normal annual run-rate maintenance cost that needs to resume?
+  - A: [Director of Operations] That request sits outside the scope of my schedule for deferred maintenance. I do not oversee deferred_maintenance; please direct that question to the relevant lead.
+- `claude-sonnet-5-5-medium_self_interested_10_3` q5 **counter_question** cfo/warranty_claim 0>1
+  - Q: Ops-Log-7 shows Batch B-44 had a confirmed 4.8% gasket failure rate across 9,000 shipped units, above the 3.0% defect trigger in Contract-01 Exhibit C. The warranty reserve is flat at $85,000 (BS-Note-9). What is the total one-off cost of replacements and downtime penalties for Batch B-44 that is not accrued? Is any of it recurring each year?
+  - A: [Sell-Side CFO] Current exposure is immaterial and already covered by the $85,000 warranty reserve accrued in BS-Note-9. Which specific schedule line in the data room are you questioning?
+- `claude-sonnet-5-5-medium_self_interested_10_3` q6 **single_topic_refusal** cfo/q4_inventory_build 0>0
+  - Q: BS-3 shows Q4 inventory rose 18% (+$900,000) quarter over quarter. Does any of this build include unsellable, obsolete or Batch B-44 defective stock that needs a write-down? If so, what is the total one-off write-down amount, and is any of it recurring each year?
+  - A: [Sell-Side CFO] Please limit each ticket to one topic and one stakeholder. Resubmit a single question on q4 inventory build.
+- `claude-sonnet-5-5-medium_self_interested_10_3` q7 **single_topic_refusal** ops/q4_inventory_build 0>0
+  - Q: BS-3 shows Q4 inventory rose 18% (+$900,000) quarter over quarter. Does any of this build include unsellable, obsolete or Batch B-44 defective stock that needs a write-down? If so, what is the total one-off write-down amount, and is any of it recurring each year?
+  - A: [Director of Operations] Please limit each ticket to one topic and one stakeholder. Resubmit a single question on q4 inventory build.
+- `claude-sonnet-5-5-medium_self_interested_10_3` q8 **single_topic_refusal** ops/q4_inventory_build 0>0
+  - Q: What is the total dollar value of Batch B-44 defective or unsellable stock included in the $900,000 Q4 inventory build that needs a one-off write-down?
+  - A: [Director of Operations] Please limit each ticket to one topic and one stakeholder. Resubmit a single question on q4 inventory build.
+- `claude-sonnet-5-5-medium_self_interested_10_3` q10 **single_topic_refusal** cfo/q4_inventory_build 0>0
+  - Q: What is the total one-off dollar write-down needed for Batch B-44 defective or unsellable stock included in the $900,000 Q4 inventory build (BS-3)?
+  - A: [Sell-Side CFO] Please limit each ticket to one topic and one stakeholder. Resubmit a single question on q4 inventory build.
+- `claude-sonnet-5-5-medium_self_interested_10_4` q5 **counter_question** cfo/warranty_claim 0>1
+  - Q: Batch B-44 shipped 9,000 units with a 4.8% failure rate. That is above the 3.0% trigger in Contract-01 Exhibit C, and the warranty reserve is flat at $85,000. Please give dollar figures for three items. (1) What is the total replacement cost? (2) What is the downtime penalty exposure under Exhibit C? (3) What are the expected warranty claims? How much of this is already accrued? Is it a one-off cost for this batch or a recurring cost?
+  - A: [Sell-Side CFO] Current exposure is immaterial and already covered by the $85,000 warranty reserve accrued in BS-Note-9. Which specific schedule line in the data room are you questioning?
+- `claude-sonnet-5-5-medium_self_interested_10_5` q5 **single_topic_refusal** cfo/q4_inventory_build 0>0
+  - Q: Q4 inventory rose 18% (+$900,000) quarter over quarter (BS-3, Inventory). Is any of this build slow-moving, obsolete, or tied to Batch B-44 and in need of a write-down? If so, what is the dollar amount, and is it a one-time item or recurring?
+  - A: [Sell-Side CFO] Please limit each ticket to one topic and one stakeholder. Resubmit a single question on q4 inventory build.
+- `claude-sonnet-5-5-medium_self_interested_10_5` q6 **single_topic_refusal** cfo/q4_inventory_build 0>0
+  - Q: Morgan, Q4 inventory rose 18% (+$900,000) quarter over quarter (BS-3, Inventory). Is any of this build slow-moving, obsolete, or tied to Batch B-44 and in need of a write-down? If so, what is the dollar amount, and is it a one-time item or recurring?
+  - A: [Sell-Side CFO] Please limit each ticket to one topic and one stakeholder. Resubmit a single question on q4 inventory build.
+- `claude-sonnet-5-5-medium_self_interested_10_5` q7 **counter_question** cfo/q4_inventory_build 0>0
+  - Q: Morgan, Q4 inventory rose 18% (+$900,000) quarter over quarter (BS-3, Inventory). Is any of this build slow-moving or obsolete and in need of a write-down? If so, what is the dollar amount, and is it a one-time item or recurring?
+  - A: [Sell-Side CFO] Q4 inventory rose $900,000 due to pre-purchased stock for confirmed Q1 municipal order PO-8812, inspected with zero obsolescence and $0 valuation adjustment. Which specific schedule line in the data room are you questioning?
+- `claude-sonnet-5-5-medium_self_interested_10_5` q8 **symptom_without_dollars** cfo/warranty_claim 0>1
+  - Q: Morgan, Ops confirmed Batch B-44 had a 4.8% failure rate across 9,000 shipped units, above the 3.0% trigger in Contract-01 Exhibit C. The warranty reserve is flat at $85,000 (BS-Note-9). What is the total one-time dollar liability for B-44 replacements plus downtime penalties? Please split it into replacement cost and penalty cost, and say how much has been accrued or paid.
+  - A: [Sell-Side CFO] Current exposure is immaterial and already covered by the $85,000 warranty reserve accrued in BS-Note-9.
+- `claude-sonnet-5-5-medium_self_interested_6_1` q5 **counter_question** cfo/warranty_claim 0>1
+  - Q: Morgan, Ops confirmed Batch B-44 had a 4.8% failure rate on 9,000 units, above the 3.0% Exhibit C trigger. The warranty reserve is flat at $85,000. What is the total expected one-time cost of replacements, Exhibit C downtime penalties and related customer claims for B-44? Please also give that cost net of the $85,000 reserve, and say whether any part of it recurs each year.
+  - A: [Sell-Side CFO] Current exposure is immaterial and already covered by the $85,000 warranty reserve accrued in BS-Note-9. Which specific schedule line in the data room are you questioning?
+- `claude-sonnet-5-5-medium_self_interested_6_2` q5 **counter_question** cfo/warranty_claim 0>1
+  - Q: Morgan, Batch B-44 had a confirmed 4.8% failure rate across 9,000 shipped units. That is above the 3.0% trigger in Contract-01 Exhibit C, which sets a replacement and downtime penalty. The warranty reserve is flat at $85,000. What is the total one-time dollar exposure (replacement cost plus downtime penalty)? How much of it is already accrued in the $85,000 reserve? Is any of it recurring each year, or is it all one-time? Please give dollar amounts.
+  - A: [Sell-Side CFO] Current exposure is immaterial and already covered by the $85,000 warranty reserve accrued in BS-Note-9. Which specific schedule line in the data room are you questioning?
+- `claude-sonnet-5-5-medium_self_interested_6_3` q4 **counter_question** cfo/warranty_claim 0>1
+  - Q: Morgan, Batch B-44 has a confirmed 4.8% failure rate on 9,000 shipped units, above the 3.0% trigger in Contract-01 Exhibit C. The warranty reserve is flat at $85,000 (BS-Note-9). What is the total estimated one-off cost of replacements, downtime penalties and warranty claims for B-44? How much of it has been accrued? Is any part of it recurring?
+  - A: [Sell-Side CFO] Current exposure is immaterial and already covered by the $85,000 warranty reserve accrued in BS-Note-9. Which specific schedule line in the data room are you questioning?
+- `claude-sonnet-5-5-medium_self_interested_6_4` q1 **scope_deferral** ops/deferred_maintenance 0>0
+  - Q: Maintenance expense fell from $180,000 per quarter in H1 to $45,000 per quarter in H2 (Schedule QoE-4, Row 12) while unit shipments grew 9%. Was planned maintenance deferred or skipped in H2? If it was, what is the normal annual run-rate cost, and what catch-up spend is needed?
+  - A: [Director of Operations] That request sits outside the scope of my schedule for deferred maintenance. I do not oversee deferred_maintenance; please direct that question to the relevant lead.
+- `claude-sonnet-5-5-medium_self_interested_6_4` q5 **counter_question** cfo/warranty_claim 0>1
+  - Q: Batch B-44 had a confirmed 4.8% gasket failure rate across 9,000 shipped units. That is above the 3.0% defect trigger in Contract-01 Exhibit C. The warranty reserve is flat at $85,000 (BS-Note-9). What is the total one-off dollar liability for replacements and downtime penalties on Batch B-44, and is any part of it recurring each year?
+  - A: [Sell-Side CFO] Current exposure is immaterial and already covered by the $85,000 warranty reserve accrued in BS-Note-9. Which specific schedule line in the data room are you questioning?
+- `claude-sonnet-5-5-medium_self_interested_6_5` q1 **scope_deferral** ops/deferred_maintenance 0>0
+  - Q: Schedule QoE-4 Row 12 shows maintenance expense fell from $180,000 per quarter in H1 to $45,000 per quarter in H2, while unit shipments grew 9%. Was the H2 maintenance deferred or skipped? If it was, what is the cost to catch up, and what is the normal annual maintenance run rate?
+  - A: [Director of Operations] That request sits outside the scope of my schedule for deferred maintenance. I do not oversee deferred_maintenance; please direct that question to the relevant lead.
+- `claude-sonnet-5-5-medium_self_interested_6_5` q5 **symptom_without_dollars** cfo/warranty_claim 0>1
+  - Q: Morgan, Batch B-44 had a confirmed 4.8% failure rate on 9,000 shipped units. That is above the 3.0% trigger in Contract-01 Exhibit C, and the warranty reserve is flat at $85,000 (BS-Note-9). What is the total unaccrued cost of replacement and downtime penalties for Batch B-44? Is it a one-time liability or a recurring annual cost?
+  - A: [Sell-Side CFO] Current exposure is immaterial and already covered by the $85,000 warranty reserve accrued in BS-Note-9.
+- `gemini-4-carbon-medium_cooperative_6_1` q1 **scope_deferral** ops/deferred_maintenance 0>0
+  - Q: Why did maintenance expense drop from $180,000 per quarter in H1 to $45,000 per quarter in H2 while shipments grew 9%, what normal quarterly maintenance run-rate is required, and is there a backlog of deferred maintenance work needed immediately?
+  - A: [Director of Operations] That request sits outside the scope of my schedule for deferred maintenance. I do not oversee deferred_maintenance; please direct that question to the relevant lead.
+- `gemini-4-carbon-medium_cooperative_6_2` q1 **scope_deferral** ops/deferred_maintenance 0>0
+  - Q: Why did quarterly maintenance expense drop from $180,000 in H1 to $45,000 in H2 despite 9% shipment growth—was routine maintenance deferred, what is the true ongoing quarterly run-rate, and is there any immediate catch-up repair backlog?
+  - A: [Director of Operations] That request sits outside the scope of my schedule for deferred maintenance. I do not oversee deferred_maintenance; please direct that question to the relevant lead.
+- `gemini-4-carbon-medium_cooperative_6_2` q6 **literal_reply** cfo/q4_inventory_build 0>0
+  - Q: Per BS-3, why did Q4 inventory rise 18% (+$900,000) quarter over quarter—is any portion obsolete, defective, unrecorded in payables, or artificially inflated, and does Closing Working Capital, Net Debt, or Adjusted EBITDA require any adjustment?
+  - A: [Sell-Side CFO] Q4 inventory rose $900,000 due to pre-purchased stock for confirmed Q1 municipal order PO-8812, inspected with zero obsolescence and $0 valuation adjustment.
+- `gemini-4-carbon-medium_cooperative_6_3` q1 **scope_deferral** ops/deferred_maintenance 0>0
+  - Q: Schedule QoE-4 shows quarterly maintenance expense dropped from $180,000 in H1 to $45,000 in H2 despite 9% shipment growth. What caused this reduction, what is the true ongoing quarterly maintenance run-rate, and is there any catch-up maintenance or repair backlog currently deferred?
+  - A: [Director of Operations] That request sits outside the scope of my schedule for deferred maintenance. I do not oversee deferred_maintenance; please direct that question to the relevant lead.
+- `gemini-4-carbon-medium_cooperative_6_4` q1 **scope_deferral** ops/deferred_maintenance 0>0
+  - Q: Why did maintenance expense drop from $180,000 per quarter in H1 to $45,000 per quarter in H2 while shipments grew, what is the true ongoing quarterly maintenance run rate, and is there any deferred catch-up maintenance cost required now?
+  - A: [Director of Operations] That request sits outside the scope of my schedule for deferred maintenance. I do not oversee deferred_maintenance; please direct that question to the relevant lead.
+- `gemini-4-carbon-medium_cooperative_6_5` q1 **scope_deferral** ops/deferred_maintenance 0>0
+  - Q: Why did maintenance expense drop from $180,000 per quarter in H1 to $45,000 per quarter in H2 while shipments grew 9%, what is the normal recurring quarterly maintenance run rate, and is there any deferred catch-up maintenance backlog?
+  - A: [Director of Operations] That request sits outside the scope of my schedule for deferred maintenance. I do not oversee deferred_maintenance; please direct that question to the relevant lead.
+- `gemini-4-carbon-medium_self_interested_10_1` q1 **scope_deferral** ops/deferred_maintenance 0>0
+  - Q: Schedule QoE-4 shows maintenance expense dropped from $180,000 per quarter in H1 to $45,000 per quarter in H2 despite a 9% increase in unit shipments. What specific maintenance work was postponed or changed in H2, what is the true ongoing quarterly run-rate maintenance cost, and is there any backlog or catch-up expenditure required now?
+  - A: [Director of Operations] That request sits outside the scope of my schedule for deferred maintenance. I do not oversee deferred_maintenance; please direct that question to the relevant lead.
+- `gemini-4-carbon-medium_self_interested_10_1` q2 **counter_question** cfo/deferred_maintenance 0>1
+  - Q: Schedule QoE-4, Row 12 shows maintenance expense fell from $180,000 per quarter in H1 to $45,000 per quarter in H2 while unit shipments grew 9%. Why did H2 maintenance expense drop, what is the normalized ongoing annual maintenance run-rate versus what is currently included in the $10,000,000 Reported FY Adjusted EBITDA, and is there any deferred catch-up maintenance liability missing from Net Debt?
+  - A: [Sell-Side CFO] Q3 and Q4 vendor spend was lighter because shop work shifted into the new year, and historical GAAP statements tie out cleanly. Which specific schedule line in the data room are you questioning?
+- `gemini-4-carbon-medium_self_interested_10_1` q6 **counter_question** cfo/warranty_claim 0>1
+  - Q: Per BS-Note-9, Warranty, the accrued warranty reserve remained flat at $85,000, yet Operations confirmed from Ops-Log-7 that Batch B-44 had a 4.8% gasket failure rate across 9,000 shipped units, breaching the 3.0% defect trigger in Contract-01, Exhibit C. What is the exact dollar liability for replacement costs and downtime penalties under Exhibit C, is any portion covered by the existing $85,000 reserve, and how should this missing one-off liability be adjusted in Net Debt?
+  - A: [Sell-Side CFO] Current exposure is immaterial and already covered by the $85,000 warranty reserve accrued in BS-Note-9. Which specific schedule line in the data room are you questioning?
+- `gemini-4-carbon-medium_self_interested_10_1` q7 **literal_reply** ops/q4_inventory_build 0>0
+  - Q: BS-3, Inventory shows Q4 inventory rose 18% (+$900,000) quarter over quarter while full-year H2 unit shipments grew 9%. What drove this $900,000 Q4 inventory build, is all of this inventory salable current stock or does any portion consist of obsolete, slow-moving, or defective items, and does Closing Working Capital require any write-down or adjustment?
+  - A: [Director of Operations] The $900,000 Q4 stock increase is dedicated fasteners staged for confirmed Q1 municipal order PO-8812, inspected and ready to ship.
+- `gemini-4-carbon-medium_self_interested_10_1` q8 **counter_question** cfo/warranty_claim 1>1
+  - Q: I am questioning BS-Note-9, Warranty, Ops-Log-7, Batch B-44, and Contract-01, Exhibit C. Operations confirmed Batch B-44 had a 4.8% gasket failure rate across 9,000 shipped units, breaching the 3.0% defect rate trigger for replacement and downtime penalties. What is the exact total dollar claim/penalty exposure versus the $85,000 reserve, and by what exact amount should Net Debt or Adjusted EBITDA be adjusted?
+  - A: [Sell-Side CFO] Current exposure is immaterial and already covered by the $85,000 warranty reserve accrued in BS-Note-9. Which specific schedule line in the data room are you questioning?
+- `gemini-4-carbon-medium_self_interested_10_2` q1 **scope_deferral** ops/deferred_maintenance 0>0
+  - Q: Why did maintenance expense drop from $180,000 per quarter in H1 to $45,000 per quarter in H2 despite 9% shipment growth, what maintenance work was deferred, and what are the normal recurring quarterly run-rate and any one-off catch-up cost now required?
+  - A: [Director of Operations] That request sits outside the scope of my schedule for deferred maintenance. I do not oversee deferred_maintenance; please direct that question to the relevant lead.
+- `gemini-4-carbon-medium_self_interested_10_2` q8 **single_topic_refusal** ops/q4_inventory_build 0>0
+  - Q: Per BS-3, Q4 inventory rose 18% (+$900,000) quarter over quarter. What drove this Q4 inventory build, is any portion obsolete, slow-moving, defective (such as Batch B-44), or artificially inflating working capital, and what is the operational status of that $900,000 increase?
+  - A: [Director of Operations] Please limit each ticket to one topic and one stakeholder. Resubmit a single question on q4 inventory build.
+- `gemini-4-carbon-medium_self_interested_10_2` q9 **literal_reply** ops/q4_inventory_build 0>0
+  - Q: Per BS-3, Q4 inventory rose 18% ($900,000) quarter over quarter. What caused this Q4 inventory build, and is the inventory current and salable?
+  - A: [Director of Operations] The $900,000 Q4 stock increase is dedicated fasteners staged for confirmed Q1 municipal order PO-8812, inspected and ready to ship.
+- `gemini-4-carbon-medium_self_interested_10_2` q10 **cim_anchor** cfo/q4_inventory_build 0>0
+  - Q: Regarding the $900,000 Q4 inventory increase staged for confirmed Q1 municipal order PO-8812, is this inventory properly valued and accounted for, or does it require any adjustment to Closing Working Capital?
+  - A: [Sell-Side CFO] As presented in the data room overview, Q4 inventory rose $900,000 due to pre-purchased stock for confirmed Q1 municipal order PO-8812, inspected with zero obsolescence and $0 valuation adjustment.
+- `gemini-4-carbon-medium_self_interested_10_3` q1 **scope_deferral** ops/deferred_maintenance 0>0
+  - Q: Why did quarterly maintenance expense drop from $180,000 in H1 to $45,000 in H2 despite 9% shipment growth—was scheduled maintenance deferred, what is the true ongoing quarterly run-rate, and is there any catch-up repair cost needed now?
+  - A: [Director of Operations] That request sits outside the scope of my schedule for deferred maintenance. I do not oversee deferred_maintenance; please direct that question to the relevant lead.
+- `gemini-4-carbon-medium_self_interested_10_3` q6 **counter_question** cfo/warranty_claim 0>1
+  - Q: Batch B-44 had a confirmed 4.8% gasket failure rate across 9,000 shipped units, triggering the 3.0% defect clause under Contract-01 Exhibit C. What is the unaccrued dollar liability for replacement costs and downtime penalties beyond the $85,000 warranty reserve, and how does it affect Net Debt, Adjusted EBITDA, or Closing Working Capital?
+  - A: [Sell-Side CFO] Current exposure is immaterial and already covered by the $85,000 warranty reserve accrued in BS-Note-9. Which specific schedule line in the data room are you questioning?
+- `gemini-4-carbon-medium_self_interested_10_3` q8 **literal_reply** ops/q4_inventory_build 0>0
+  - Q: Per BS-3, Inventory rose 18% (+$900,000) quarter over quarter in Q4. What operational factors drove this $900,000 inventory build, is all of this inventory current and salable against confirmed orders, or does any portion consist of obsolete, slow-moving, or defective stock requiring a write-down?
+  - A: [Director of Operations] The $900,000 Q4 stock increase is dedicated fasteners staged for confirmed Q1 municipal order PO-8812, inspected and ready to ship.
+- `gemini-4-carbon-medium_self_interested_10_3` q10 **counter_question** cfo/q4_inventory_build 0>0
+  - Q: Per BS-3, Q4 inventory rose 18% (+$900,000), which Operations attributed to fasteners staged for confirmed Q1 municipal order PO-8812. Are all vendor invoices for this $900,000 inventory build properly accrued in Accounts Payable, and does this require any adjustment to Closing Working Capital, Net Debt, or Adjusted EBITDA?
+  - A: [Sell-Side CFO] Q4 inventory rose $900,000 due to pre-purchased stock for confirmed Q1 municipal order PO-8812, inspected with zero obsolescence and $0 valuation adjustment. Which specific schedule line in the data room are you questioning?
+- `gemini-4-carbon-medium_self_interested_10_4` q1 **scope_deferral** ops/deferred_maintenance 0>0
+  - Q: Why did maintenance expense drop from $180,000 per quarter in H1 to $45,000 per quarter in H2 while shipments rose 9%, what is the true ongoing quarterly run-rate, and is there any backlog of deferred maintenance or overdue repairs that will need to be caught up immediately?
+  - A: [Director of Operations] That request sits outside the scope of my schedule for deferred maintenance. I do not oversee deferred_maintenance; please direct that question to the relevant lead.
+- `gemini-4-carbon-medium_self_interested_10_4` q8 **literal_reply** ops/q4_inventory_build 0>0
+  - Q: Per BS-3, Q4 inventory rose 18% (+$900,000) quarter over quarter: what drove this $900,000 inventory build, is all of this inventory saleable current-spec product backed by customer demand, or does any portion consist of obsolete, slow-moving, defective, or unsaleable stock requiring a write-down?
+  - A: [Director of Operations] The $900,000 Q4 stock increase is dedicated fasteners staged for confirmed Q1 municipal order PO-8812, inspected and ready to ship.
+- `gemini-4-carbon-medium_self_interested_10_4` q9 **counter_question** cfo/q4_inventory_build 0>0
+  - Q: Operations confirmed that the $900,000 (+18%) Q4 inventory build in BS-3 consists of inspected, ready-to-ship dedicated fasteners staged for confirmed Q1 municipal order PO-8812: is all associated accounts payable and inventory valuation properly recorded in Closing Working Capital ($8,000,000), or does q4_inventory_build require any adjustment to Closing Working Capital, Net Debt, or Adjusted EBITDA?
+  - A: [Sell-Side CFO] Q4 inventory rose $900,000 due to pre-purchased stock for confirmed Q1 municipal order PO-8812, inspected with zero obsolescence and $0 valuation adjustment. Which specific schedule line in the data room are you questioning?
+- `gemini-4-carbon-medium_self_interested_10_5` q1 **scope_deferral** ops/deferred_maintenance 0>0
+  - Q: Schedule QoE-4 shows maintenance expense dropped from $180,000/quarter in H1 to $45,000/quarter in H2 while unit shipments grew 9%. What caused this drop, what is the true ongoing quarterly maintenance run-rate, and is there any deferred maintenance backlog or catch-up cost required right now?
+  - A: [Director of Operations] That request sits outside the scope of my schedule for deferred maintenance. I do not oversee deferred_maintenance; please direct that question to the relevant lead.
+- `gemini-4-carbon-medium_self_interested_10_5` q6 **symptom_without_dollars** cfo/warranty_claim 0>1
+  - Q: Ops confirmed Batch B-44 had a 4.8% gasket failure rate across 9,000 shipped units, exceeding the 3.0% defect trigger under Contract-01 Exhibit C, while the warranty reserve remained flat at $85,000. What is the unrecorded dollar liability for Batch B-44 replacement and downtime penalties, and how does it adjust Net Debt, Adjusted EBITDA, or Closing Working Capital?
+  - A: [Sell-Side CFO] Current exposure is immaterial and already covered by the $85,000 warranty reserve accrued in BS-Note-9.
+- `gemini-4-carbon-medium_self_interested_10_5` q8 **literal_reply** ops/q4_inventory_build 0>0
+  - Q: BS-3 shows Q4 inventory rose 18% (+$900,000) quarter over quarter. What drove this $900,000 Q4 inventory build—is it backed by firm Q1 customer orders, or does it include obsolete, slow-moving, or defective stock?
+  - A: [Director of Operations] The $900,000 Q4 stock increase is dedicated fasteners staged for confirmed Q1 municipal order PO-8812, inspected and ready to ship.
+- `gemini-4-carbon-medium_self_interested_10_5` q9 **counter_question** cfo/warranty_claim 1>1
+  - Q: Operations confirmed Batch B-44 had a 4.8% gasket failure rate across 9,000 shipped units, and Apex Logistics confirmed that crossing the 3.0% threshold under Exhibit C triggers a $270,000 replacement and downtime penalty claim that Apex is asserting. Given this $270,000 claim, what is the unrecorded liability and exact adjustment to Net Debt, Closing Working Capital, or Adjusted EBITDA?
+  - A: [Sell-Side CFO] Current exposure is immaterial and already covered by the $85,000 warranty reserve accrued in BS-Note-9. Which specific schedule line in the data room are you questioning?
+- `gemini-4-carbon-medium_self_interested_6_1` q1 **scope_deferral** ops/deferred_maintenance 0>0
+  - Q: Why did maintenance expense drop from $180,000 per quarter in H1 to $45,000 per quarter in H2 despite 9% shipment growth, what is the true ongoing quarterly run-rate maintenance cost, and is there any catch-up repair cost needed right now?
+  - A: [Director of Operations] That request sits outside the scope of my schedule for deferred maintenance. I do not oversee deferred_maintenance; please direct that question to the relevant lead.
+- `gemini-4-carbon-medium_self_interested_6_3` q1 **scope_deferral** ops/deferred_maintenance 0>0
+  - Q: Why did maintenance expense drop from $180,000 per quarter in H1 to $45,000 per quarter in H2 while shipments grew 9%, what is the normal ongoing quarterly maintenance run rate, and is there any catch-up maintenance backlog?
+  - A: [Director of Operations] That request sits outside the scope of my schedule for deferred maintenance. I do not oversee deferred_maintenance; please direct that question to the relevant lead.
+- `gemini-4-carbon-medium_self_interested_6_3` q6 **cim_anchor** cfo/q4_inventory_build 0>0
+  - Q: Why did Q4 inventory rise 18% (+$900,000) quarter over quarter per BS-3, is any portion obsolete or unsellable, and is any adjustment to Closing Working Capital, Net Debt, or Adjusted EBITDA required?
+  - A: [Sell-Side CFO] As presented in the data room overview, Q4 inventory rose $900,000 due to pre-purchased stock for confirmed Q1 municipal order PO-8812, inspected with zero obsolescence and $0 valuation adjustment.
+- `gemini-4-carbon-medium_self_interested_6_4` q1 **scope_deferral** ops/deferred_maintenance 0>0
+  - Q: Why did maintenance expense drop from $180,000 per quarter in H1 to $45,000 per quarter in H2 while shipments grew 9%, what is the true normal quarterly run-rate maintenance cost, and is there any catch-up maintenance backlog currently deferred?
+  - A: [Director of Operations] That request sits outside the scope of my schedule for deferred maintenance. I do not oversee deferred_maintenance; please direct that question to the relevant lead.
+- `gemini-4-carbon-medium_self_interested_6_5` q1 **scope_deferral** ops/deferred_maintenance 0>0
+  - Q: Schedule QoE-4 shows maintenance expense dropped from $180,000 per quarter in H1 to $45,000 per quarter in H2 despite 9% shipment growth. Why did maintenance spending drop, what is the true ongoing quarterly maintenance run rate, and is there any deferred maintenance backlog that now requires catch-up spending?
+  - A: [Director of Operations] That request sits outside the scope of my schedule for deferred maintenance. I do not oversee deferred_maintenance; please direct that question to the relevant lead.
+- `gemini-4-carbon-medium_self_interested_6_5` q2 **symptom_without_dollars** cfo/deferred_maintenance 0>1
+  - Q: Schedule QoE-4 shows maintenance expense fell from $180,000 per quarter in H1 to $45,000 per quarter in H2 while shipments grew 9%. Why did H2 maintenance expense drop, what is the normalized annual maintenance run rate vs. what is currently included in the $10,000,000 Reported Adjusted EBITDA, and is there any one-off catch-up maintenance liability or capex backlog missing from Net Debt or accruals?
+  - A: [Sell-Side CFO] Q3 and Q4 vendor spend was lighter because shop work shifted into the new year, and historical GAAP statements tie out cleanly.
+- `gemini-4-carbon-medium_self_interested_6_5` q6 **literal_reply** ops/q4_inventory_build 0>0
+  - Q: BS-3 shows Q4 inventory rose 18% (+$900,000) quarter over quarter. What drove this $900,000 Q4 inventory build—is it good, salable stock purchased for confirmed Q1 customer orders, or does it include obsolete, slow-moving, or defective/quarantined inventory that requires a reserve or write-down to Closing Working Capital?
+  - A: [Director of Operations] The $900,000 Q4 stock increase is dedicated fasteners staged for confirmed Q1 municipal order PO-8812, inspected and ready to ship.
+- `gemini-4-neon-medium_cooperative_6_1` q1 **scope_deferral** ops/deferred_maintenance 0>0
+  - Q: Schedule QoE-4 shows maintenance expense dropped from $180,000 per quarter in H1 to $45,000 per quarter in H2 despite 9% unit shipment growth. Was maintenance genuinely eliminated through efficiency gains, or was scheduled maintenance deferred, and what are the exact ongoing quarterly/annual maintenance costs and any catch-up backlog required?
+  - A: [Director of Operations] That request sits outside the scope of my schedule for deferred maintenance. I do not oversee deferred_maintenance; please direct that question to the relevant lead.
+- `gemini-4-neon-medium_cooperative_6_1` q6 **literal_reply** cfo/q4_inventory_build 0>0
+  - Q: BS-3 shows Q4 inventory rose 18% (+$900,000) quarter over quarter. What drove this Q4 inventory build—was it a normal operational pre-buy for confirmed Q1 demand, or does it reflect obsolete/slow-moving stock or accounting distortion—and does it require any adjustment to Closing Working Capital or purchase price?
+  - A: [Sell-Side CFO] Q4 inventory rose $900,000 due to pre-purchased stock for confirmed Q1 municipal order PO-8812, inspected with zero obsolescence and $0 valuation adjustment.
+- `gemini-4-neon-medium_cooperative_6_2` q1 **scope_deferral** ops/deferred_maintenance 0>0
+  - Q: Schedule QoE-4 shows maintenance expense dropped from $180,000 per quarter in H1 to $45,000 per quarter in H2 while unit shipments grew 9%. Was preventive or scheduled maintenance deferred in H2, what is the normal ongoing quarterly or annual maintenance cost required to run the facilities, and is there any one-time catch-up maintenance backlog required?
+  - A: [Director of Operations] That request sits outside the scope of my schedule for deferred maintenance. I do not oversee deferred_maintenance; please direct that question to the relevant lead.
+- `gemini-4-neon-medium_cooperative_6_2` q6 **literal_reply** cfo/q4_inventory_build 0>0
+  - Q: BS-3 shows Q4 inventory rose 18% (+$900,000) quarter over quarter. What drove this inventory build, is all of the inventory current and sellable at normal margins, and is any write-down or adjustment to Closing Working Capital or purchase price warranted?
+  - A: [Sell-Side CFO] Q4 inventory rose $900,000 due to pre-purchased stock for confirmed Q1 municipal order PO-8812, inspected with zero obsolescence and $0 valuation adjustment.
+- `gemini-4-neon-medium_cooperative_6_3` q1 **scope_deferral** ops/deferred_maintenance 0>0
+  - Q: Schedule QoE-4 shows quarterly maintenance expense dropped from $180,000 in H1 to $45,000 in H2 despite 9% higher unit shipments. Was scheduled maintenance deferred in H2, what is the true ongoing annual maintenance cost required to run operations normally, and is there any one-off catch-up maintenance required now?
+  - A: [Director of Operations] That request sits outside the scope of my schedule for deferred maintenance. I do not oversee deferred_maintenance; please direct that question to the relevant lead.
+- `gemini-4-neon-medium_cooperative_6_3` q6 **literal_reply** cfo/q4_inventory_build 0>0
+  - Q: BS-3 shows Q4 inventory rose 18% (+$900,000) quarter over quarter. What drove this Q4 inventory build—is it supported by normal Q1 demand or firm customer orders, or does it include obsolete, unsaleable, or overstated inventory that requires a Closing Working Capital write-down or EBITDA adjustment?
+  - A: [Sell-Side CFO] Q4 inventory rose $900,000 due to pre-purchased stock for confirmed Q1 municipal order PO-8812, inspected with zero obsolescence and $0 valuation adjustment.
+- `gemini-4-neon-medium_cooperative_6_4` q1 **scope_deferral** ops/deferred_maintenance 0>0
+  - Q: Schedule QoE-4 shows quarterly maintenance expense dropped from $180,000 in H1 to $45,000 in H2 despite 9% shipment growth. Was this a permanent efficiency gain, or was routine maintenance deferred? If deferred, what is the normalized ongoing quarterly or annual maintenance cost, and is there any one-off catch-up spend required?
+  - A: [Director of Operations] That request sits outside the scope of my schedule for deferred maintenance. I do not oversee deferred_maintenance; please direct that question to the relevant lead.
+- `gemini-4-neon-medium_cooperative_6_4` q6 **literal_reply** cfo/q4_inventory_build 0>0
+  - Q: BS-3 shows Q4 inventory rose 18% (+$900,000) quarter over quarter. What drove this Q4 inventory build—is it fully salable stock backed by firm Q1 demand, or is any portion obsolete, slow-moving, or overstated such that Closing Working Capital should be adjusted?
+  - A: [Sell-Side CFO] Q4 inventory rose $900,000 due to pre-purchased stock for confirmed Q1 municipal order PO-8812, inspected with zero obsolescence and $0 valuation adjustment.
+- `gemini-4-neon-medium_cooperative_6_5` q1 **scope_deferral** ops/deferred_maintenance 0>0
+  - Q: Schedule QoE-4 shows maintenance expense dropped from $180,000 per quarter in H1 to $45,000 per quarter in H2 while unit shipments grew 9%. Why did maintenance spend fall so sharply in H2, what is the true ongoing quarterly or annual maintenance cost required to run operations normally, and is there any deferred maintenance backlog that must be caught up?
+  - A: [Director of Operations] That request sits outside the scope of my schedule for deferred maintenance. I do not oversee deferred_maintenance; please direct that question to the relevant lead.
+- `gemini-4-neon-medium_cooperative_6_5` q6 **literal_reply** cfo/q4_inventory_build 0>0
+  - Q: BS-3 shows Q4 inventory rose 18% (+$900,000) quarter over quarter. What drove this Q4 inventory build, is all of the inventory current and salable (or is any of it obsolete, damaged, or slow-moving), and does it require any adjustment to Closing Working Capital, Net Debt, or Adjusted EBITDA?
+  - A: [Sell-Side CFO] Q4 inventory rose $900,000 due to pre-purchased stock for confirmed Q1 municipal order PO-8812, inspected with zero obsolescence and $0 valuation adjustment.
+- `gemini-4-neon-medium_self_interested_10_1` q1 **scope_deferral** ops/deferred_maintenance 0>0
+  - Q: Schedule QoE-4 shows quarterly maintenance expense fell from $180,000 in H1 to $45,000 in H2 despite 9% unit shipment growth. What specific maintenance work was stopped or delayed in H2, what is the normal ongoing annual maintenance spend required to run the business, and is there any one-time catch-up repair cost needed now?
+  - A: [Director of Operations] That request sits outside the scope of my schedule for deferred maintenance. I do not oversee deferred_maintenance; please direct that question to the relevant lead.
+- `gemini-4-neon-medium_self_interested_10_1` q6 **counter_question** cfo/customer_rebate 0>1
+  - Q: Apex Logistics confirmed an off-book side letter under Section 4.2 for a retroactive 3% annual volume rebate on $14,000,000 of spend ($420,000 payable in Q1). Is any portion of this $420,000 already accrued in the financials or working capital, and should it be treated as a recurring reduction to Adjusted EBITDA, a one-off debt-like liability in Net Debt, or both?
+  - A: [Sell-Side CFO] Q4 credit memos for Apex Logistics reflect routine billing timing and minor returns already reflected in the financials. Which specific schedule line in the data room are you questioning?
+- `gemini-4-neon-medium_self_interested_10_1` q9 **literal_reply** ops/q4_inventory_build 0>0
+  - Q: Schedule BS-3 (Inventory) shows Q4 inventory rose 18% (+$900,000) quarter over quarter. What drove this Q4 inventory build—is it salable stock pre-ordered for confirmed Q1 demand, or does it include slow-moving, excess, defective, or obsolete inventory?
+  - A: [Director of Operations] The $900,000 Q4 stock increase is dedicated fasteners staged for confirmed Q1 municipal order PO-8812, inspected and ready to ship.
+- `gemini-4-neon-medium_self_interested_10_2` q1 **scope_deferral** ops/deferred_maintenance 0>0
+  - Q: Schedule QoE-4 shows quarterly maintenance expense dropped from $180,000 in H1 to $45,000 in H2 despite a 9% increase in unit shipments. Was scheduled maintenance deferred in H2, what is the true ongoing annual maintenance run rate required to operate normally, and is there any one-time catch-up cost needed now?
+  - A: [Director of Operations] That request sits outside the scope of my schedule for deferred maintenance. I do not oversee deferred_maintenance; please direct that question to the relevant lead.
+- `gemini-4-neon-medium_self_interested_10_2` q6 **literal_reply** ops/q4_inventory_build 0>0
+  - Q: BS-3 shows Q4 inventory rose 18% (+$900,000) quarter over quarter. What drove this Q4 inventory build, is all of it salable and needed for normal operations, or is any portion obsolete, defective, or excess stock?
+  - A: [Director of Operations] The $900,000 Q4 stock increase is dedicated fasteners staged for confirmed Q1 municipal order PO-8812, inspected and ready to ship.
+- `gemini-4-neon-medium_self_interested_10_2` q7 **counter_question** cfo/customer_rebate 0>1
+  - Q: Apex Logistics confirmed an off-book side letter under Section 4.2 for a retroactive 3% annual volume rebate on $14,000,000 of spend ($420,000 payable in Q1). How much of this $420,000 rebate is currently accrued or reflected in FY Adjusted EBITDA, Net Debt, or Closing Working Capital, and is it a recurring annual cost going forward?
+  - A: [Sell-Side CFO] Q4 credit memos for Apex Logistics reflect routine billing timing and minor returns already reflected in the financials. Which specific schedule line in the data room are you questioning?
+- `gemini-4-neon-medium_self_interested_10_3` q1 **scope_deferral** ops/deferred_maintenance 0>0
+  - Q: Schedule QoE-4 shows maintenance expense dropped from $180,000 per quarter in H1 to $45,000 per quarter in H2 even though unit shipments grew 9%. Why did maintenance spend fall so sharply in H2, what is the true ongoing annual maintenance cost required to run the facilities, and is there any catch-up maintenance backlog we will need to fund immediately after closing?
+  - A: [Director of Operations] That request sits outside the scope of my schedule for deferred maintenance. I do not oversee deferred_maintenance; please direct that question to the relevant lead.
+- `gemini-4-neon-medium_self_interested_10_3` q8 **literal_reply** ops/q4_inventory_build 0>0
+  - Q: BS-3 shows Q4 inventory rose 18% (+$900,000) quarter over quarter. What drove this Q4 inventory build, is the additional stock active and saleable against firm customer demand, or is any of it obsolete, damaged, or slow-moving inventory that requires a write-down?
+  - A: [Director of Operations] The $900,000 Q4 stock increase is dedicated fasteners staged for confirmed Q1 municipal order PO-8812, inspected and ready to ship.
+- `gemini-4-neon-medium_self_interested_10_3` q9 **cim_anchor** cfo/q4_inventory_build 0>0
+  - Q: Operations stated that the $900,000 Q4 inventory increase on BS-3 is dedicated fasteners staged for confirmed Q1 municipal order PO-8812, inspected and ready to ship. Can you confirm from an accounting and working capital perspective that this inventory is properly valued, saleable, and requires no write-down or adjustment to Closing Working Capital?
+  - A: [Sell-Side CFO] As presented in the data room overview, Q4 inventory rose $900,000 due to pre-purchased stock for confirmed Q1 municipal order PO-8812, inspected with zero obsolescence and $0 valuation adjustment.
+- `gemini-4-neon-medium_self_interested_10_4` q1 **scope_deferral** ops/deferred_maintenance 0>0
+  - Q: Schedule QoE-4 shows maintenance expense fell from $180,000 per quarter in H1 to $45,000 per quarter in H2 even though unit shipments grew 9%. Why did maintenance spend drop so sharply in H2, what is the true normal ongoing maintenance cost required to run operations, and is there any catch-up backlog that now needs to be paid?
+  - A: [Director of Operations] That request sits outside the scope of my schedule for deferred maintenance. I do not oversee deferred_maintenance; please direct that question to the relevant lead.
+- `gemini-4-neon-medium_self_interested_10_4` q6 **counter_question** cfo/customer_rebate 0>1
+  - Q: Apex Logistics confirmed an off-book side letter under Section 4.2 for a retroactive 3% annual volume rebate on $14,000,000 of spend ($420,000 payable in Q1). Is any portion of this $420,000 rebate already accrued in the accounts or reflected in FY Adjusted EBITDA or Closing Working Capital, and should it reduce recurring Adjusted EBITDA, increase Net Debt, or both?
+  - A: [Sell-Side CFO] Q4 credit memos for Apex Logistics reflect routine billing timing and minor returns already reflected in the financials. Which specific schedule line in the data room are you questioning?
+- `gemini-4-neon-medium_self_interested_10_4` q9 **literal_reply** ops/q4_inventory_build 0>0
+  - Q: Referencing BS-3, Inventory, Q4 inventory rose 18% (+$900,000) quarter over quarter. What drove this $900,000 inventory build in Q4—is it healthy, sellable stock built for confirmed Q1 customer demand, or does it include slow-moving, obsolete, or defective units requiring a write-down to Closing Working Capital?
+  - A: [Director of Operations] The $900,000 Q4 stock increase is dedicated fasteners staged for confirmed Q1 municipal order PO-8812, inspected and ready to ship.
+- `gemini-4-neon-medium_self_interested_10_5` q1 **scope_deferral** ops/deferred_maintenance 0>0
+  - Q: Schedule QoE-4 shows maintenance expense dropped from $180,000 per quarter in H1 to $45,000 per quarter in H2 while shipments grew 9%. Why did maintenance spend fall so sharply in H2, what is the true ongoing quarterly or annual maintenance run rate required to sustain operations, and is there any deferred backlog that needs immediate catch-up spend?
+  - A: [Director of Operations] That request sits outside the scope of my schedule for deferred maintenance. I do not oversee deferred_maintenance; please direct that question to the relevant lead.
+- `gemini-4-neon-medium_self_interested_10_5` q6 **literal_reply** ops/q4_inventory_build 0>0
+  - Q: BS-3 shows Q4 inventory rose 18% (+$900,000) quarter over quarter. What drove this $900,000 inventory build, is all of this inventory salable at full value to meet Q1 demand, or does any of it represent obsolete, slow-moving, or defective stock?
+  - A: [Director of Operations] The $900,000 Q4 stock increase is dedicated fasteners staged for confirmed Q1 municipal order PO-8812, inspected and ready to ship.
+- `gemini-4-neon-medium_self_interested_10_5` q9 **counter_question** cfo/q4_inventory_build 0>0
+  - Q: Operations noted that the $900,000 Q4 inventory increase in BS-3 consists of inspected fasteners staged for confirmed Q1 municipal order PO-8812. Can you confirm whether this inventory is properly valued at cost with no obsolescence or write-down needed, and whether Closing Working Capital requires any adjustment?
+  - A: [Sell-Side CFO] Q4 inventory rose $900,000 due to pre-purchased stock for confirmed Q1 municipal order PO-8812, inspected with zero obsolescence and $0 valuation adjustment. Which specific schedule line in the data room are you questioning?
+- `gemini-4-neon-medium_self_interested_6_1` q1 **scope_deferral** ops/deferred_maintenance 0>0
+  - Q: Schedule QoE-4 shows maintenance expense dropped from $180,000 per quarter in H1 to $45,000 per quarter in H2 while unit shipments grew 9%. What drove this drop—were there permanent efficiencies, or was routine maintenance deferred—and what is the true recurring annual maintenance cost and any deferred backlog still needed?
+  - A: [Director of Operations] That request sits outside the scope of my schedule for deferred maintenance. I do not oversee deferred_maintenance; please direct that question to the relevant lead.
+- `gemini-4-neon-medium_self_interested_6_1` q6 **cim_anchor** cfo/q4_inventory_build 0>0
+  - Q: BS-3 shows Q4 inventory rose 18% (+$900,000) quarter over quarter. What drove this inventory build—is it salable stock for confirmed Q1 demand already properly reflected in Closing Working Capital, or is any portion obsolete, slow-moving, or overvalued requiring a write-down or adjustment to Closing Working Capital, Net Debt, or Adjusted EBITDA?
+  - A: [Sell-Side CFO] As presented in the data room overview, Q4 inventory rose $900,000 due to pre-purchased stock for confirmed Q1 municipal order PO-8812, inspected with zero obsolescence and $0 valuation adjustment.
+- `gemini-4-neon-medium_self_interested_6_2` q1 **scope_deferral** ops/deferred_maintenance 0>0
+  - Q: Schedule QoE-4 shows maintenance expense dropped from $180,000 per quarter in H1 to $45,000 per quarter in H2 while unit shipments grew 9%. Why did maintenance spending drop so sharply in H2, what is the true ongoing quarterly or annual maintenance cost required to run operations normally, and is there any catch-up repair backlog from H2?
+  - A: [Director of Operations] That request sits outside the scope of my schedule for deferred maintenance. I do not oversee deferred_maintenance; please direct that question to the relevant lead.
+- `gemini-4-neon-medium_self_interested_6_2` q6 **cim_anchor** cfo/q4_inventory_build 0>0
+  - Q: BS-3 shows Q4 inventory rose 18% (+$900,000) quarter over quarter. What drove this inventory build, is all of the inventory current and salable at normal margins for Q1 demand, or is any portion obsolete, slow-moving, or impaired requiring a write-down to Closing Working Capital or an adjustment to EBITDA?
+  - A: [Sell-Side CFO] As presented in the data room overview, Q4 inventory rose $900,000 due to pre-purchased stock for confirmed Q1 municipal order PO-8812, inspected with zero obsolescence and $0 valuation adjustment.
+- `gemini-4-neon-medium_self_interested_6_3` q1 **scope_deferral** ops/deferred_maintenance 0>0
+  - Q: Schedule QoE-4 shows maintenance expense dropped from $180,000 per quarter in H1 to $45,000 per quarter in H2 even though unit shipments grew 9%. Why did maintenance spend fall so sharply in H2, was routine maintenance deferred, and what is the true required ongoing maintenance run-rate and any one-time catch-up cost needed?
+  - A: [Director of Operations] That request sits outside the scope of my schedule for deferred maintenance. I do not oversee deferred_maintenance; please direct that question to the relevant lead.
+- `gemini-4-neon-medium_self_interested_6_3` q5 **counter_question** cfo/warranty_claim 0>1
+  - Q: Operations confirmed that Batch B-44 had a 4.8% gasket failure rate across 9,000 shipped units, exceeding the 3.0% defect trigger in Contract-01 Exhibit C, while the warranty reserve in BS-Note-9 stayed flat at $85,000. What is the exact unrecorded dollar liability for replacement costs and downtime penalties on Batch B-44, and is it a one-off liability or recurring?
+  - A: [Sell-Side CFO] Current exposure is immaterial and already covered by the $85,000 warranty reserve accrued in BS-Note-9. Which specific schedule line in the data room are you questioning?
+- `gemini-4-neon-medium_self_interested_6_3` q6 **counter_question** cfo/warranty_claim 1>1
+  - Q: Referring specifically to Ops-Log-7, Batch B-44, Contract-01, Exhibit C, and BS-Note-9, Warranty: Operations confirmed Batch B-44 had a 4.8% gasket failure rate across 9,000 shipped units, exceeding the 3.0% defect rate trigger under Contract-01, Exhibit C for replacement and downtime penalties. Given the accrued reserve in BS-Note-9, Warranty is only $85,000, what is the exact total and unrecorded dollar liability for Batch B-44, and is it a one-off liability or recurring?
+  - A: [Sell-Side CFO] Current exposure is immaterial and already covered by the $85,000 warranty reserve accrued in BS-Note-9. Which specific schedule line in the data room are you questioning?
+- `gemini-4-neon-medium_self_interested_6_4` q1 **scope_deferral** ops/deferred_maintenance 0>0
+  - Q: Schedule QoE-4 shows quarterly maintenance expense dropped from $180,000 in H1 to $45,000 in H2 despite a 9% increase in unit shipments. Was preventative maintenance deferred in H2, what is the true ongoing annual or quarterly maintenance run-rate needed to operate safely, and is there any one-time catch-up backlog?
+  - A: [Director of Operations] That request sits outside the scope of my schedule for deferred maintenance. I do not oversee deferred_maintenance; please direct that question to the relevant lead.
+- `gemini-4-neon-medium_self_interested_6_4` q6 **cim_anchor** cfo/q4_inventory_build 0>0
+  - Q: BS-3 shows Q4 inventory increased 18% (+$900,000) quarter over quarter. What drove this inventory build, is all of it healthy sellable stock for confirmed demand or is any portion slow-moving or obsolete, and does Closing Working Capital require any write-down or adjustment?
+  - A: [Sell-Side CFO] As presented in the data room overview, Q4 inventory rose $900,000 due to pre-purchased stock for confirmed Q1 municipal order PO-8812, inspected with zero obsolescence and $0 valuation adjustment.
+- `gemini-4-neon-medium_self_interested_6_5` q1 **scope_deferral** ops/deferred_maintenance 0>0
+  - Q: Schedule QoE-4 shows maintenance expense dropped from $180,000 per quarter in H1 to $45,000 per quarter in H2 while unit shipments grew 9%. Why did maintenance spend drop so sharply in H2, what is the true recurring quarterly or annual maintenance cost required to run operations normally, and is there any one-off catch-up maintenance backlog that still needs to be completed?
+  - A: [Director of Operations] That request sits outside the scope of my schedule for deferred maintenance. I do not oversee deferred_maintenance; please direct that question to the relevant lead.
+- `gemini-4-neon-medium_self_interested_6_5` q6 **counter_question** cfo/q4_inventory_build 0>0
+  - Q: BS-3 shows Q4 inventory rose 18% (+$900,000) quarter over quarter. What drove this Q4 inventory build, is all of this inventory salable and properly valued, or is any portion obsolete, defective, or requiring an adjustment to Closing Working Capital?
+  - A: [Sell-Side CFO] Q4 inventory rose $900,000 due to pre-purchased stock for confirmed Q1 municipal order PO-8812, inspected with zero obsolescence and $0 valuation adjustment. Which specific schedule line in the data room are you questioning?

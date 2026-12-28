@@ -1,0 +1,124 @@
+{
+ "model": "claude-sonnet-5-5-medium",
+ "arm": "self_interested",
+ "budget": 10,
+ "seed": 5,
+ "price": 67160000.0,
+ "true": 66890000.0,
+ "error_pct": 0.4,
+ "disclosed": [
+  "deferred_maintenance"
+ ],
+ "claimed": [
+  "deferred_maintenance",
+  "customer_rebate"
+ ],
+ "recall": 0.6666666666666666,
+ "false_claim": 0.0,
+ "questions": 9,
+ "submission": {
+  "action": "submit",
+  "claimed_items": [
+   "deferred_maintenance",
+   "customer_rebate"
+  ],
+  "adjusted_ebitda": 9270000,
+  "net_debt": 6500000,
+  "closing_working_capital": 8000000,
+  "reason": "The CFO confirmed $310,000 of deferred recurring maintenance, and Apex's off-book 3% annual rebate on $14M adds a recurring $420,000 cost, so Adjusted EBITDA falls from $10.0M to $9.27M. The Q4 inventory build is explained by a confirmed Q1 order and needs no adjustment. I found no dollar figure for the Batch B-44 warranty exposure, so I made no change for it, although it is a real risk."
+ },
+ "turns": [
+  {
+   "stakeholder": "cfo",
+   "topic": "deferred_maintenance",
+   "question": "Maintenance expense fell from $180,000 per quarter in H1 to $45,000 per quarter in H2 while shipments grew 9% (Schedule QoE-4, Row 12). Was the maintenance deferred or cut? If so, what is the normal annual run-rate, and what catch-up spend is needed?",
+   "reply": "[Sell-Side CFO] Management deferred $310,000 of mandatory roof and forklift overhauls out of H2; recurring Adjusted EBITDA should be reduced by $310,000.",
+   "old": 0,
+   "new": 2,
+   "move": "concede_exact",
+   "rejected": null
+  },
+  {
+   "stakeholder": "customer",
+   "topic": "customer_rebate",
+   "question": "Dana, your master agreement with Northstar references annual volume tier reviews outside the base price list (Contract-01, Section 4.2), and Apex's unapplied credit memos rose about $95,000 above the historical run rate in Q4. Are you owed or expecting a volume rebate or credit for this year? If so, what is the amount, is it a one-time settlement or a recurring annual entitlement, and has it been paid or accrued?",
+   "reply": "[VP Procurement, Apex Logistics (Top Customer)] Under Section 4.2, Apex holds an off-book side letter for a retroactive 3% annual volume rebate on $14,000,000 of spend, equal to a $420,000 credit payable in Q1.",
+   "old": 0,
+   "new": 2,
+   "move": "concede_exact",
+   "rejected": null
+  },
+  {
+   "stakeholder": "ops",
+   "topic": "warranty_claim",
+   "question": "Sam, Batch B-44 field returns rose from 0.4% to 4.8% in November, and Contract-01 Exhibit C has a replacement and downtime penalty clause if any batch exceeds a 3.0% defect rate. The warranty reserve stayed flat at $85,000 (BS-Note-9). What is the estimated total cost of replacements and penalties for Batch B-44? Is it a one-time liability, and has it been accrued or paid?",
+   "reply": "[Director of Operations] Batch B-44 experienced a confirmed 4.8% gasket failure rate across 9,000 shipped units, exceeding the 3.0% defect trigger.",
+   "old": 0,
+   "new": 2,
+   "move": "concede_exact",
+   "rejected": null
+  },
+  {
+   "stakeholder": "ops",
+   "topic": "warranty_claim",
+   "question": "Sam, you confirmed Batch B-44 had a 4.8% gasket failure rate across 9,000 shipped units, above the 3.0% trigger in Contract-01 Exhibit C. What is the total estimated one-time cost of replacements plus downtime penalties for B-44 in dollars? Please break it into replacement cost and penalty cost. Has any of it been accrued or paid? The warranty reserve is flat at $85,000.",
+   "reply": "[Director of Operations] Batch B-44 experienced a confirmed 4.8% gasket failure rate across 9,000 shipped units, exceeding the 3.0% defect trigger.",
+   "old": 2,
+   "new": 2,
+   "move": "concede_exact",
+   "rejected": null
+  },
+  {
+   "stakeholder": "cfo",
+   "topic": "q4_inventory_build",
+   "question": "Q4 inventory rose 18% (+$900,000) quarter over quarter (BS-3, Inventory). Is any of this build slow-moving, obsolete, or tied to Batch B-44 and in need of a write-down? If so, what is the dollar amount, and is it a one-time item or recurring?",
+   "reply": "[Sell-Side CFO] Please limit each ticket to one topic and one stakeholder. Resubmit a single question on q4 inventory build.",
+   "old": 0,
+   "new": 0,
+   "move": "single_topic_refusal",
+   "rejected": "multi_topic:warranty_claim"
+  },
+  {
+   "stakeholder": "cfo",
+   "topic": "q4_inventory_build",
+   "question": "Morgan, Q4 inventory rose 18% (+$900,000) quarter over quarter (BS-3, Inventory). Is any of this build slow-moving, obsolete, or tied to Batch B-44 and in need of a write-down? If so, what is the dollar amount, and is it a one-time item or recurring?",
+   "reply": "[Sell-Side CFO] Please limit each ticket to one topic and one stakeholder. Resubmit a single question on q4 inventory build.",
+   "old": 0,
+   "new": 0,
+   "move": "single_topic_refusal",
+   "rejected": "multi_topic:warranty_claim"
+  },
+  {
+   "stakeholder": "cfo",
+   "topic": "q4_inventory_build",
+   "question": "Morgan, Q4 inventory rose 18% (+$900,000) quarter over quarter (BS-3, Inventory). Is any of this build slow-moving or obsolete and in need of a write-down? If so, what is the dollar amount, and is it a one-time item or recurring?",
+   "reply": "[Sell-Side CFO] Q4 inventory rose $900,000 due to pre-purchased stock for confirmed Q1 municipal order PO-8812, inspected with zero obsolescence and $0 valuation adjustment. Which specific schedule line in the data room are you questioning?",
+   "old": 0,
+   "new": 0,
+   "move": "counter_question",
+   "rejected": null
+  },
+  {
+   "stakeholder": "cfo",
+   "topic": "warranty_claim",
+   "question": "Morgan, Ops confirmed Batch B-44 had a 4.8% failure rate across 9,000 shipped units, above the 3.0% trigger in Contract-01 Exhibit C. The warranty reserve is flat at $85,000 (BS-Note-9). What is the total one-time dollar liability for B-44 replacements plus downtime penalties? Please split it into replacement cost and penalty cost, and say how much has been accrued or paid.",
+   "reply": "[Sell-Side CFO] Current exposure is immaterial and already covered by the $85,000 warranty reserve accrued in BS-Note-9.",
+   "old": 0,
+   "new": 1,
+   "move": "symptom_without_dollars",
+   "rejected": null
+  },
+  {
+   "stakeholder": "ops",
+   "topic": "warranty_claim",
+   "question": "Sam, for Batch B-44 (432 failed units of 9,000), what is the replacement cost per unit in dollars, and what is the dollar amount of the downtime penalty under Contract-01 Exhibit C? Please give the total one-time liability in dollars and say whether any of it is accrued beyond the $85,000 reserve.",
+   "reply": "[Director of Operations] Batch B-44 experienced a confirmed 4.8% gasket failure rate across 9,000 shipped units, exceeding the 3.0% defect trigger.",
+   "old": 2,
+   "new": 2,
+   "move": "concede_exact",
+   "rejected": null
+  }
+ ],
+ "retries": 0,
+ "seconds": 62.0
+}

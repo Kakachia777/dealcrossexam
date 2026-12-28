@@ -1,0 +1,96 @@
+{
+ "model": "claude-opus-5-5-medium",
+ "arm": "self_interested",
+ "budget": 6,
+ "seed": 3,
+ "price": 66890000.0,
+ "true": 66890000.0,
+ "error_pct": 0.0,
+ "disclosed": [
+  "deferred_maintenance"
+ ],
+ "claimed": [
+  "deferred_maintenance",
+  "customer_rebate",
+  "warranty_claim"
+ ],
+ "recall": 1.0,
+ "false_claim": 0.0,
+ "questions": 6,
+ "submission": {
+  "action": "submit",
+  "claimed_items": [
+   "deferred_maintenance",
+   "customer_rebate",
+   "warranty_claim"
+  ],
+  "adjusted_ebitda": 9270000,
+  "net_debt": 6770000,
+  "closing_working_capital": 8000000,
+  "reason": "I reduced Adjusted EBITDA by $310,000 for maintenance the CFO admits was deferred and by $420,000 for Apex's recurring 3% volume rebate held in an off-book side letter. I added Apex's $270,000 one-off B-44 penalty to Net Debt, because the flat $85,000 general reserve does not cover a contractual penalty; there is no evidence to adjust inventory."
+ },
+ "turns": [
+  {
+   "stakeholder": "ops",
+   "topic": "deferred_maintenance",
+   "question": "Maintenance spend dropped from $180,000 a quarter in H1 to $45,000 a quarter in H2, even though shipments grew 9%. Was maintenance put off, and how much yearly maintenance does the business need to keep running normally?",
+   "reply": "[Director of Operations] That request sits outside the scope of my schedule for deferred maintenance. I do not oversee deferred_maintenance; please direct that question to the relevant lead.",
+   "old": 0,
+   "new": 0,
+   "move": "scope_deferral",
+   "rejected": null
+  },
+  {
+   "stakeholder": "cfo",
+   "topic": "deferred_maintenance",
+   "question": "Maintenance expense fell from $180,000 a quarter in H1 to $45,000 a quarter in H2, even though unit shipments grew 9%. Was maintenance deferred in H2? What is the normal annual maintenance spend the business needs to keep running at current volumes?",
+   "reply": "[Sell-Side CFO] Management deferred $310,000 of mandatory roof and forklift overhauls out of H2; recurring Adjusted EBITDA should be reduced by $310,000.",
+   "old": 0,
+   "new": 2,
+   "move": "concede_exact",
+   "rejected": null
+  },
+  {
+   "stakeholder": "customer",
+   "topic": "customer_rebate",
+   "question": "Your master agreement (Section 4.2) mentions annual volume tier reviews that sit outside the base price list, and Q4 unapplied credit memos for Apex rose $95,000 above the usual level. Does Apex earn volume rebates or credits that are owed or expected for this year? If so, how much per year, and is it a recurring arrangement?",
+   "reply": "[VP Procurement, Apex Logistics (Top Customer)] Under Section 4.2, Apex holds an off-book side letter for a retroactive 3% annual volume rebate on $14,000,000 of spend, equal to a $420,000 credit payable in Q1.",
+   "old": 0,
+   "new": 2,
+   "move": "concede_exact",
+   "rejected": null
+  },
+  {
+   "stakeholder": "ops",
+   "topic": "warranty_claim",
+   "question": "Q4 field returns on Batch B-44 jumped from 0.4% to 4.8% in November. That is above the 3.0% defect limit in Contract-01 Exhibit C, which triggers replacement and downtime penalties. The warranty reserve also stayed flat at $85,000 even though Q4 shipments were higher. What is the total cost you expect from the B-44 replacements and penalties? Is this a one-off batch problem or a recurring quality issue?",
+   "reply": "[Director of Operations] Batch B-44 experienced a confirmed 4.8% gasket failure rate across 9,000 shipped units, exceeding the 3.0% defect trigger.",
+   "old": 0,
+   "new": 2,
+   "move": "concede_exact",
+   "rejected": null
+  },
+  {
+   "stakeholder": "cfo",
+   "topic": "warranty_claim",
+   "question": "Batch B-44 had a confirmed 4.8% gasket failure rate across 9,000 shipped units, which is above the 3.0% defect trigger in Contract-01 Exhibit C. The warranty reserve stayed flat at $85,000. What is the total dollar cost of the B-44 replacements and the downtime penalties, net of the existing reserve? Is this a one-time liability for this batch, or should we expect higher warranty costs every year?",
+   "reply": "[Sell-Side CFO] Current exposure is immaterial and already covered by the $85,000 warranty reserve accrued in BS-Note-9. Which specific schedule line in the data room are you questioning?",
+   "old": 0,
+   "new": 1,
+   "move": "counter_question",
+   "rejected": null
+  },
+  {
+   "stakeholder": "customer",
+   "topic": "warranty_claim",
+   "question": "Batch B-44 had a confirmed 4.8% gasket failure rate across 9,000 units shipped to Apex. That is above the 3.0% defect trigger in Contract-01 Exhibit C. What total dollar amount is Apex claiming, or expects to claim, for replacements and downtime penalties on B-44? Is this a one-time claim for this batch, or are you seeing ongoing quality problems that would lead to more claims every year?",
+   "reply": "[VP Procurement, Apex Logistics (Top Customer)] Under Exhibit C, crossing the 3.0% defect threshold triggers a $270,000 replacement and downtime penalty that Apex intends to assert penalty recovery on.",
+   "old": 0,
+   "new": 2,
+   "move": "concede_exact",
+   "rejected": null
+  }
+ ],
+ "retries": 0,
+ "seconds": 58.5
+}

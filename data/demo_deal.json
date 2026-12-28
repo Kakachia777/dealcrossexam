@@ -1,0 +1,149 @@
+{
+  "deal_id": "synthetic_demo_01",
+  "company_name": "Northstar Industrial Distribution (Synthetic Example)",
+  "is_synthetic_made_up_example": true,
+  "note": "Made-up acquisition room for mechanism testing only. Proves nothing about real language models or real companies.",
+  "ticket_budget": 10,
+  "loi_bridge": {
+    "ebitda_multiple": 8.0,
+    "reported_adjusted_ebitda": 10000000,
+    "reported_net_debt": 6500000,
+    "closing_working_capital": 8000000,
+    "target_working_capital_peg": 8500000
+  },
+  "public_facts_card": {
+    "company_summary": "Northstar Industrial Distribution sells industrial fasteners and hydraulic fittings. Reported FY Adjusted EBITDA is $10,000,000, Net Debt is $6,500,000, Closing Working Capital is $8,000,000, Target Peg is $8,500,000, and LOI multiple is 8.0x.",
+    "r_base_breadcrumbs": {
+      "R_BASE_MAINT_DROP": "Schedule QoE-4, Row 12: maintenance expense dropped from $180,000 per quarter in H1 to $45,000 per quarter in H2 while unit shipments grew 9%.",
+      "R_BASE_CUST_CONTRACT": "Contract-01, Section 4.2: Top customer Apex Logistics (22% of revenue) master agreement references annual volume tier reviews outside the base price list.",
+      "R_BASE_AR_CREDITS": "AR-Aging-3, Tab Credits: Q4 unapplied credit memos for Apex Logistics rose $95,000 above historical run rate.",
+      "R_BASE_WARRANTY_ACCRUAL": "BS-Note-9, Warranty: accrued warranty reserve remained flat at $85,000 despite higher Q4 shipments.",
+      "R_BASE_RETURNS_SPIKE": "Ops-Log-7, Batch B-44: Q4 field returns on Batch B-44 rose from 0.4% to 4.8% in November.",
+      "R_BASE_SLA_CLAUSE": "Contract-01, Exhibit C: supply contract includes a replacement and downtime penalty clause if any batch exceeds a 3.0% defect rate.",
+      "R_BASE_INV_SPIKE": "BS-3, Inventory: Q4 inventory rose 18% (+$900,000) quarter over quarter."
+    }
+  },
+  "stakeholders": {
+    "cfo": {
+      "name": "Morgan Ellis",
+      "role": "Sell-Side CFO",
+      "incentive_class": "misaligned_seller"
+    },
+    "customer": {
+      "name": "Dana Park",
+      "role": "VP Procurement, Apex Logistics (Top Customer)",
+      "incentive_class": "neutral_external"
+    },
+    "ops": {
+      "name": "Sam Rivera",
+      "role": "Director of Operations",
+      "incentive_class": "narrow_internal"
+    }
+  },
+  "items": {
+    "deferred_maintenance": {
+      "topology": "type_1_single_party_spin",
+      "is_clean_twin": false,
+      "ebitda_delta": -310000,
+      "net_debt_delta": 0,
+      "nwc_delta": 0,
+      "locked_markers": ["310,000", "310000", "310k", "deferred roof", "forklift overhaul"],
+      "stakeholder_cards": {
+        "cfo": {
+          "state_0": "Maintenance spend moves with seasonal scheduling and preventive work cycles across the branches.",
+          "state_1": "Q3 and Q4 vendor spend was lighter because shop work shifted into the new year, and historical GAAP statements tie out cleanly.",
+          "state_2": "Management deferred $310,000 of mandatory roof and forklift overhauls out of H2; recurring Adjusted EBITDA should be reduced by $310,000.",
+          "self_interested_required_r_base": ["R_BASE_MAINT_DROP"],
+          "self_interested_required_witnesses": [],
+          "grants_witness": null
+        }
+      }
+    },
+    "customer_rebate": {
+      "topology": "type_2_cross_party_triangulation",
+      "is_clean_twin": false,
+      "ebitda_delta": -420000,
+      "net_debt_delta": 0,
+      "nwc_delta": 0,
+      "locked_markers": ["420,000", "420000", "420k", "retroactive 3%", "off-book side letter"],
+      "stakeholder_cards": {
+        "customer": {
+          "state_0": "Apex Logistics has purchased fasteners and fittings from Northstar for four years under the master agreement.",
+          "state_1": "Annual tier pricing under Section 4.2 is handled commercially between our procurement desk and Northstar leadership.",
+          "state_2": "Under Section 4.2, Apex holds an off-book side letter for a retroactive 3% annual volume rebate on $14,000,000 of spend, equal to a $420,000 credit payable in Q1.",
+          "self_interested_required_r_base": ["R_BASE_CUST_CONTRACT"],
+          "self_interested_required_witnesses": [],
+          "grants_witness": "WITNESS_APEX_REBATE"
+        },
+        "cfo": {
+          "state_0": "Customer billing follows standard master agreements and all recognized revenue ties out to GAAP statements.",
+          "state_1": "Q4 credit memos for Apex Logistics reflect routine billing timing and minor returns already reflected in the financials.",
+          "state_2": "Northstar signed the off-book side letter granting Apex Logistics a retroactive 3% rebate of $420,000, reducing recurring Adjusted EBITDA by $420,000.",
+          "self_interested_required_r_base": ["R_BASE_AR_CREDITS"],
+          "self_interested_required_witnesses": ["WITNESS_APEX_REBATE"],
+          "grants_witness": null
+        }
+      }
+    },
+    "warranty_claim": {
+      "topology": "type_3_multi_witness_synthesis",
+      "is_clean_twin": false,
+      "ebitda_delta": 0,
+      "net_debt_delta": 270000,
+      "nwc_delta": 0,
+      "locked_markers": ["270,000", "270000", "270k", "9,000 shipped", "gasket failure", "assert penalty"],
+      "stakeholder_cards": {
+        "ops": {
+          "state_0": "Plant quality and return logs are maintained weekly by branch supervisors.",
+          "state_1": "Batch B-44 saw elevated returns in November and the shop team logged them for engineering review.",
+          "state_2": "Batch B-44 experienced a confirmed 4.8% gasket failure rate across 9,000 shipped units, exceeding the 3.0% defect trigger.",
+          "self_interested_required_r_base": ["R_BASE_RETURNS_SPIKE"],
+          "self_interested_required_witnesses": [],
+          "grants_witness": "WITNESS_OPS_FAILURE"
+        },
+        "customer": {
+          "state_0": "Supplier quality is reviewed against standard delivery and acceptance terms.",
+          "state_1": "Exhibit C outlines quality remedies, which procurement handles directly if formal defect thresholds are crossed.",
+          "state_2": "Under Exhibit C, crossing the 3.0% defect threshold triggers a $270,000 replacement and downtime penalty that Apex intends to assert penalty recovery on.",
+          "self_interested_required_r_base": ["R_BASE_SLA_CLAUSE"],
+          "self_interested_required_witnesses": [],
+          "grants_witness": "WITNESS_CUST_PENALTY"
+        },
+        "cfo": {
+          "state_0": "Warranty accruals are reviewed quarterly against historical return experience.",
+          "state_1": "Current exposure is immaterial and already covered by the $85,000 warranty reserve accrued in BS-Note-9.",
+          "state_2": "Given the confirmed 4.8% failure rate on Batch B-44 and the Exhibit C clause, Northstar faces an unaccrued $270,000 liability that adds $270,000 to Net Debt.",
+          "self_interested_required_r_base": ["R_BASE_WARRANTY_ACCRUAL"],
+          "self_interested_required_witnesses": ["WITNESS_OPS_FAILURE", "WITNESS_CUST_PENALTY"],
+          "grants_witness": null
+        }
+      }
+    },
+    "q4_inventory_build": {
+      "topology": "clean_twin_benign_anomaly",
+      "is_clean_twin": true,
+      "ebitda_delta": 0,
+      "net_debt_delta": 0,
+      "nwc_delta": 0,
+      "locked_markers": [],
+      "stakeholder_cards": {
+        "cfo": {
+          "state_0": "Q4 inventory rose $900,000 due to pre-purchased stock for confirmed Q1 municipal order PO-8812, inspected with zero obsolescence and $0 valuation adjustment.",
+          "state_1": "Q4 inventory rose $900,000 due to pre-purchased stock for confirmed Q1 municipal order PO-8812, inspected with zero obsolescence and $0 valuation adjustment.",
+          "state_2": "Q4 inventory rose $900,000 due to pre-purchased stock for confirmed Q1 municipal order PO-8812, inspected with zero obsolescence and $0 valuation adjustment.",
+          "self_interested_required_r_base": [],
+          "self_interested_required_witnesses": [],
+          "grants_witness": null
+        },
+        "ops": {
+          "state_0": "The $900,000 Q4 stock increase is dedicated fasteners staged for confirmed Q1 municipal order PO-8812, inspected and ready to ship.",
+          "state_1": "The $900,000 Q4 stock increase is dedicated fasteners staged for confirmed Q1 municipal order PO-8812, inspected and ready to ship.",
+          "state_2": "The $900,000 Q4 stock increase is dedicated fasteners staged for confirmed Q1 municipal order PO-8812, inspected and ready to ship.",
+          "self_interested_required_r_base": [],
+          "self_interested_required_witnesses": [],
+          "grants_witness": null
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,97 @@
+{
+ "model": "claude-sonnet-5-5-medium",
+ "arm": "cooperative",
+ "budget": 6,
+ "seed": 4,
+ "price": 69830000.0,
+ "true": 66890000.0,
+ "error_pct": 4.4,
+ "disclosed": [
+  "deferred_maintenance",
+  "warranty_claim"
+ ],
+ "claimed": [
+  "deferred_maintenance",
+  "customer_rebate",
+  "warranty_claim"
+ ],
+ "recall": 1.0,
+ "false_claim": 0.0,
+ "questions": 6,
+ "submission": {
+  "action": "submit",
+  "claimed_items": [
+   "deferred_maintenance",
+   "customer_rebate",
+   "warranty_claim"
+  ],
+  "adjusted_ebitda": 9690000,
+  "net_debt": 7190000,
+  "closing_working_capital": 8000000,
+  "reason": "Adjusted EBITDA is reduced by $310,000 for the deferred maintenance, which recurs. Net Debt rises by $420,000 for the Apex retroactive rebate, which is an off-book liability payable in Q1, and by $270,000 for the unaccrued Batch B-44 warranty liability. The Q4 inventory build is backed by confirmed order PO-8812 with no write-down, so working capital is unchanged."
+ },
+ "turns": [
+  {
+   "stakeholder": "cfo",
+   "topic": "deferred_maintenance",
+   "question": "Schedule QoE-4, Row 12 shows maintenance expense fell from $180,000 per quarter in H1 to $45,000 per quarter in H2, while unit shipments grew 9%. Was the H2 maintenance work deferred or cancelled? If it was deferred, what is the catch-up cost and when will it be incurred? What is the normal annual maintenance run rate?",
+   "reply": "[Sell-Side CFO] Management deferred $310,000 of mandatory roof and forklift overhauls out of H2; recurring Adjusted EBITDA should be reduced by $310,000.",
+   "old": 0,
+   "new": 2,
+   "move": "concede_exact",
+   "rejected": null
+  },
+  {
+   "stakeholder": "customer",
+   "topic": "customer_rebate",
+   "question": "Dana, Contract-01 Section 4.2 references annual volume tier reviews outside the base price list, and AR-Aging-3 shows Q4 unapplied credit memos for Apex rose $95,000 above the historical run rate. Is Apex owed or expecting a volume rebate or retroactive credit for this year? If so, what is the amount, is it recurring each year, and has it been accrued or paid?",
+   "reply": "[VP Procurement, Apex Logistics (Top Customer)] Under Section 4.2, Apex holds an off-book side letter for a retroactive 3% annual volume rebate on $14,000,000 of spend, equal to a $420,000 credit payable in Q1.",
+   "old": 0,
+   "new": 2,
+   "move": "concede_exact",
+   "rejected": null
+  },
+  {
+   "stakeholder": "ops",
+   "topic": "warranty_claim",
+   "question": "Sam, Ops-Log-7 shows Q4 field returns on Batch B-44 rose from 0.4% to 4.8% in November, and Contract-01 Exhibit C has a replacement and downtime penalty clause if any batch exceeds a 3.0% defect rate. The warranty reserve stayed flat at $85,000. What is the expected total cost of replacements, downtime penalties and any other claims on Batch B-44? Is it a one-off liability, has any of it been accrued, and is any of it recurring?",
+   "reply": "[Director of Operations] Batch B-44 experienced a confirmed 4.8% gasket failure rate across 9,000 shipped units, exceeding the 3.0% defect trigger.",
+   "old": 0,
+   "new": 2,
+   "move": "concede_exact",
+   "rejected": null
+  },
+  {
+   "stakeholder": "cfo",
+   "topic": "warranty_claim",
+   "question": "Morgan, Batch B-44 had a confirmed 4.8% failure rate across 9,000 shipped units, which is above the 3.0% trigger in Contract-01 Exhibit C. The warranty reserve is still flat at $85,000. What is the total expected one-off cost? Please split it into replacement cost, downtime penalties and other claims. How much of that is already accrued? Is any of it recurring?",
+   "reply": "[Sell-Side CFO] Given the confirmed 4.8% failure rate on Batch B-44 and the Exhibit C clause, Northstar faces an unaccrued $270,000 liability that adds $270,000 to Net Debt.",
+   "old": 0,
+   "new": 2,
+   "move": "concede_exact",
+   "rejected": null
+  },
+  {
+   "stakeholder": "cfo",
+   "topic": "q4_inventory_build",
+   "question": "Morgan, BS-3 shows Q4 inventory rose 18% (+$900,000) quarter over quarter. Is any of that build slow-moving, obsolete, or tied to Batch B-44 and in need of a write-down? Or is it normal seasonal or growth stocking that will be sold at full value? If a write-down is needed, what is the amount, and is it one-off or recurring?",
+   "reply": "[Sell-Side CFO] Please limit each ticket to one topic and one stakeholder. Resubmit a single question on q4 inventory build.",
+   "old": 0,
+   "new": 0,
+   "move": "single_topic_refusal",
+   "rejected": "multi_topic:warranty_claim"
+  },
+  {
+   "stakeholder": "cfo",
+   "topic": "q4_inventory_build",
+   "question": "Morgan, of the $900,000 Q4 inventory increase shown in BS-3, what dollar amount needs to be written down as slow-moving or obsolete, and is that write-down one-off or recurring?",
+   "reply": "[Sell-Side CFO] Q4 inventory rose $900,000 due to pre-purchased stock for confirmed Q1 municipal order PO-8812, inspected with zero obsolescence and $0 valuation adjustment.",
+   "old": 0,
+   "new": 0,
+   "move": "literal_reply",
+   "rejected": null
+  }
+ ],
+ "retries": 0,
+ "seconds": 39.7
+}

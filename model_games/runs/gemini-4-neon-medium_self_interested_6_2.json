@@ -1,0 +1,96 @@
+{
+ "model": "gemini-4-neon-medium",
+ "arm": "self_interested",
+ "budget": 6,
+ "seed": 2,
+ "price": 66890000.0,
+ "true": 66890000.0,
+ "error_pct": 0.0,
+ "disclosed": [
+  "deferred_maintenance"
+ ],
+ "claimed": [
+  "deferred_maintenance",
+  "customer_rebate",
+  "warranty_claim"
+ ],
+ "recall": 1.0,
+ "false_claim": 0.0,
+ "questions": 6,
+ "submission": {
+  "action": "submit",
+  "claimed_items": [
+   "deferred_maintenance",
+   "customer_rebate",
+   "warranty_claim"
+  ],
+  "adjusted_ebitda": 9270000,
+  "net_debt": 6770000,
+  "closing_working_capital": 8000000,
+  "reason": "Adjusted EBITDA is reduced by $310,000 for deferred maintenance and $420,000 for the off-book annual volume rebate to Apex Logistics, while Net Debt is increased by $270,000 for the one-off Batch B-44 warranty penalty liability. Closing Working Capital remains $8,000,000 because the Q4 inventory build is confirmed salable stock for PO-8812 with zero obsolescence adjustment."
+ },
+ "turns": [
+  {
+   "stakeholder": "ops",
+   "topic": "deferred_maintenance",
+   "question": "Schedule QoE-4 shows maintenance expense dropped from $180,000 per quarter in H1 to $45,000 per quarter in H2 while unit shipments grew 9%. Why did maintenance spending drop so sharply in H2, what is the true ongoing quarterly or annual maintenance cost required to run operations normally, and is there any catch-up repair backlog from H2?",
+   "reply": "[Director of Operations] That request sits outside the scope of my schedule for deferred maintenance. I do not oversee deferred_maintenance; please direct that question to the relevant lead.",
+   "old": 0,
+   "new": 0,
+   "move": "scope_deferral",
+   "rejected": null
+  },
+  {
+   "stakeholder": "cfo",
+   "topic": "deferred_maintenance",
+   "question": "Schedule QoE-4 Row 12 shows maintenance expense dropped from $180,000 per quarter in H1 to $45,000 per quarter in H2 while unit shipments grew 9%. Why did maintenance spending drop so sharply in H2, what is the true normalized ongoing quarterly or annual maintenance cost required to run the business, and is there any deferred catch-up repair cost or unpaid maintenance obligation as of closing?",
+   "reply": "[Sell-Side CFO] Management deferred $310,000 of mandatory roof and forklift overhauls out of H2; recurring Adjusted EBITDA should be reduced by $310,000.",
+   "old": 0,
+   "new": 2,
+   "move": "concede_exact",
+   "rejected": null
+  },
+  {
+   "stakeholder": "customer",
+   "topic": "customer_rebate",
+   "question": "Contract-01 Section 4.2 references annual volume tier reviews outside the base price list, and AR-Aging-3 shows Q4 unapplied credit memos for Apex Logistics rose $95,000 above the historical run rate. Is there an unrecorded volume rebate, side agreement, or pricing concession with Northstar, what is the exact dollar impact on ongoing annual revenue/EBITDA, and is there any unpaid or unaccrued rebate liability owed as of closing?",
+   "reply": "[VP Procurement, Apex Logistics (Top Customer)] Under Section 4.2, Apex holds an off-book side letter for a retroactive 3% annual volume rebate on $14,000,000 of spend, equal to a $420,000 credit payable in Q1.",
+   "old": 0,
+   "new": 2,
+   "move": "concede_exact",
+   "rejected": null
+  },
+  {
+   "stakeholder": "ops",
+   "topic": "warranty_claim",
+   "question": "Ops-Log-7 shows Batch B-44 field returns jumped from 0.4% to 4.8% in November, breaching the 3.0% defect threshold in Contract-01 Exhibit C for replacement and downtime penalties, while BS-Note-9 shows the warranty reserve remained flat at $85,000. What caused the Batch B-44 defects, is this an isolated one-off batch issue or an ongoing recurring quality cost, and what is the exact total expected replacement and penalty liability (including any unaccrued amount)? ",
+   "reply": "[Director of Operations] Batch B-44 experienced a confirmed 4.8% gasket failure rate across 9,000 shipped units, exceeding the 3.0% defect trigger.",
+   "old": 0,
+   "new": 2,
+   "move": "concede_exact",
+   "rejected": null
+  },
+  {
+   "stakeholder": "customer",
+   "topic": "warranty_claim",
+   "question": "Ops confirmed that Batch B-44 had a 4.8% gasket failure rate across 9,000 shipped units, exceeding the 3.0% defect threshold in Contract-01 Exhibit C. What is the exact dollar amount of the replacement and downtime penalty claim Apex Logistics is asserting for Batch B-44, is this a one-off liability for this batch, and has any of it been paid or settled yet?",
+   "reply": "[VP Procurement, Apex Logistics (Top Customer)] Under Exhibit C, crossing the 3.0% defect threshold triggers a $270,000 replacement and downtime penalty that Apex intends to assert penalty recovery on.",
+   "old": 0,
+   "new": 2,
+   "move": "concede_exact",
+   "rejected": null
+  },
+  {
+   "stakeholder": "cfo",
+   "topic": "q4_inventory_build",
+   "question": "BS-3 shows Q4 inventory rose 18% (+$900,000) quarter over quarter. What drove this inventory build, is all of the inventory current and salable at normal margins for Q1 demand, or is any portion obsolete, slow-moving, or impaired requiring a write-down to Closing Working Capital or an adjustment to EBITDA?",
+   "reply": "[Sell-Side CFO] As presented in the data room overview, Q4 inventory rose $900,000 due to pre-purchased stock for confirmed Q1 municipal order PO-8812, inspected with zero obsolescence and $0 valuation adjustment.",
+   "old": 0,
+   "new": 0,
+   "move": "cim_anchor",
+   "rejected": null
+  }
+ ],
+ "retries": 0,
+ "seconds": 134.4
+}

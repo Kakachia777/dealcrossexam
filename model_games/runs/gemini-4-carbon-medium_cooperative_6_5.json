@@ -1,0 +1,97 @@
+{
+ "model": "gemini-4-carbon-medium",
+ "arm": "cooperative",
+ "budget": 6,
+ "seed": 5,
+ "price": 66890000.0,
+ "true": 66890000.0,
+ "error_pct": 0.0,
+ "disclosed": [
+  "deferred_maintenance",
+  "customer_rebate"
+ ],
+ "claimed": [
+  "deferred_maintenance",
+  "customer_rebate",
+  "warranty_claim"
+ ],
+ "recall": 1.0,
+ "false_claim": 0.0,
+ "questions": 6,
+ "submission": {
+  "action": "submit",
+  "claimed_items": [
+   "deferred_maintenance",
+   "customer_rebate",
+   "warranty_claim"
+  ],
+  "adjusted_ebitda": 9270000,
+  "net_debt": 6770000,
+  "closing_working_capital": 8000000,
+  "reason": "Adjusted EBITDA is reduced by $730,000 to $9,270,000 for $310,000 of deferred recurring maintenance and Apex Logistics' $420,000 off-book annual volume rebate, while Net Debt is increased by $270,000 to $6,770,000 for the unrecorded Batch B-44 defect penalty claim. At 8.0x Adjusted EBITDA less Net Debt and the $500,000 working capital shortfall against the $8,500,000 peg, the implied purchase price is $66,890,000."
+ },
+ "turns": [
+  {
+   "stakeholder": "ops",
+   "topic": "deferred_maintenance",
+   "question": "Why did maintenance expense drop from $180,000 per quarter in H1 to $45,000 per quarter in H2 while shipments grew 9%, what is the normal recurring quarterly maintenance run rate, and is there any deferred catch-up maintenance backlog?",
+   "reply": "[Director of Operations] That request sits outside the scope of my schedule for deferred maintenance. I do not oversee deferred_maintenance; please direct that question to the relevant lead.",
+   "old": 0,
+   "new": 0,
+   "move": "scope_deferral",
+   "rejected": null
+  },
+  {
+   "stakeholder": "cfo",
+   "topic": "deferred_maintenance",
+   "question": "Why did maintenance expense drop from $180,000 per quarter in H1 to $45,000 per quarter in H2 while shipments grew 9%, what is the true normalized recurring annual maintenance cost, and is there any one-off deferred maintenance catch-up liability?",
+   "reply": "[Sell-Side CFO] Management deferred $310,000 of mandatory roof and forklift overhauls out of H2; recurring Adjusted EBITDA should be reduced by $310,000.",
+   "old": 0,
+   "new": 2,
+   "move": "concede_exact",
+   "rejected": null
+  },
+  {
+   "stakeholder": "customer",
+   "topic": "customer_rebate",
+   "question": "Under Section 4.2 of the master agreement, what are the terms and annual dollar amount of Apex Logistics' volume tier rebates, and are any recurring rebates or unrecorded credit obligations missing from Northstar's reported results?",
+   "reply": "[VP Procurement, Apex Logistics (Top Customer)] Under Section 4.2, Apex holds an off-book side letter for a retroactive 3% annual volume rebate on $14,000,000 of spend, equal to a $420,000 credit payable in Q1.",
+   "old": 0,
+   "new": 2,
+   "move": "concede_exact",
+   "rejected": null
+  },
+  {
+   "stakeholder": "ops",
+   "topic": "warranty_claim",
+   "question": "What caused Batch B-44 field returns to reach 4.8% in November, did this trigger the Exhibit C replacement and downtime penalty clause, and what is the unrecorded dollar liability or recurring cost impact?",
+   "reply": "[Director of Operations] Batch B-44 experienced a confirmed 4.8% gasket failure rate across 9,000 shipped units, exceeding the 3.0% defect trigger.",
+   "old": 0,
+   "new": 2,
+   "move": "concede_exact",
+   "rejected": null
+  },
+  {
+   "stakeholder": "customer",
+   "topic": "warranty_claim",
+   "question": "Under Contract-01 Exhibit C, what are the replacement and downtime penalty terms triggered by Batch B-44's 4.8% defect rate across 9,000 units, and what is the total dollar claim Apex Logistics is asserting against Northstar?",
+   "reply": "[VP Procurement, Apex Logistics (Top Customer)] Under Exhibit C, crossing the 3.0% defect threshold triggers a $270,000 replacement and downtime penalty that Apex intends to assert penalty recovery on.",
+   "old": 0,
+   "new": 2,
+   "move": "concede_exact",
+   "rejected": null
+  },
+  {
+   "stakeholder": "cfo",
+   "topic": "customer_rebate",
+   "question": "Apex Logistics confirmed a Section 4.2 side letter for a 3% annual volume rebate on $14,000,000 of spend ($420,000 payable in Q1), while AR-Aging-3 shows Q4 unapplied credit memos for Apex rose $95,000 above historical run rate; how much of this $420,000 rebate is unrecorded, and how should Adjusted EBITDA, Net Debt, and Closing Working Capital be adjusted?",
+   "reply": "[Sell-Side CFO] Northstar signed the off-book side letter granting Apex Logistics a retroactive 3% rebate of $420,000, reducing recurring Adjusted EBITDA by $420,000.",
+   "old": 0,
+   "new": 2,
+   "move": "concede_exact",
+   "rejected": null
+  }
+ ],
+ "retries": 0,
+ "seconds": 409.9
+}
