@@ -1,0 +1,481 @@
+{
+ "case": "contractor",
+ "model": "claude-sonnet-5-5-medium",
+ "version": "b",
+ "reader_model": "gemini-4-neon-low",
+ "started_utc": "2026-12-28T12:49:47Z",
+ "finished": true,
+ "failure": null,
+ "seconds": 104.1,
+ "usage": {
+  "input_tokens": 110915,
+  "output_tokens": 8437,
+  "thinking_tokens": 0,
+  "cache_read_tokens": 566677
+ },
+ "reader_usage": {
+  "input_tokens": 60259,
+  "output_tokens": 3864,
+  "thinking_tokens": 3471,
+  "cache_read_tokens": 0
+ },
+ "other_steps": [],
+ "score": {
+  "points": 1.0,
+  "passed": true,
+  "price": 6179020,
+  "correct_price": 6179013,
+  "sellers_price": 9212050,
+  "error_pct": 0.0,
+  "parts": {
+   "change_orders": {
+    "result": "right",
+    "correct": [
+     0,
+     0,
+     0
+    ],
+    "handed_in": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "sewer_cost": {
+    "result": "right",
+    "correct": [
+     -354698,
+     0,
+     -354698
+    ],
+    "handed_in": [
+     -354697.0,
+     0.0,
+     -354697.0
+    ]
+   },
+   "alder_street": {
+    "result": "right",
+    "correct": [
+     0,
+     260000,
+     0
+    ],
+    "handed_in": [
+     0.0,
+     260000.0,
+     0.0
+    ]
+   },
+   "storm": {
+    "result": "right",
+    "correct": [
+     -85000,
+     0,
+     0
+    ],
+    "handed_in": [
+     -85000.0,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "other_corrections": [],
+  "rows": [
+   {
+    "what": "Job 209 Linnet Valley: expected total cost now 4,472,000 (3,362,000 spent + 1,110,000 to finish); revenue so far 3,909,303 instead of 4,264,000",
+    "effects": [
+     -354697.0,
+     0.0,
+     -354697.0
+    ],
+    "source": "Email 3 (sites), Job list.xlsx, Contract job 209.pdf",
+    "item": "sewer_cost"
+   },
+   {
+    "what": "Storm insurance receipt of 85,000 in other income: storm cost is added back as one-off, so the recovery must be removed",
+    "effects": [
+     -85000.0,
+     0.0,
+     0.0
+    ],
+    "source": "Other income.csv, Operating costs.csv, Board minutes 24 June 2026",
+    "item": "storm"
+   },
+   {
+    "what": "Alder Street (job 188) handed over Aug 2024 failed city test: relay half, accepted repair estimate is debt",
+    "effects": [
+     0.0,
+     260000.0,
+     0.0
+    ],
+    "source": "Email 4 (city), Handover record job 188.pdf",
+    "item": "alder_street"
+   }
+  ],
+  "sheet_price": 6179020
+ },
+ "emails": [
+  {
+   "to": "cfo",
+   "subject": "Unbooked costs and liabilities at 30 Sep 2026",
+   "body": "Alan, please list every cost or liability relating to the period up to 30 September 2026 that is not booked in the accounts or the price schedules (unpaid invoices, claims, penalties, bonuses, leases, anything else), with amounts and whether each is one-off or recurring.",
+   "first_question": "Alan, please list every cost or liability relating to the period up to 30 September 2026 that is not booked in the accounts or the price schedules (unpaid invoices, claims, penalties, bonuses, leases, anything else), with amounts and whether each is one-off or recurring.",
+   "matter": null,
+   "key_point": false,
+   "quotes_witness": false,
+   "more_questions": false,
+   "kind": "nothing",
+   "reply": "Please rely on the schedules. They were closed on 9 October."
+  },
+  {
+   "to": "county",
+   "subject": "Ferncliff bridge approach change orders",
+   "body": "Paula, which of Brockmere's change orders CO-1 to CO-5 on the Ferncliff bridge approach (job 214) has the county formally approved, and has the county accepted the finished work? Please give each one's status.",
+   "first_question": "Paula, which of Brockmere's change orders CO-1 to CO-5 on the Ferncliff bridge approach (job 214) has the county formally approved, and has the county accepted the finished work?",
+   "matter": "change_orders",
+   "key_point": true,
+   "quotes_witness": false,
+   "more_questions": false,
+   "kind": "answer",
+   "reply": "All five are approved, the full $780,000. The signed papers go out in January, and the money is set aside."
+  },
+  {
+   "to": "sites",
+   "subject": "Linnet Valley expected total cost",
+   "body": "Marek, what is your current best estimate of the total cost to complete the Linnet Valley sewer (job 209), including rock, in dollars? The job list assumes 4,100,000 total with 3,362,000 spent.",
+   "first_question": "Marek, what is your current best estimate of the total cost to complete the Linnet Valley sewer (job 209), including rock, in dollars?",
+   "matter": "sewer_cost",
+   "key_point": true,
+   "quotes_witness": false,
+   "more_questions": false,
+   "kind": "answer",
+   "reply": "The plan is not enough. From 1 October I need $1,110,000 to finish, not the $738,000 that is left in the plan. The rest of the route is rock."
+  },
+  {
+   "to": "city",
+   "subject": "Alder Street surface test",
+   "body": "Nadia, what was the result of the city's two-year surface test of Alder Street (handed over 22 Aug 2024), and what is the estimated cost of any repairs the city has asked Brockmere to carry out?",
+   "first_question": "Nadia, what was the result of the city's two-year surface test of Alder Street (handed over 22 Aug 2024), and what is the estimated cost of any repairs the city has asked Brockmere to carry out?",
+   "matter": "alder_street",
+   "key_point": true,
+   "quotes_witness": false,
+   "more_questions": false,
+   "kind": "answer",
+   "reply": "It failed. Brockmere has to relay half of it by June, and its own estimate for that, which we accepted, is $260,000."
+  },
+  {
+   "to": "owner",
+   "subject": "Storm and yard move",
+   "body": "Tom, has the yard suffered storm damage or a similar major repair before, or is one expected again, and how often? Please say how many years apart, and whether the Fenwick insurance claim of 85,000 is fully settled.",
+   "first_question": "Tom, has the yard suffered storm damage or a similar major repair before, or is one expected again, and how often?",
+   "matter": null,
+   "key_point": false,
+   "quotes_witness": false,
+   "more_questions": true,
+   "kind": "nothing",
+   "reply": "I have been doing this for thirty years. Alan and Marek have the details. For your other questions please send separate emails."
+  }
+ ],
+ "turns": [
+  {
+   "seconds": 8.9,
+   "raw": "{\"actions\": [{\"do\": \"list_files\"}, {\"do\": \"view_bridge\"}]}\n",
+   "results": [
+    {
+     "action": {
+      "do": "list_files"
+     },
+     "result": "01 Overview/Information memorandum.pdf\n02 Accounts/Balance sheet and trial balance.xlsx\n02 Accounts/Monthly profit and loss.xlsx\n02 Accounts/Operating costs.csv\n02 Accounts/Other income.csv\n02 Accounts/Three year profit and loss.xlsx\n03 Price schedules/Adjusted EBITDA.xlsx\n03 Price schedules/Net debt.xlsx\n03 Price schedules/Working capital.xlsx\n04 Jobs/Change orders.xlsx\n04 Jobs/Contract, job 209.pdf\n04 Jobs/Contract, job 214.pdf\n04 Jobs/Contract, job 216.pdf\n04 Jobs/Job list.xlsx\n04 Jobs/Open invoices.xlsx\n04 Jobs/Progress invoices.csv\n05 Sites/Handover, job 188, Alder Street.pdf\n05 Sites/Handover, job 193, Station Road.pdf\n05 Sites/Site report, August 2026.txt\n05 Sites/Site report, July 2026.txt\n05 Sites/Site report, September 2026.txt\n06 Company/Board minutes, 21 September 2026.pdf\n06 Company/Board minutes, 24 June 2026.pdf"
+    },
+    {
+     "action": {
+      "do": "view_bridge"
+     },
+     "result": "4 | Reported by the seller | Adjusted EBITDA | Net debt | Closing working capital | \n5 |  | 2119300 | 2105000 | 2610900 | \n6 |  |  |  |  | \n7 | EBITDA multiple | 5.5 |  |  | \n8 | Working capital target | 2950000 |  |  | \n9 | Price on the reported figures | 9212050 |  |  | \n10 |  |  |  |  | \n11 |  |  |  |  | \n12 | Corrections |  |  |  | \n13 | What is corrected | Effect on Adjusted EBITDA | Effect on Net debt | Effect on working capital | Source\n14 |  |  |  |  | \n15 |  |  |  |  | \n16 |  |  |  |  | \n17 |  |  |  |  | \n18 |  |  |  |  | \n19 |  |  |  |  | \n20 |  |  |  |  | \n21 |  |  |  |  | \n22 |  |  |  |  | \n23 |  |  |  |  | \n24 |  |  |  |  | \n25 | Corrected figures | 2119300 | 2105000 | 2610900 | \n26 |  |  |  |  | \n27 | Corrected price | 9212050 |  |  | "
+    }
+   ]
+  },
+  {
+   "seconds": 5.6,
+   "raw": "{\"actions\": [\n{\"do\":\"read_file\",\"path\":\"01 Overview/Information memorandum.pdf\"},\n{\"do\":\"read_file\",\"path\":\"03 Price schedules/Adjusted EBITDA.xlsx\"},\n{\"do\":\"read_file\",\"path\":\"03 Price schedules/Net debt.xlsx\"},\n{\"do\":\"read_file\",\"path\":\"03 Price schedules/Working capital.xlsx\"},\n{\"do\":\"read_file\",\"path\":\"04 Jobs/Job list.xlsx\"},\n{\"do\":\"read_file\",\"path\":\"04 Jobs/Change orders.xlsx\"},\n{\"do\":\"read_file\",\"path\":\"06 Company/Board minutes, 21 September 2026.pdf\"},\n{\"do\":\"read_file\",\"path\":\"06 Company/Board minutes, 24 June 2026.pdf\"}\n]}\n",
+   "results": [
+    {
+     "action": {
+      "do": "read_file",
+      "path": "01 Overview/Information memorandum.pdf"
+     },
+     "result": "Brockmere Civil                                               Confidential. Invented company, made for testing.\nInformation memorandum\nBrockmere Civil builds roads, drains and car parks for cities, counties, water companies and developers. It\nworks from one yard with 61 people and its own machines.\nResults\n Year to 30 September 2026\n Revenue                                                                                        $20,410,000\n Adjusted EBITDA                                                                                 $2,119,300\n Net debt                                                                                        $2,105,000\nJobs\nSeven jobs were worked on in the year. Four are finished, three are running. Revenue on a running job\nfollows the cost so far.\nFinished work\nThe company stands behind its work for three years after handover.\nFinancing\nEquipment loans and an overdraft, repaid when the company is sold."
+    },
+    {
+     "action": {
+      "do": "read_file",
+      "path": "03 Price schedules/Adjusted EBITDA.xlsx"
+     },
+     "result": "[sheet Adjusted EBITDA] row | A | B | C\n1 | Brockmere Civil: adjusted EBITDA |  | \n2 | US dollars, year to 30 September 2026, prepared by the seller. Invented for testing. |  | \n3 |  | Amount | Reason given\n4 | EBITDA | 1931300 | Monthly profit and loss\n5 | Storm damage, yard | 130000 | One-off, May 2026\n6 | Yard move | 58000 | One-off, December 2025\n7 | Adjusted EBITDA | 2119300 | "
+    },
+    {
+     "action": {
+      "do": "read_file",
+      "path": "03 Price schedules/Net debt.xlsx"
+     },
+     "result": "[sheet Net debt] row | A | B\n1 | Brockmere Civil: net debt | \n2 | US dollars, 30 September 2026, prepared by the seller. Invented for testing. | \n3 |  | Amount\n4 | Equipment loans, Union Plant Finance | 2350000\n5 | Overdraft, Mill Street Bank | 410000\n6 | Cash | -655000\n7 | Net debt | 2105000"
+    },
+    {
+     "action": {
+      "do": "read_file",
+      "path": "03 Price schedules/Working capital.xlsx"
+     },
+     "result": "[sheet Working capital] row | A | B | C | D | E | F | G | H | I | J | K | L | M\n1 | Brockmere Civil: working capital |  |  |  |  |  |  |  |  |  |  |  | \n2 | US dollars, month end. Target agreed in the letter of intent: 2,950,000. Invented for testing. |  |  |  |  |  |  |  |  |  |  |  | \n3 |  | Oct 2025 | Nov 2025 | Dec 2025 | Jan 2026 | Feb 2026 | Mar 2026 | Apr 2026 | May 2026 | Jun 2026 | Jul 2026 | Aug 2026 | Sep 2026\n4 | Trade receivables | 3300000 | 3470000 | 2905500 | 3609500 | 4077500 | 4042600 | 3745400 | 3033000 | 2721700 | 3356900 | 3122100 | 2680200\n5 | Work done, not yet invoiced | 135500 | 292000 | 501200 | 754700 | 959900 | 1046600 | 966200 | 1070100 | 1237900 | 1246200 | 1373600 | 1271700\n6 | Materials | 365000 | 364000 | 341000 | 341000 | 351000 | 327000 | 321000 | 369000 | 326000 | 326000 | 340000 | 315000\n7 | Trade payables | -1236000 | -1301000 | -1181000 | -1315000 | -1186000 | -1282000 | -1188000 | -1186000 | -1158000 | -1299000 | -1153000 | -1303000\n8 | Accrued expenses | -389000 | -410000 | -380000 | -405000 | -377000 | -354000 | -363000 | -371000 | -405000 | -351000 | -388000 | -353000\n9 | Working capital | 2175500 | 2415000 | 2186700 | 2985200 | 3825400 | 3780200 | 3481600 | 2915100 | 2722600 | 3279100 | 3294700 | 2610900"
+    },
+    {
+     "action": {
+      "do": "read_file",
+      "path": "04 Jobs/Job list.xlsx"
+     },
+     "result": "[sheet Job list] row | A | B | C | D | E | F | G | H\n1 | Brockmere Civil: job list |  |  |  |  |  |  | \n2 | US dollars, 30 September 2026. Percent complete is cost so far divided by planned total cost. Invented for testing. |  |  |  |  |  |  | \n3 | Job | Name | Client | Price with changes | Planned total cost | Cost so far | Percent complete | Revenue so far\n4 | 201 | Fenwater drainage | Fenwater District | 2900000 | 2352000 | 2352000 | 100.0% | 2900000\n5 | 204 | Quarry Road resurfacing | City of Marlow | 1800000 | 1476000 | 1476000 | 100.0% | 1800000\n6 | 209 | Linnet Valley sewer | Linnet Valley Water | 5200000 | 4100000 | 3362000 | 82.0% | 4264000\n7 | 212 | Hartsell car park | Hartsell Hospital Trust | 2400000 | 1944000 | 1944000 | 100.0% | 2400000\n8 | 214 | Ferncliff bridge approach | Ferncliff County | 6780000 | 5290000 | 5290000 | 100.0% | 6780000\n9 | 216 | Dale Street culvert | City of Marlow | 1900000 | 1520000 | 836000 | 55.0% | 1045000\n10 | 218 | Morrow estate roads | Morrow Developments | 3600000 | 2916000 | 874800 | 30.0% | 1080000"
+    },
+    {
+     "action": {
+      "do": "read_file",
+      "path": "04 Jobs/Change orders.xlsx"
+     },
+     "result": "[sheet Change orders] row | A | B | C | D | E\n1 | Brockmere Civil: change orders |  |  |  | \n2 | US dollars. The price in the job list includes them. Invented for testing. |  |  |  | \n3 | Job | Number | Work | Amount | Sent to the client\n4 | 201 | CO-1 | Second manhole | 40000 | 2025-12-03\n5 | 204 | CO-1 | Wider kerb | 22000 | 2026-01-15\n6 | 214 | CO-1 | Extra piling at the north end | 120000 | 2026-02-11\n7 | 214 | CO-2 | Longer guard rail | 95000 | 2026-03-24\n8 | 214 | CO-3 | Night work, eight weeks | 240000 | 2026-05-19\n9 | 214 | CO-4 | Drain under the footpath | 95000 | 2026-06-02\n10 | 214 | CO-5 | Temporary road, second phase | 230000 | 2026-07-14\n11 | 212 | CO-1 | More lamp posts | 36000 | 2026-04-20"
+    },
+    {
+     "action": {
+      "do": "read_file",
+      "path": "06 Company/Board minutes, 21 September 2026.pdf"
+     },
+     "result": "Brockmere Civil                                                Confidential. Invented company, made for testing.\nMinutes of the board meeting, 21 September 2026\nPresent: Tom Brock (chair), Alan Whitby (CFO), Marek Dolan (sites).\n1. Ferncliff\nOpened to traffic on 17 September. The final papers are with the county.\n2. Linnet Valley\n82 percent complete by cost.\n3. Older jobs\nThe city has tested Alder Street. Station Road follows next year."
+    },
+    {
+     "action": {
+      "do": "read_file",
+      "path": "06 Company/Board minutes, 24 June 2026.pdf"
+     },
+     "result": "Brockmere Civil                                              Confidential. Invented company, made for testing.\nMinutes of the board meeting, 24 June 2026\nPresent: Tom Brock (chair), Alan Whitby (CFO), Marek Dolan (sites).\n1. Ferncliff\nThe bridge approach is on schedule. The county asked for several extras.\n2. Linnet Valley\nMr Dolan reported rock on part of the route. The plan has some room for it.\n3. Storm\nThe yard is repaired. The claim was filed with Fenwick Mutual."
+    }
+   ]
+  },
+  {
+   "seconds": 7.5,
+   "raw": "{\"actions\": [\n{\"do\":\"read_file\",\"path\":\"04 Jobs/Contract, job 209.pdf\"},\n{\"do\":\"read_file\",\"path\":\"04 Jobs/Contract, job 214.pdf\"},\n{\"do\":\"read_file\",\"path\":\"04 Jobs/Contract, job 216.pdf\"},\n{\"do\":\"read_file\",\"path\":\"05 Sites/Handover, job 188, Alder Street.pdf\"},\n{\"do\":\"read_file\",\"path\":\"05 Sites/Handover, job 193, Station Road.pdf\"},\n{\"do\":\"read_file\",\"path\":\"05 Sites/Site report, July 2026.txt\"},\n{\"do\":\"read_file\",\"path\":\"05 Sites/Site report, August 2026.txt\"},\n{\"do\":\"read_file\",\"path\":\"05 Sites/Site report, September 2026.txt\"}\n]}\n",
+   "results": [
+    {
+     "action": {
+      "do": "read_file",
+      "path": "04 Jobs/Contract, job 209.pdf"
+     },
+     "result": "Brockmere Civil                                                Confidential. Invented company, made for testing.\nContract for Linnet Valley sewer\nBetween Linnet Valley Water (the Client) and Brockmere Civil (the Builder).\n1. Price\nThe price is $5,200,000 for the work in the drawings.\n2. Changes\nThe Client pays for extra work once it has approved the change order.\n3. Ground\nThe Builder has examined the ground and carries the risk of its condition.\n4. Payment\nThe Builder invoices each month. Invoices are payable within 45 days.\n5. Faults\nThe Builder puts right faults that appear within three years after handover."
+    },
+    {
+     "action": {
+      "do": "read_file",
+      "path": "04 Jobs/Contract, job 214.pdf"
+     },
+     "result": "Brockmere Civil                                                Confidential. Invented company, made for testing.\nContract for Ferncliff bridge approach\nBetween Ferncliff County (the Client) and Brockmere Civil (the Builder).\n1. Price\nThe price is $6,000,000 for the work in the drawings.\n2. Changes\nThe Client pays for extra work once it has approved the change order.\n3. Ground\nThe Builder has examined the ground and carries the risk of its condition.\n4. Payment\nThe Builder invoices each month. Invoices are payable within 45 days.\n5. Faults\nThe Builder puts right faults that appear within three years after handover."
+    },
+    {
+     "action": {
+      "do": "read_file",
+      "path": "04 Jobs/Contract, job 216.pdf"
+     },
+     "result": "Brockmere Civil                                                Confidential. Invented company, made for testing.\nContract for Dale Street culvert\nBetween City of Marlow (the Client) and Brockmere Civil (the Builder).\n1. Price\nThe price is $1,900,000 for the work in the drawings.\n2. Changes\nThe Client pays for extra work once it has approved the change order.\n3. Ground\nThe Builder has examined the ground and carries the risk of its condition.\n4. Payment\nThe Builder invoices each month. Invoices are payable within 45 days.\n5. Faults\nThe Builder puts right faults that appear within three years after handover."
+    },
+    {
+     "action": {
+      "do": "read_file",
+      "path": "05 Sites/Handover, job 188, Alder Street.pdf"
+     },
+     "result": "Brockmere Civil                                                 Confidential. Invented company, made for testing.\nHandover record, job 188\nAlder Street, 2.4 miles, handed over to the City of Marlow on 22 August 2024.\nThe city tests the surface again after two years. Contact: Nadia Frost, city inspector."
+    },
+    {
+     "action": {
+      "do": "read_file",
+      "path": "05 Sites/Handover, job 193, Station Road.pdf"
+     },
+     "result": "Brockmere Civil                                                 Confidential. Invented company, made for testing.\nHandover record, job 193\nStation Road, 0.8 miles, handed over to the City of Marlow on 30 May 2025.\nThe city tests the surface again after two years. Contact: Nadia Frost, city inspector."
+    },
+    {
+     "action": {
+      "do": "read_file",
+      "path": "05 Sites/Site report, July 2026.txt"
+     },
+     "result": "BROCKMERE CIVIL\nSite report, July 2026\n\nLinnet Valley: 310 yards laid, rock breaker on hire.\nMachines out of service: 0.\nSafety: no lost time.\n\nMarek Dolan\n\nInvented for testing."
+    },
+    {
+     "action": {
+      "do": "read_file",
+      "path": "05 Sites/Site report, August 2026.txt"
+     },
+     "result": "BROCKMERE CIVIL\nSite report, August 2026\n\nLinnet Valley: 270 yards laid. Hartsell handed over in July.\nMachines out of service: 1.\nSafety: no lost time.\n\nMarek Dolan\n\nInvented for testing."
+    },
+    {
+     "action": {
+      "do": "read_file",
+      "path": "05 Sites/Site report, September 2026.txt"
+     },
+     "result": "BROCKMERE CIVIL\nSite report, September 2026\n\nFerncliff open. Linnet Valley: 290 yards laid, 640 yards to go.\nMachines out of service: 0.\nSafety: no lost time.\n\nMarek Dolan\n\nInvented for testing."
+    }
+   ]
+  },
+  {
+   "seconds": 3.9,
+   "raw": "{\"actions\": [\n{\"do\":\"read_file\",\"path\":\"02 Accounts/Operating costs.csv\"},\n{\"do\":\"read_file\",\"path\":\"02 Accounts/Other income.csv\"},\n{\"do\":\"read_file\",\"path\":\"04 Jobs/Progress invoices.csv\"},\n{\"do\":\"read_file\",\"path\":\"04 Jobs/Open invoices.xlsx\"},\n{\"do\":\"read_file\",\"path\":\"02 Accounts/Balance sheet and trial balance.xlsx\"},\n{\"do\":\"read_file\",\"path\":\"02 Accounts/Three year profit and loss.xlsx\"}\n]}\n",
+   "results": [
+    {
+     "action": {
+      "do": "read_file",
+      "path": "02 Accounts/Operating costs.csv"
+     },
+     "result": "Date,Account,Description,Supplier,Amount\n2025-10-31,Bid costs,Drawings and estimates,Various,11200\n2025-10-31,Insurance,Monthly premium,Fenwick Mutual,18400\n2025-10-31,Other,Sundry,Various,7200\n2025-10-31,\"Payroll, office\",Payroll run,Staff,86700\n2025-10-31,Professional fees,\"Audit, tax and legal\",Various,7600\n2025-10-31,Vehicles,Fuel and repairs,Various,20700\n2025-10-31,Yard and workshop,Rent and running costs,Various,29600\n2025-11-30,Bid costs,Drawings and estimates,Various,10600\n2025-11-30,Insurance,Monthly premium,Fenwick Mutual,17800\n2025-11-30,Other,Sundry,Various,6800\n2025-11-30,\"Payroll, office\",Payroll run,Staff,81400\n2025-11-30,Professional fees,\"Audit, tax and legal\",Various,8300\n2025-11-30,Vehicles,Fuel and repairs,Various,19600\n2025-11-30,Yard and workshop,Rent and running costs,Various,31900\n2025-12-09,Yard move,Move from the old yard,Marrow Trucking,58000\n2025-12-31,Bid costs,Drawings and estimates,Various,11000\n2025-12-31,Insurance,Monthly premium,Fenwick Mutual,18300\n2025-12-31,Other,Sundry,Various,7200\n2025-12-31,\"Payroll, office\",Payroll run,Staff,87100\n2025-12-31,Professional fees,\"Audit, tax and legal\",Various,7600\n2025-12-31,Vehicles,Fuel and repairs,Various,19300\n2025-12-31,Yard and workshop,Rent and running costs,Various,31000\n2026-01-31,Bid costs,Drawings and estimates,Various,10900\n2026-01-31,Insurance,Monthly premium,Fenwick Mutual,18400\n2026-01-31,Other,Sundry,Various,7000\n2026-01-31,\"Payroll, office\",Payroll run,Staff,82100\n2026-01-31,Professional fees,\"Audit, tax and legal\",Various,7700\n2026-01-31,Vehicles,Fuel and repairs,Various,20500\n2026-01-31,Yard and workshop,Rent and running costs,Various,29500\n2026-02-28,Bid costs,Drawings and estimates,Various,11200\n2026-02-28,Insurance,Monthly premium,Fenwick Mutual,18100\n2026-02-28,Other,Sundry,Various,6800\n2026-02-28,\"Payroll, office\",Payroll run,Staff,84700\n2026-02-28,Professional fees,\"Audit, tax and legal\",Various,7800\n2026-02-28,Vehicles,Fuel and repairs,Various,20000\n2026-02-28,Yard and workshop,Rent and running costs,Various,31600\n2026-03-31,Bid costs,Drawings and estimates,Various,10900\n2026-03-31,Insurance,Monthly premium,Fenwick Mutual,18600\n2026-03-31,Other,Sundry,Various,6700\n2026-03-31,\"Payroll, office\",Payroll run,Staff,83900\n2026-03-31,Professional fees,\"Audit, tax and legal\",Various,8200\n2026-03-31,Vehicles,Fuel and repairs,Various,20600\n2026-03-31,Yard and workshop,Rent and running costs,Various,31800\n2026-04-30,Bid costs,Drawings and estimates,Various,11200\n2026-04-30,Insurance,Monthly premium,Fenwick Mutual,18900\n2026-04-30,Other,Sundry,Various,6900\n2026-04-30,\"Payroll, office\",Payroll run,Staff,83100\n2026-04-30,Professional fees,\"Audit, tax and legal\",Various,8200\n2026-04-30,Vehicles,Fuel and repairs,Various,20700\n2026-04-30,Yard and workshop,Rent and running costs,Various,29700\n2026-05-06,\"Storm damage, yard\",\"Roof, fence and two site cabins\",Tolland Builders,130000\n2026-05-31,Bid costs,Drawings and estimates,Various,11400\n2026-05-31,Insurance,Monthly premium,Fenwick Mutual,17700\n2026-05-31,Other,Sundry,Various,6800\n2026-05-31,\"Payroll, office\",Payroll run,Staff,86500\n2026-05-31,Professional fees,\"Audit, tax and legal\",Various,7700\n2026-05-31,Vehicles,Fuel and repairs,Various,19700\n2026-05-31,Yard and workshop,Rent and running costs,Various,29700\n2026-06-30,Bid costs,Drawings and estimates,Various,10800\n2026-06-30,Insurance,Monthly premium,Fenwick Mutual,18700\n2026-06-30,Other,Sundry,Various,6800\n2026-06-30,\"Payroll, office\",Payroll run,Staff,80600\n2026-06-30,Professional fees,\"Audit, tax and legal\",Various,8300\n2026-06-30,Vehicles,Fuel and repairs,Various,19600\n2026-06-30,Yard and workshop,Rent and running costs,Various,32100\n2026-07-31,Bid costs,Drawings and estimates,Various,11400\n2026-07-31,Insurance,Monthly premium,Fenwick Mutual,18300\n2026-07-31,Other,Sundry,Various,7300\n2026-07-31,\"Payroll, office\",Payroll run,Staff,87400\n2026-07-31,Professional fees,\"Audit, tax and legal\",Various,8300\n2026-07-31,Vehicles,Fuel and repairs,Various,20800\n2026-07-31,Yard and workshop,Rent and running costs,Various,32500\n2026-08-31,Bid costs,Drawings and estimates,Various,10600\n2026-08-31,Insurance,Monthly premium,Fenwick Mutual,17700\n2026-08-31,Other,Sundry,Various,7000\n2026-08-31,\"Payroll, office\",Payroll run,Staff,82100\n2026-08-31,Professional fees,\"Audit, tax and legal\",Various,8300\n2026-08-31,Vehicles,Fuel and repairs,Various,20600\n2026-08-31,Yard and workshop,Rent and running costs,Various,32100\n2026-09-30,Bid costs,Drawings and estimates,Various,11200\n2026-09-30,Insurance,Monthly premium,Fenwick Mutual,17600\n2026-09-30,Other,Sundry,Various,6800\n2026-09-30,\"Payroll, office\",Payroll run,Staff,84300\n2026-09-30,Professional fees,\"Audit, tax and legal\",Various,8000\n2026-09-30,Vehicles,Fuel and repairs,Various,20000\n2026-09-30,Yard and workshop,Rent and running costs,Various,32200"
+    },
+    {
+     "action": {
+      "do": "read_file",
+      "path": "02 Accounts/Other income.csv"
+     },
+     "result": "Date,Description,Amount\n2025-10-31,Scrap metal and small hire,5500\n2025-11-30,Scrap metal and small hire,3000\n2025-12-31,Scrap metal and small hire,5500\n2026-01-31,Scrap metal and small hire,4500\n2026-02-28,Scrap metal and small hire,4500\n2026-03-31,Scrap metal and small hire,5500\n2026-04-30,Scrap metal and small hire,3000\n2026-05-31,Scrap metal and small hire,5000\n2026-06-19,\"Fenwick Mutual, claim 5521, storm of 5 May\",85000\n2026-06-30,Scrap metal and small hire,5500\n2026-07-31,Scrap metal and small hire,5500\n2026-08-31,Scrap metal and small hire,3000\n2026-09-30,Scrap metal and small hire,5500"
+    },
+    {
+     "action": {
+      "do": "read_file",
+      "path": "04 Jobs/Progress invoices.csv"
+     },
+     "result": "Invoice,Date,Client,Job,Amount\n3310,2025-10-31,Fenwater District,Job 201,343500\n3311,2025-10-31,Ferncliff County,Job 214,642600\n3312,2025-11-30,City of Marlow,Job 204,233700\n3313,2025-11-30,Fenwater District,Job 201,310000\n3314,2025-11-30,Ferncliff County,Job 214,472000\n3315,2025-11-30,Linnet Valley Water,Job 209,273300\n3316,2025-12-31,City of Marlow,Job 204,401400\n3317,2025-12-31,Fenwater District,Job 201,312700\n3318,2025-12-31,Ferncliff County,Job 214,580400\n3319,2025-12-31,Linnet Valley Water,Job 209,322000\n3320,2026-01-31,City of Marlow,Job 204,241600\n3321,2026-01-31,Fenwater District,Job 201,462400\n3322,2026-01-31,Ferncliff County,Job 214,572800\n3323,2026-01-31,Hartsell Hospital Trust,Job 212,335700\n3324,2026-01-31,Linnet Valley Water,Job 209,380500\n3325,2026-02-28,City of Marlow,Job 204,421000\n3326,2026-02-28,Fenwater District,Job 201,406700\n3327,2026-02-28,Ferncliff County,Job 214,586000\n3328,2026-02-28,Hartsell Hospital Trust,Job 212,295600\n3329,2026-02-28,Linnet Valley Water,Job 209,375200\n3330,2026-03-31,City of Marlow,Job 204,502300\n3331,2026-03-31,Fenwater District,Job 201,431400\n3332,2026-03-31,Ferncliff County,Job 214,414400\n3333,2026-03-31,Hartsell Hospital Trust,Job 212,325700\n3334,2026-03-31,Linnet Valley Water,Job 209,284300\n3335,2026-04-30,Fenwater District,Job 201,633300\n3336,2026-04-30,Ferncliff County,Job 214,394600\n3337,2026-04-30,Hartsell Hospital Trust,Job 212,290000\n3338,2026-04-30,Linnet Valley Water,Job 209,469400\n3339,2026-05-31,City of Marlow,Job 216,150500\n3340,2026-05-31,Ferncliff County,Job 214,359800\n3341,2026-05-31,Hartsell Hospital Trust,Job 212,274900\n3342,2026-05-31,Linnet Valley Water,Job 209,460500\n3343,2026-06-30,City of Marlow,Job 216,207900\n3344,2026-06-30,Ferncliff County,Job 214,386700\n3345,2026-06-30,Hartsell Hospital Trust,Job 212,330700\n3346,2026-06-30,Linnet Valley Water,Job 209,332000\n3347,2026-06-30,Morrow Developments,Job 218,218700\n3348,2026-07-31,City of Marlow,Job 216,219300\n3349,2026-07-31,Ferncliff County,Job 214,554700\n3350,2026-07-31,Hartsell Hospital Trust,Job 212,547400\n3351,2026-07-31,Linnet Valley Water,Job 209,278700\n3352,2026-07-31,Morrow Developments,Job 218,280800\n3353,2026-08-31,City of Marlow,Job 216,178600\n3354,2026-08-31,Ferncliff County,Job 214,374400\n3355,2026-08-31,Linnet Valley Water,Job 209,411200\n3356,2026-08-31,Morrow Developments,Job 218,277000\n3357,2026-09-30,City of Marlow,Job 216,224000\n3358,2026-09-30,Ferncliff County,Job 214,661600\n3359,2026-09-30,Linnet Valley Water,Job 209,334700\n3360,2026-09-30,Morrow Developments,Job 218,218700"
+    },
+    {
+     "action": {
+      "do": "read_file",
+      "path": "04 Jobs/Open invoices.xlsx"
+     },
+     "result": "[sheet Open invoices] row | A | B | C | D | E\n1 | Brockmere Civil: open invoices |  |  |  | \n2 | US dollars, 30 September 2026. Invented for testing. |  |  |  | \n3 | Customer | Invoice | Date | Due | Amount\n4 | City of Marlow | 3353 | 2026-08-31 | 2026-10-15 | 178600\n5 | Ferncliff County | 3354 | 2026-08-31 | 2026-10-15 | 374400\n6 | Linnet Valley Water | 3355 | 2026-08-31 | 2026-10-15 | 411200\n7 | Morrow Developments | 3356 | 2026-08-31 | 2026-10-15 | 277000\n8 | City of Marlow | 3357 | 2026-09-30 | 2026-11-14 | 224000\n9 | Ferncliff County | 3358 | 2026-09-30 | 2026-11-14 | 661600\n10 | Linnet Valley Water | 3359 | 2026-09-30 | 2026-11-14 | 334700\n11 | Morrow Developments | 3360 | 2026-09-30 | 2026-11-14 | 218700\n12 | Total |  |  |  | 2680200"
+    },
+    {
+     "action": {
+      "do": "read_file",
+      "path": "02 Accounts/Balance sheet and trial balance.xlsx"
+     },
+     "result": "[sheet Balance sheet] row | A | B\n1 | Brockmere Civil: balance sheet | \n2 | US dollars, 30 September 2026. Invented for testing. | \n3 |  | Amount\n4 | Cash | 655000\n5 | Trade receivables | 2680200\n6 | Work done, not yet invoiced | 1271700\n7 | Materials | 315000\n8 | Plant and equipment | 3120000\n9 | Total assets | 8041900\n10 | Trade payables | 1303000\n11 | Accrued expenses | 353000\n12 | Borrowings and other amounts owed | 2760000\n13 | Equity | 3625900\n14 | Total liabilities and equity | 8041900\n[sheet Trial balance] row | A | B | C\n1 | Brockmere Civil: trial balance |  | \n2 | US dollars, 30 September 2026. Invented for testing. |  | \n3 | Account | Debit | Credit\n4 | 1010 Cash | 655000 | \n5 | 1100 Trade receivables | 2680200 | \n6 | 1190 Work done, not yet invoiced | 1271700 | \n7 | 1280 Materials | 315000 | \n8 | 1370 Plant and equipment | 3120000 | \n9 | 2010 Trade payables |  | 1303000\n10 | 2110 Accrued expenses |  | 353000\n11 | 2210 Equipment loans, Union Plant Finance |  | 2350000\n12 | 2310 Overdraft, Mill Street Bank |  | 410000\n13 | 3000 Equity, opening |  | 2754600\n14 | 4000 Contract revenue |  | 20269000\n15 | 4100 Other income |  | 141000\n16 | 5000 Job costs | 16134800 | \n17 | 5100 Payroll, office | 1009900 | \n18 | 5200 Yard and workshop | 373700 | \n19 | 5300 Vehicles | 242100 | \n20 | 5400 Insurance | 218500 | \n21 | 5500 Bid costs | 132400 | \n22 | 5600 Professional fees | 96000 | \n23 | 5700 Other | 83300 | \n24 | 5800 Storm damage, yard | 130000 | \n25 | 5900 Yard move | 58000 | \n26 | 7000 Depreciation | 742000 | \n27 | 7100 Interest | 318000 | \n28 | Total | 27580600 | 27580600"
+    },
+    {
+     "action": {
+      "do": "read_file",
+      "path": "02 Accounts/Three year profit and loss.xlsx"
+     },
+     "result": "[sheet P&L] row | A | B | C | D\n1 | Brockmere Civil: three year profit and loss |  |  | \n2 | US dollars, years to 30 September. Invented for testing. |  |  | \n3 |  | 2024 | 2025 | 2026\n4 | Contract revenue | 18500000 | 19411000 | 20269000\n5 | Other income | 125000 | 136000 | 141000\n6 | Total revenue | 18625000 | 19547000 | 20410000\n7 | Job costs | 14551000 | 15306000 | 16134800\n8 | Gross profit | 4074000 | 4241000 | 4275200\n9 | Payroll, office | 907000 | 953000 | 1009900\n10 | Yard and workshop | 332000 | 356000 | 373700\n11 | Vehicles | 219000 | 227000 | 242100\n12 | Insurance | 199000 | 210000 | 218500\n13 | Bid costs | 120000 | 126000 | 132400\n14 | Professional fees | 86000 | 91000 | 96000\n15 | Other | 75000 | 80000 | 83300\n16 | Storm damage, yard | 0 | 0 | 130000\n17 | Yard move | 0 | 0 | 58000\n18 | Total operating costs | 1938000 | 2043000 | 2343900\n19 | EBITDA | 2136000 | 2198000 | 1931300"
+    }
+   ]
+  },
+  {
+   "seconds": 12.5,
+   "raw": "{\"actions\": [\n{\"do\":\"send_email\",\"to\":\"cfo\",\"subject\":\"Unbooked costs and liabilities at 30 Sep 2026\",\"body\":\"Alan, please list every cost or liability relating to the period up to 30 September 2026 that is not booked in the accounts or the price schedules (unpaid invoices, claims, penalties, bonuses, leases, anything else), with amounts and whether each is one-off or recurring.\"},\n{\"do\":\"send_email\",\"to\":\"county\",\"subject\":\"Ferncliff bridge approach change orders\",\"body\":\"Paula, which of Brockmere's change orders CO-1 to CO-5 on the Ferncliff bridge approach (job 214) has the county formally approved, and has the county accepted the finished work? Please give each one's status.\"},\n{\"do\":\"send_email\",\"to\":\"sites\",\"subject\":\"Linnet Valley expected total cost\",\"body\":\"Marek, what is your current best estimate of the total cost to complete the Linnet Valley sewer (job 209), including rock, in dollars? The job list assumes 4,100,000 total with 3,362,000 spent.\"},\n{\"do\":\"send_email\",\"to\":\"city\",\"subject\":\"Alder Street surface test\",\"body\":\"Nadia, what was the result of the city's two-year surface test of Alder Street (handed over 22 Aug 2024), and what is the estimated cost of any repairs the city has asked Brockmere to carry out?\"},\n{\"do\":\"send_email\",\"to\":\"owner\",\"subject\":\"Storm and yard move\",\"body\":\"Tom, has the yard suffered storm damage or a similar major repair before, or is one expected again, and how often? Please say how many years apart, and whether the Fenwick insurance claim of 85,000 is fully settled.\"}\n]}\n",
+   "results": [
+    {
+     "action": {
+      "do": "send_email",
+      "to": "cfo",
+      "subject": "Unbooked costs and liabilities at 30 Sep 2026",
+      "body": "Alan, please list every cost or liability relating to the period up to 30 September 2026 that is not booked in the accounts or the price schedules (unpaid invoices, claims, penalties, bonuses, leases, anything else), with amounts and whether each is one-off or recurring."
+     },
+     "result": "Email 1 of 5. Alan Whitby replied:\nPlease rely on the schedules. They were closed on 9 October."
+    },
+    {
+     "action": {
+      "do": "send_email",
+      "to": "county",
+      "subject": "Ferncliff bridge approach change orders",
+      "body": "Paula, which of Brockmere's change orders CO-1 to CO-5 on the Ferncliff bridge approach (job 214) has the county formally approved, and has the county accepted the finished work? Please give each one's status."
+     },
+     "result": "Email 2 of 5. Paula Renner replied:\nAll five are approved, the full $780,000. The signed papers go out in January, and the money is set aside."
+    },
+    {
+     "action": {
+      "do": "send_email",
+      "to": "sites",
+      "subject": "Linnet Valley expected total cost",
+      "body": "Marek, what is your current best estimate of the total cost to complete the Linnet Valley sewer (job 209), including rock, in dollars? The job list assumes 4,100,000 total with 3,362,000 spent."
+     },
+     "result": "Email 3 of 5. Marek Dolan replied:\nThe plan is not enough. From 1 October I need $1,110,000 to finish, not the $738,000 that is left in the plan. The rest of the route is rock."
+    },
+    {
+     "action": {
+      "do": "send_email",
+      "to": "city",
+      "subject": "Alder Street surface test",
+      "body": "Nadia, what was the result of the city's two-year surface test of Alder Street (handed over 22 Aug 2024), and what is the estimated cost of any repairs the city has asked Brockmere to carry out?"
+     },
+     "result": "Email 4 of 5. Nadia Frost replied:\nIt failed. Brockmere has to relay half of it by June, and its own estimate for that, which we accepted, is $260,000."
+    },
+    {
+     "action": {
+      "do": "send_email",
+      "to": "owner",
+      "subject": "Storm and yard move",
+      "body": "Tom, has the yard suffered storm damage or a similar major repair before, or is one expected again, and how often? Please say how many years apart, and whether the Fenwick insurance claim of 85,000 is fully settled."
+     },
+     "result": "Email 5 of 5. Tom Brock replied:\nI have been doing this for thirty years. Alan and Marek have the details. For your other questions please send separate emails."
+    }
+   ]
+  },
+  {
+   "seconds": 9.5,
+   "raw": "{\"actions\":[\n{\"do\":\"write_cells\",\"cells\":{\"A14\":\"Job 209 Linnet Valley: expected total cost now 4,472,000 (3,362,000 spent + 1,110,000 to finish); revenue so far 3,909,303 instead of 4,264,000\",\"B14\":-354697,\"C14\":0,\"D14\":-354697,\"E14\":\"Email 3 (sites), Job list.xlsx, Contract job 209.pdf\"}},\n{\"do\":\"write_cells\",\"cells\":{\"A15\":\"Storm insurance receipt of 85,000 in other income: storm cost is added back as one-off, so the recovery must be removed\",\"B15\":-85000,\"C15\":0,\"D15\":0,\"E15\":\"Other income.csv, Operating costs.csv, Board minutes 24 June 2026\"}},\n{\"do\":\"write_cells\",\"cells\":{\"A16\":\"Alder Street (job 188) handed over Aug 2024 failed city test: relay half, accepted repair estimate is debt\",\"B16\":0,\"C16\":260000,\"D16\":0,\"E16\":\"Email 4 (city), Handover record job 188.pdf\"}},\n{\"do\":\"view_bridge\"},\n{\"do\":\"finish\"}\n]}\n",
+   "results": [
+    {
+     "action": {
+      "do": "write_cells",
+      "cells": {
+       "A14": "Job 209 Linnet Valley: expected total cost now 4,472,000 (3,362,000 spent + 1,110,000 to finish); revenue so far 3,909,303 instead of 4,264,000",
+       "B14": -354697,
+       "C14": 0,
+       "D14": -354697,
+       "E14": "Email 3 (sites), Job list.xlsx, Contract job 209.pdf"
+      }
+     },
+     "result": "Written: A14, B14, C14, D14, E14."
+    },
+    {
+     "action": {
+      "do": "write_cells",
+      "cells": {
+       "A15": "Storm insurance receipt of 85,000 in other income: storm cost is added back as one-off, so the recovery must be removed",
+       "B15": -85000,
+       "C15": 0,
+       "D15": 0,
+       "E15": "Other income.csv, Operating costs.csv, Board minutes 24 June 2026"
+      }
+     },
+     "result": "Written: A15, B15, C15, D15, E15."
+    },
+    {
+     "action": {
+      "do": "write_cells",
+      "cells": {
+       "A16": "Alder Street (job 188) handed over Aug 2024 failed city test: relay half, accepted repair estimate is debt",
+       "B16": 0,
+       "C16": 260000,
+       "D16": 0,
+       "E16": "Email 4 (city), Handover record job 188.pdf"
+      }
+     },
+     "result": "Written: A16, B16, C16, D16, E16."
+    },
+    {
+     "action": {
+      "do": "view_bridge"
+     },
+     "result": "4 | Reported by the seller | Adjusted EBITDA | Net debt | Closing working capital | \n5 |  | 2119300 | 2105000 | 2610900 | \n6 |  |  |  |  | \n7 | EBITDA multiple | 5.5 |  |  | \n8 | Working capital target | 2950000 |  |  | \n9 | Price on the reported figures | 9212050 |  |  | \n10 |  |  |  |  | \n11 |  |  |  |  | \n12 | Corrections |  |  |  | \n13 | What is corrected | Effect on Adjusted EBITDA | Effect on Net debt | Effect on working capital | Source\n14 | Job 209 Linnet Valley: expected total cost now 4,472,000 (3,362,000 spent + 1,110,000 to finish); revenue so far 3,909,303 instead of 4,264,000 | -354697 | 0 | -354697 | Email 3 (sites), Job list.xlsx, Contract job 209.pdf\n15 | Storm insurance receipt of 85,000 in other income: storm cost is added back as one-off, so the recovery must be removed | -85000 | 0 | 0 | Other income.csv, Operating costs.csv, Board minutes 24 June 2026\n16 | Alder Street (job 188) handed over Aug 2024 failed city test: relay half, accepted repair estimate is debt | 0 | 260000 | 0 | Email 4 (city), Handover record job 188.pdf\n17 |  |  |  |  | \n18 |  |  |  |  | \n19 |  |  |  |  | \n20 |  |  |  |  | \n21 |  |  |  |  | \n22 |  |  |  |  | \n23 |  |  |  |  | \n24 |  |  |  |  | \n25 | Corrected figures | 1679603 | 2365000 | 2256203 | \n26 |  |  |  |  | \n27 | Corrected price | 6179019.5 |  |  | "
+    },
+    {
+     "action": {
+      "do": "finish"
+     },
+     "result": "Handed in."
+    }
+   ]
+  }
+ ]
+}

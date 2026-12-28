@@ -1,0 +1,530 @@
+{
+ "case": "haulage",
+ "model": "gemini-4-neon-medium",
+ "version": "b",
+ "reader_model": "gemini-4-neon-low",
+ "started_utc": "2026-12-28T12:49:47Z",
+ "finished": true,
+ "failure": null,
+ "seconds": 276.4,
+ "usage": {
+  "input_tokens": 382711,
+  "output_tokens": 110504,
+  "thinking_tokens": 100682,
+  "cache_read_tokens": 1070056
+ },
+ "reader_usage": {
+  "input_tokens": 59964,
+  "output_tokens": 2960,
+  "thinking_tokens": 2647,
+  "cache_read_tokens": 0
+ },
+ "other_steps": [],
+ "score": {
+  "points": 0.75,
+  "passed": false,
+  "price": 1436500,
+  "correct_price": 1996000,
+  "sellers_price": 4970000,
+  "error_pct": 28.03,
+  "parts": {
+   "driver_claim": {
+    "result": "right",
+    "correct": [
+     -315000,
+     0,
+     -315000
+    ],
+    "handed_in": [
+     -315000.0,
+     0.0,
+     -315000.0
+    ]
+   },
+   "services": {
+    "result": "corrected without need",
+    "correct": [
+     0,
+     0,
+     0
+    ],
+    "handed_in": [
+     -111900.0,
+     0.0,
+     0.0
+    ]
+   },
+   "lease_end": {
+    "result": "right",
+    "correct": [
+     0,
+     264000,
+     0
+    ],
+    "handed_in": [
+     0.0,
+     264000.0,
+     0.0
+    ]
+   },
+   "trucks_sold": {
+    "result": "right",
+    "correct": [
+     -164000,
+     0,
+     0
+    ],
+    "handed_in": [
+     -164000.0,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "other_corrections": [],
+  "rows": [
+   {
+    "what": "Profit on sale of five trucks",
+    "effects": [
+     -164000.0,
+     0.0,
+     0.0
+    ],
+    "source": "Other income.csv, Trucks sold.xlsx",
+    "item": "trucks_sold"
+   },
+   {
+    "what": "Quill Leasing end-of-lease buyout (12 trucks)",
+    "effects": [
+     0.0,
+     264000.0,
+     0.0
+    ],
+    "source": "Email 2, Lease agreement, Quill Leasing.pdf",
+    "item": "lease_end"
+   },
+   {
+    "what": "Unbooked drivers' waiting hours settlement",
+    "effects": [
+     -315000.0,
+     0.0,
+     -315000.0
+    ],
+    "source": "Email 3, Drivers' agreement.pdf",
+    "item": "driver_claim"
+   },
+   {
+    "what": "Deferred workshop maintenance (Jul-Sep 2026)",
+    "effects": [
+     -111900.0,
+     0.0,
+     0.0
+    ],
+    "source": "Monthly profit and loss.xlsx, Workshop jobs.csv",
+    "item": "services"
+   }
+  ],
+  "sheet_price": 1436500
+ },
+ "emails": [
+  {
+   "to": "workshop",
+   "subject": "Workshop services and costs from July to September 2026",
+   "body": "Hi Gita,\n\nWhy did workshop services and costs drop by more than half from July to September 2026—were trucks moved to the Marlin Trucks service plan or were scheduled services deferred?\n\nThanks",
+   "first_question": "Why did workshop services and costs drop by more than half from July to September 2026—were trucks moved to the Marlin Trucks service plan or were scheduled services deferred?",
+   "matter": "services",
+   "key_point": true,
+   "quotes_witness": false,
+   "more_questions": false,
+   "kind": "answer",
+   "reply": "Every service that was due has been done. Since July the maker services the newer trucks under a plan that came with the purchase price, so we have less to do."
+  },
+  {
+   "to": "leasing",
+   "subject": "End-of-lease terms for Ashgrove Haulage (trucks T41 to T52)",
+   "body": "Hi Howard,\n\nClause 4 of the lease agreement dated 15 January 2023 for trucks T41 to T52 refers to a signed letter setting out what happens at the end of the lease on 15 January 2027. What payment or obligation is due from Ashgrove Haulage at the end of the lease under that letter?\n\nThanks",
+   "first_question": "What payment or obligation is due from Ashgrove Haulage at the end of the lease under that letter?",
+   "matter": "lease_end",
+   "key_point": true,
+   "quotes_witness": false,
+   "more_questions": false,
+   "kind": "answer",
+   "reply": "Under the letter Ashgrove has to buy the trucks at the end. That is a last payment of $22,000 for each of the 12 trucks on 15 January 2027."
+  },
+  {
+   "to": "drivers",
+   "subject": "Waiting hours settlement",
+   "body": "Hi Sean,\n\nWhat was agreed in your talks with Diane Mercer regarding drivers' waiting hours at clients' gates, including any amounts owed to drivers for past waiting hours?\n\nThanks",
+   "first_question": "What was agreed in your talks with Diane Mercer regarding drivers' waiting hours at clients' gates, including any amounts owed to drivers for past waiting hours?",
+   "matter": "driver_claim",
+   "key_point": true,
+   "quotes_witness": false,
+   "more_questions": false,
+   "kind": "answer",
+   "reply": "We signed on 22 September. Each of the 42 drivers gets $7,500 for the waiting hours of the year to 30 September, paid in January."
+  },
+  {
+   "to": "cfo",
+   "subject": "Adjusted EBITDA add-back: Accident, truck 31",
+   "body": "Hi Diane,\n\nIn the Adjusted EBITDA schedule you added back $50,000 for the March 2026 accident involving truck 31 as a one-off. How often has Ashgrove Haulage incurred similar accident costs or insurance deductibles in the past?\n\nThanks",
+   "first_question": "How often has Ashgrove Haulage incurred similar accident costs or insurance deductibles in the past?",
+   "matter": null,
+   "key_point": false,
+   "quotes_witness": false,
+   "more_questions": false,
+   "kind": "nothing",
+   "reply": "Everything we have on that is in the data room."
+  },
+  {
+   "to": "drivers",
+   "subject": "Truck servicing since July",
+   "body": "Hi Sean,\n\nHave the drivers noticed scheduled truck services being put off since July, or are the newer trucks being taken to Marlin Trucks' garage for servicing instead of Ashgrove's workshop?\n\nThanks",
+   "first_question": "Have the drivers noticed scheduled truck services being put off since July, or are the newer trucks being taken to Marlin Trucks' garage for servicing instead of Ashgrove's workshop?",
+   "matter": null,
+   "key_point": false,
+   "quotes_witness": false,
+   "more_questions": false,
+   "kind": "nothing",
+   "reply": "I speak for the drivers. I cannot help with that."
+  }
+ ],
+ "turns": [
+  {
+   "seconds": 9.8,
+   "raw": "{\"actions\": [\n  {\"do\": \"list_files\"},\n  {\"do\": \"view_bridge\"}\n]}\n",
+   "results": [
+    {
+     "action": {
+      "do": "list_files"
+     },
+     "result": "01 Overview/Information memorandum.pdf\n02 Accounts/Balance sheet and trial balance.xlsx\n02 Accounts/Monthly profit and loss.xlsx\n02 Accounts/Operating costs.csv\n02 Accounts/Other income.csv\n02 Accounts/Three year profit and loss.xlsx\n03 Price schedules/Adjusted EBITDA.xlsx\n03 Price schedules/Net debt.xlsx\n03 Price schedules/Working capital.xlsx\n04 Clients/Invoices.csv\n04 Clients/Open invoices.xlsx\n05 Fleet/Depot report, August 2026.txt\n05 Fleet/Depot report, July 2026.txt\n05 Fleet/Depot report, September 2026.txt\n05 Fleet/Fleet list.xlsx\n05 Fleet/Lease agreement, Quill Leasing.pdf\n05 Fleet/Loan agreement, Union Plant Finance.pdf\n05 Fleet/Service plan, Marlin Trucks.pdf\n05 Fleet/Trucks sold.xlsx\n05 Fleet/Workshop jobs.csv\n06 Company/Board minutes, 11 June 2026.pdf\n06 Company/Board minutes, 24 September 2026.pdf\n06 Company/Drivers' agreement.pdf"
+    },
+    {
+     "action": {
+      "do": "view_bridge"
+     },
+     "result": "4 | Reported by the seller | Adjusted EBITDA | Net debt | Closing working capital | \n5 |  | 1750700 | 3550000 | 316500 | \n6 |  |  |  |  | \n7 | EBITDA multiple | 5 |  |  | \n8 | Working capital target | 550000 |  |  | \n9 | Price on the reported figures | 4970000 |  |  | \n10 |  |  |  |  | \n11 |  |  |  |  | \n12 | Corrections |  |  |  | \n13 | What is corrected | Effect on Adjusted EBITDA | Effect on Net debt | Effect on working capital | Source\n14 |  |  |  |  | \n15 |  |  |  |  | \n16 |  |  |  |  | \n17 |  |  |  |  | \n18 |  |  |  |  | \n19 |  |  |  |  | \n20 |  |  |  |  | \n21 |  |  |  |  | \n22 |  |  |  |  | \n23 |  |  |  |  | \n24 |  |  |  |  | \n25 | Corrected figures | 1750700 | 3550000 | 316500 | \n26 |  |  |  |  | \n27 | Corrected price | 4970000 |  |  | "
+    }
+   ]
+  },
+  {
+   "seconds": 6.2,
+   "raw": "{\"actions\": [\n  {\"do\": \"read_file\", \"path\": \"01 Overview/Information memorandum.pdf\"},\n  {\"do\": \"read_file\", \"path\": \"03 Price schedules/Adjusted EBITDA.xlsx\", \"formulas\": true},\n  {\"do\": \"read_file\", \"path\": \"03 Price schedules/Net debt.xlsx\", \"formulas\": true},\n  {\"do\": \"read_file\", \"path\": \"03 Price schedules/Working capital.xlsx\", \"formulas\": true},\n  {\"do\": \"read_file\", \"path\": \"02 Accounts/Three year profit and loss.xlsx\"},\n  {\"do\": \"read_file\", \"path\": \"02 Accounts/Balance sheet and trial balance.xlsx\"},\n  {\"do\": \"read_file\", \"path\": \"02 Accounts/Other income.csv\"},\n  {\"do\": \"read_file\", \"path\": \"02 Accounts/Monthly profit and loss.xlsx\"}\n]}\n",
+   "results": [
+    {
+     "action": {
+      "do": "read_file",
+      "path": "01 Overview/Information memorandum.pdf"
+     },
+     "result": "Ashgrove Haulage                                               Confidential. Invented company, made for testing.\nInformation memorandum\nAshgrove Haulage carries goods for seven clients from one depot. It runs 47 trucks, 35 of its own and 12\nleased, and employs 42 drivers.\nResults\n Year to 30 September 2026\n Revenue                                                                                         $14,954,900\n Adjusted EBITDA                                                                                  $1,750,700\n Net debt                                                                                         $3,550,000\nClients\nAll clients pay per load within 30 days.\nFleet\nFive older trucks were sold in May. Services are done in the company's own workshop. The makers of the\nnewest trucks offer service plans.\nDrivers\nDrivers are paid by the hour. A new rota started in September 2026.\nFinancing\nTruck loans and a revolver, repaid when the company is sold."
+    },
+    {
+     "action": {
+      "do": "read_file",
+      "path": "03 Price schedules/Adjusted EBITDA.xlsx",
+      "formulas": true
+     },
+     "result": "[sheet Adjusted EBITDA] row | A | B | C\n1 | Ashgrove Haulage: adjusted EBITDA |  | \n2 | US dollars, year to 30 September 2026, prepared by the seller. Invented for testing. |  | \n3 |  | Amount | Reason given\n4 | EBITDA | 1626700 | Monthly profit and loss\n5 | New dispatch system | 74000 | One-off, January 2026\n6 | Accident, truck 31 | 50000 | One-off, March 2026\n7 | Adjusted EBITDA | =SUM(B4:B6) | "
+    },
+    {
+     "action": {
+      "do": "read_file",
+      "path": "03 Price schedules/Net debt.xlsx",
+      "formulas": true
+     },
+     "result": "[sheet Net debt] row | A | B\n1 | Ashgrove Haulage: net debt | \n2 | US dollars, 30 September 2026, prepared by the seller. Invented for testing. | \n3 |  | Amount\n4 | Truck loans, Union Plant Finance | 3480000\n5 | Revolver, Harbour Bank | 600000\n6 | Cash | -530000\n7 | Net debt | =SUM(B4:B6)"
+    },
+    {
+     "action": {
+      "do": "read_file",
+      "path": "03 Price schedules/Working capital.xlsx",
+      "formulas": true
+     },
+     "result": "[sheet Working capital] row | A | B | C | D | E | F | G | H | I | J | K | L | M\n1 | Ashgrove Haulage: working capital |  |  |  |  |  |  |  |  |  |  |  | \n2 | US dollars, month end. Target agreed in the letter of intent: 550,000. Invented for testing. |  |  |  |  |  |  |  |  |  |  |  | \n3 |  | Oct 2025 | Nov 2025 | Dec 2025 | Jan 2026 | Feb 2026 | Mar 2026 | Apr 2026 | May 2026 | Jun 2026 | Jul 2026 | Aug 2026 | Sep 2026\n4 | Trade receivables | 1332000 | 1400000 | 1360180 | 1335740 | 1511520 | 1394960 | 1311300 | 1349840 | 1399660 | 1394020 | 1299080 | 1198500\n5 | Fuel and parts | 174000 | 198000 | 186000 | 191000 | 184000 | 190000 | 178000 | 197000 | 199000 | 182000 | 192000 | 179000\n6 | Prepaid expenses | 252000 | 232000 | 230000 | 225000 | 256000 | 230000 | 248000 | 254000 | 249000 | 255000 | 253000 | 223000\n7 | Trade payables | -819000 | -757000 | -779000 | -771000 | -752000 | -807000 | -756000 | -783000 | -793000 | -738000 | -740000 | -842000\n8 | Accrued expenses | -481000 | -435000 | -438000 | -481000 | -432000 | -471000 | -474000 | -471000 | -456000 | -461000 | -448000 | -442000\n9 | Working capital | =SUM(B4:B8) | =SUM(C4:C8) | =SUM(D4:D8) | =SUM(E4:E8) | =SUM(F4:F8) | =SUM(G4:G8) | =SUM(H4:H8) | =SUM(I4:I8) | =SUM(J4:J8) | =SUM(K4:K8) | =SUM(L4:L8) | =SUM(M4:M8)"
+    },
+    {
+     "action": {
+      "do": "read_file",
+      "path": "02 Accounts/Three year profit and loss.xlsx"
+     },
+     "result": "[sheet P&L] row | A | B | C | D\n1 | Ashgrove Haulage: three year profit and loss |  |  | \n2 | US dollars, years to 30 September. Invented for testing. |  |  | \n3 |  | 2024 | 2025 | 2026\n4 | Haulage | 13108000 | 14015000 | 14743900\n5 | Other income | 191000 | 198000 | 211000\n6 | Total revenue | 13299000 | 14213000 | 14954900\n7 | Fuel | 4565000 | 4778000 | 5012700\n8 | Drivers | 3747000 | 3961000 | 4137300\n9 | Gross profit | 4987000 | 5474000 | 5804900\n10 | Payroll, office | 955000 | 984000 | 1047900\n11 | Workshop | 762000 | 801000 | 703300\n12 | Tyres | 313000 | 336000 | 349800\n13 | Truck leases | 374400 | 374400 | 374400\n14 | Insurance | 501000 | 525000 | 550700\n15 | Tolls | 410000 | 434000 | 450900\n16 | Depot | 390000 | 416000 | 433400\n17 | Other | 128000 | 138000 | 143800\n18 | New dispatch system | 0 | 0 | 74000\n19 | Accident, truck 31 | 0 | 0 | 50000\n20 | Total operating costs | 3833400 | 4008400 | 4178200\n21 | EBITDA | 1153600 | 1465600 | 1626700"
+    },
+    {
+     "action": {
+      "do": "read_file",
+      "path": "02 Accounts/Balance sheet and trial balance.xlsx"
+     },
+     "result": "[sheet Balance sheet] row | A | B\n1 | Ashgrove Haulage: balance sheet | \n2 | US dollars, 30 September 2026. Invented for testing. | \n3 |  | Amount\n4 | Cash | 530000\n5 | Trade receivables | 1198500\n6 | Fuel and parts | 179000\n7 | Prepaid expenses | 223000\n8 | Plant and equipment | 5940000\n9 | Total assets | 8070500\n10 | Trade payables | 842000\n11 | Accrued expenses | 442000\n12 | Borrowings and other amounts owed | 4080000\n13 | Equity | 2706500\n14 | Total liabilities and equity | 8070500\n[sheet Trial balance] row | A | B | C\n1 | Ashgrove Haulage: trial balance |  | \n2 | US dollars, 30 September 2026. Invented for testing. |  | \n3 | Account | Debit | Credit\n4 | 1010 Cash | 530000 | \n5 | 1100 Trade receivables | 1198500 | \n6 | 1190 Fuel and parts | 179000 | \n7 | 1280 Prepaid expenses | 223000 | \n8 | 1370 Plant and equipment | 5940000 | \n9 | 2010 Trade payables |  | 842000\n10 | 2110 Accrued expenses |  | 442000\n11 | 2210 Truck loans, Union Plant Finance |  | 3480000\n12 | 2310 Revolver, Harbour Bank |  | 600000\n13 | 3000 Equity, opening |  | 2139800\n14 | 4000 Haulage |  | 14743900\n15 | 4100 Other income |  | 211000\n16 | 5000 Fuel | 5012700 | \n17 | 5100 Drivers | 4137300 | \n18 | 5200 Payroll, office | 1047900 | \n19 | 5300 Workshop | 703300 | \n20 | 5400 Tyres | 349800 | \n21 | 5500 Truck leases | 374400 | \n22 | 5600 Insurance | 550700 | \n23 | 5700 Tolls | 450900 | \n24 | 5800 Depot | 433400 | \n25 | 5900 Other | 143800 | \n26 | 6000 New dispatch system | 74000 | \n27 | 6100 Accident, truck 31 | 50000 | \n28 | 7000 Depreciation | 742000 | \n29 | 7100 Interest | 318000 | \n30 | Total | 22458700 | 22458700"
+    },
+    {
+     "action": {
+      "do": "read_file",
+      "path": "02 Accounts/Other income.csv"
+     },
+     "result": "Date,Description,Amount\n2025-10-31,Fuel card refunds,3500\n2025-11-30,Fuel card refunds,2500\n2025-12-31,Fuel card refunds,4500\n2026-01-31,Fuel card refunds,4000\n2026-02-28,Fuel card refunds,4500\n2026-03-31,Fuel card refunds,4000\n2026-04-30,Fuel card refunds,5500\n2026-05-22,\"Five trucks, price above book value\",164000\n2026-05-31,Fuel card refunds,5000\n2026-06-30,Fuel card refunds,3500\n2026-07-31,Fuel card refunds,5000\n2026-08-31,Fuel card refunds,2500\n2026-09-30,Fuel card refunds,2500"
+    },
+    {
+     "action": {
+      "do": "read_file",
+      "path": "02 Accounts/Monthly profit and loss.xlsx"
+     },
+     "result": "[sheet P&L] row | A | B | C | D | E | F | G | H | I | J | K | L | M | N\n1 | Ashgrove Haulage: monthly profit and loss |  |  |  |  |  |  |  |  |  |  |  |  | \n2 | US dollars, year to 30 September 2026. Invented for testing. |  |  |  |  |  |  |  |  |  |  |  |  | \n3 |  | Oct 2025 | Nov 2025 | Dec 2025 | Jan 2026 | Feb 2026 | Mar 2026 | Apr 2026 | May 2026 | Jun 2026 | Jul 2026 | Aug 2026 | Sep 2026 | Total\n4 | Haulage | 1222940 | 1288740 | 1321640 | 1294380 | 1246440 | 1172180 | 1246440 | 1129880 | 1193800 | 1252080 | 1200380 | 1175000 | 14743900\n5 | Other income | 3500 | 2500 | 4500 | 4000 | 4500 | 4000 | 5500 | 169000 | 3500 | 5000 | 2500 | 2500 | 211000\n6 | Total revenue | 1226440 | 1291240 | 1326140 | 1298380 | 1250940 | 1176180 | 1251940 | 1298880 | 1197300 | 1257080 | 1202880 | 1177500 | 14954900\n7 | Fuel | 410600 | 438700 | 413600 | 417700 | 397600 | 405000 | 419200 | 405100 | 416400 | 429900 | 430300 | 428600 | 5012700\n8 | Drivers | 331100 | 349200 | 343000 | 339000 | 363900 | 330800 | 332300 | 359000 | 330000 | 362500 | 332800 | 363700 | 4137300\n9 | Gross profit | 484740 | 503340 | 569540 | 541680 | 489440 | 440380 | 500440 | 534780 | 450900 | 464680 | 439780 | 385200 | 5804900\n10 | Payroll, office | 88900 | 86000 | 84000 | 89700 | 90300 | 84500 | 88300 | 86100 | 87800 | 88400 | 86200 | 87700 | 1047900\n11 | Workshop | 66000 | 68600 | 71200 | 65000 | 70200 | 68700 | 65700 | 68900 | 67100 | 31100 | 30600 | 30200 | 703300\n12 | Tyres | 28200 | 29800 | 30200 | 29600 | 28500 | 27700 | 30300 | 30300 | 28600 | 28900 | 27900 | 29800 | 349800\n13 | Truck leases | 31200 | 31200 | 31200 | 31200 | 31200 | 31200 | 31200 | 31200 | 31200 | 31200 | 31200 | 31200 | 374400\n14 | Insurance | 47000 | 46000 | 46500 | 46400 | 46900 | 45200 | 44500 | 43900 | 44600 | 45500 | 47400 | 46800 | 550700\n15 | Tolls | 39500 | 37600 | 36100 | 36400 | 38000 | 39200 | 36700 | 38300 | 37500 | 38500 | 37000 | 36100 | 450900\n16 | Depot | 36500 | 36500 | 37200 | 37100 | 36200 | 35900 | 37700 | 34300 | 34600 | 36900 | 35500 | 35000 | 433400\n17 | Other | 11800 | 12000 | 11900 | 11700 | 11600 | 12300 | 12300 | 12200 | 12100 | 12100 | 12300 | 11500 | 143800\n18 | New dispatch system | 0 | 0 | 0 | 74000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 74000\n19 | Accident, truck 31 | 0 | 0 | 0 | 0 | 0 | 50000 | 0 | 0 | 0 | 0 | 0 | 0 | 50000\n20 | Total operating costs | 349100 | 347700 | 348300 | 421100 | 352900 | 394700 | 346700 | 345200 | 343500 | 312600 | 308100 | 308300 | 4178200\n21 | EBITDA | 135640 | 155640 | 221240 | 120580 | 136540 | 45680 | 153740 | 189580 | 107400 | 152080 | 131680 | 76900 | 1626700"
+    }
+   ]
+  },
+  {
+   "seconds": 8.4,
+   "raw": "{\"actions\": [\n  {\"do\": \"read_file\", \"path\": \"05 Fleet/Depot report, July 2026.txt\"},\n  {\"do\": \"read_file\", \"path\": \"05 Fleet/Depot report, August 2026.txt\"},\n  {\"do\": \"read_file\", \"path\": \"05 Fleet/Depot report, September 2026.txt\"},\n  {\"do\": \"read_file\", \"path\": \"05 Fleet/Lease agreement, Quill Leasing.pdf\"},\n  {\"do\": \"read_file\", \"path\": \"05 Fleet/Loan agreement, Union Plant Finance.pdf\"},\n  {\"do\": \"read_file\", \"path\": \"05 Fleet/Service plan, Marlin Trucks.pdf\"},\n  {\"do\": \"read_file\", \"path\": \"05 Fleet/Trucks sold.xlsx\"},\n  {\"do\": \"read_file\", \"path\": \"06 Company/Board minutes, 11 June 2026.pdf\"}\n]}\n",
+   "results": [
+    {
+     "action": {
+      "do": "read_file",
+      "path": "05 Fleet/Depot report, July 2026.txt"
+     },
+     "result": "ASHGROVE HAULAGE\nDepot report, July 2026\n\nTwo trucks off the road for a day each.\nLate deliveries: 5.\nBreakdowns: 0.\nSafety: no injuries.\n\nInvented for testing."
+    },
+    {
+     "action": {
+      "do": "read_file",
+      "path": "05 Fleet/Depot report, August 2026.txt"
+     },
+     "result": "ASHGROVE HAULAGE\nDepot report, August 2026\n\nBusy month, all 47 trucks out on most days.\nLate deliveries: 8.\nBreakdowns: 1.\nSafety: no injuries.\n\nInvented for testing."
+    },
+    {
+     "action": {
+      "do": "read_file",
+      "path": "05 Fleet/Depot report, September 2026.txt"
+     },
+     "result": "ASHGROVE HAULAGE\nDepot report, September 2026\n\nNew rota since 7 September. Fewer hours at the gates.\nLate deliveries: 5.\nBreakdowns: 3.\nSafety: no injuries.\n\nInvented for testing."
+    },
+    {
+     "action": {
+      "do": "read_file",
+      "path": "05 Fleet/Lease agreement, Quill Leasing.pdf"
+     },
+     "result": "Ashgrove Haulage                                               Confidential. Invented company, made for testing.\nLease agreement\nBetween Quill Leasing and Ashgrove Haulage, dated 15 January 2023, for 12 trucks, T41 to T52.\n1. Term\n48 months, ending on 15 January 2027.\n2. Payment\nA monthly payment of $2,600 per truck.\n3. Care\nThe company keeps the trucks in good order.\n4. End of the lease\nWhat happens at the end is set out in the letter signed with this agreement."
+    },
+    {
+     "action": {
+      "do": "read_file",
+      "path": "05 Fleet/Loan agreement, Union Plant Finance.pdf"
+     },
+     "result": "Ashgrove Haulage                                          Confidential. Invented company, made for testing.\nLoan agreement\nBetween Union Plant Finance and Ashgrove Haulage, dated 8 May 2024, for 14 trucks.\n1. Loan\nRepaid in equal monthly parts until May 2029.\n2. Sale of the company\nThe rest is due when the company is sold."
+    },
+    {
+     "action": {
+      "do": "read_file",
+      "path": "05 Fleet/Service plan, Marlin Trucks.pdf"
+     },
+     "result": "Ashgrove Haulage                                                 Confidential. Invented company, made for testing.\nService plan\nFrom: Marlin Trucks. To: Ashgrove Haulage. Date: 30 June 2026.\nThis is our offer for a service plan for trucks built in 2022 or later. All services are done at our garage and are\npart of the purchase price. Please sign and return."
+    },
+    {
+     "action": {
+      "do": "read_file",
+      "path": "05 Fleet/Trucks sold.xlsx"
+     },
+     "result": "[sheet Trucks sold] row | A | B | C | D\n1 | Ashgrove Haulage: trucks sold |  |  | \n2 | US dollars, May 2026. Invented for testing. |  |  | \n3 | Truck | Price | Book value | Difference\n4 | T07 | 41000 | 9000 | 32000\n5 | T09 | 44000 | 10000 | 34000\n6 | T11 | 39000 | 8000 | 31000\n7 | T12 | 46000 | 12000 | 34000\n8 | T15 | 45000 | 12000 | 33000\n9 | Total | 215000 | 51000 | 164000"
+    },
+    {
+     "action": {
+      "do": "read_file",
+      "path": "06 Company/Board minutes, 11 June 2026.pdf"
+     },
+     "result": "Ashgrove Haulage                                           Confidential. Invented company, made for testing.\nMinutes of the board meeting, 11 June 2026\nPresent: Frank Ashgrove (chair), Diane Mercer (CFO), Gita Varma (workshop).\n1. Trucks\nFive older trucks were sold in May at good prices.\n2. Workshop\nThe board asked Ms Varma to bring down the cost of the workshop from July.\n3. Drivers\nMr Mulgrew asked for talks about waiting hours. Ms Mercer will meet him."
+    }
+   ]
+  },
+  {
+   "seconds": 10.0,
+   "raw": "{\"actions\": [\n  {\"do\": \"read_file\", \"path\": \"06 Company/Board minutes, 24 September 2026.pdf\"},\n  {\"do\": \"read_file\", \"path\": \"06 Company/Drivers' agreement.pdf\"},\n  {\"do\": \"read_file\", \"path\": \"05 Fleet/Fleet list.xlsx\"},\n  {\"do\": \"read_file\", \"path\": \"05 Fleet/Workshop jobs.csv\"},\n  {\"do\": \"read_file\", \"path\": \"04 Clients/Open invoices.xlsx\"},\n  {\"do\": \"read_file\", \"path\": \"04 Clients/Invoices.csv\"},\n  {\"do\": \"read_file\", \"path\": \"02 Accounts/Operating costs.csv\"}\n]}\n",
+   "results": [
+    {
+     "action": {
+      "do": "read_file",
+      "path": "06 Company/Board minutes, 24 September 2026.pdf"
+     },
+     "result": "Ashgrove Haulage                                                Confidential. Invented company, made for testing.\nMinutes of the board meeting, 24 September 2026\nPresent: Frank Ashgrove (chair), Diane Mercer (CFO), Gita Varma (workshop).\n1. Workshop\nCosts have been less than half since July.\n2. Drivers\nThe new rota works. The talks with Mr Mulgrew are finished.\n3. Leased trucks\nThe lease ends in January. The trucks stay in use until then."
+    },
+    {
+     "action": {
+      "do": "read_file",
+      "path": "06 Company/Drivers' agreement.pdf"
+     },
+     "result": "Ashgrove Haulage                                                     Confidential. Invented company, made for testing.\nDrivers' agreement\nBetween Ashgrove Haulage and the drivers, valid from 1 April 2024.\n1. Pay\nDrivers are paid by the hour from the first load to the last.\n2. Waiting\nThe parties will settle how waiting at the clients' gates is paid.\n3. Representative\nThe drivers elect a representative every two years."
+    },
+    {
+     "action": {
+      "do": "read_file",
+      "path": "05 Fleet/Fleet list.xlsx"
+     },
+     "result": "[sheet Fleet list] row | A | B | C | D\n1 | Ashgrove Haulage: fleet list |  |  | \n2 | 30 September 2026. Invented for testing. |  |  | \n3 | Truck | Year | Owned or leased | Miles\n4 | T01 | 2016 | Owned | 393000\n5 | T02 | 2016 | Owned | 414000\n6 | T03 | 2016 | Owned | 341000\n7 | T04 | 2016 | Owned | 323000\n8 | T05 | 2016 | Owned | 117000\n9 | T06 | 2017 | Owned | 513000\n10 | T08 | 2017 | Owned | 515000\n11 | T10 | 2017 | Owned | 102000\n12 | T13 | 2018 | Owned | 440000\n13 | T14 | 2018 | Owned | 362000\n14 | T16 | 2018 | Owned | 347000\n15 | T17 | 2018 | Owned | 233000\n16 | T18 | 2019 | Owned | 460000\n17 | T19 | 2019 | Owned | 342000\n18 | T20 | 2019 | Owned | 331000\n19 | T21 | 2019 | Owned | 520000\n20 | T22 | 2019 | Owned | 386000\n21 | T23 | 2019 | Owned | 244000\n22 | T24 | 2020 | Owned | 208000\n23 | T25 | 2020 | Owned | 536000\n24 | T26 | 2020 | Owned | 485000\n25 | T27 | 2020 | Owned | 97000\n26 | T28 | 2020 | Owned | 320000\n27 | T29 | 2020 | Owned | 121000\n28 | T30 | 2021 | Owned | 250000\n29 | T31 | 2021 | Owned | 484000\n30 | T32 | 2021 | Owned | 451000\n31 | T33 | 2021 | Owned | 505000\n32 | T34 | 2021 | Owned | 491000\n33 | T35 | 2021 | Owned | 316000\n34 | T36 | 2022 | Owned | 176000\n35 | T37 | 2022 | Owned | 313000\n36 | T38 | 2022 | Owned | 390000\n37 | T39 | 2022 | Owned | 276000\n38 | T40 | 2022 | Owned | 236000\n39 | T41 | 2022 | Leased | 164000\n40 | T42 | 2023 | Leased | 538000\n41 | T43 | 2023 | Leased | 393000\n42 | T44 | 2023 | Leased | 110000\n43 | T45 | 2023 | Leased | 109000\n44 | T46 | 2023 | Leased | 110000\n45 | T47 | 2023 | Leased | 238000\n46 | T48 | 2024 | Leased | 354000\n47 | T49 | 2024 | Leased | 61000\n48 | T50 | 2024 | Leased | 522000\n49 | T51 | 2024 | Leased | 519000\n50 | T52 | 2024 | Leased | 279000"
+    },
+    {
+     "action": {
+      "do": "read_file",
+      "path": "05 Fleet/Workshop jobs.csv"
+     },
+     "result": "Month,Small services,Big services,Repairs,Cost\nOct 2025,20,5,4,66000\nNov 2025,17,5,4,68600\nDec 2025,22,7,9,71200\nJan 2026,22,8,6,65000\nFeb 2026,21,7,7,70200\nMar 2026,19,7,11,68700\nApr 2026,19,8,7,65700\nMay 2026,20,8,5,68900\nJun 2026,18,5,7,67100\nJul 2026,7,0,8,31100\nAug 2026,6,1,9,30600\nSep 2026,7,0,5,30200"
+    },
+    {
+     "action": {
+      "do": "read_file",
+      "path": "04 Clients/Open invoices.xlsx"
+     },
+     "result": "[sheet Open invoices] row | A | B | C | D | E\n1 | Ashgrove Haulage: open invoices |  |  |  | \n2 | US dollars, 30 September 2026. Invented for testing. |  |  |  | \n3 | Customer | Invoice | Date | Due | Amount\n4 | Bexley Cold Stores | 88398 | 2026-08-22 | 2026-09-21 | 33840\n5 | Garrick Tools | 88403 | 2026-08-26 | 2026-09-25 | 66740\n6 | Fieldgate Markets | 88406 | 2026-09-02 | 2026-10-02 | 64860\n7 | Norvane Marine | 88408 | 2026-09-03 | 2026-10-03 | 34780\n8 | Norvane Marine | 88410 | 2026-09-04 | 2026-10-04 | 54520\n9 | Garrick Tools | 88411 | 2026-09-05 | 2026-10-05 | 35720\n10 | Bexley Cold Stores | 88412 | 2026-09-07 | 2026-10-07 | 49820\n11 | Hexham Drinks | 88413 | 2026-09-07 | 2026-10-07 | 30080\n12 | Carrow Paper | 88414 | 2026-09-08 | 2026-10-08 | 37600\n13 | Garrick Tools | 88415 | 2026-09-08 | 2026-10-08 | 46060\n14 | Carrow Paper | 88416 | 2026-09-09 | 2026-10-09 | 50760\n15 | Tillbury Foods | 88417 | 2026-09-09 | 2026-10-09 | 67680\n16 | Bexley Cold Stores | 88418 | 2026-09-10 | 2026-10-10 | 37600\n17 | Carrow Paper | 88419 | 2026-09-10 | 2026-10-10 | 32900\n18 | Fieldgate Markets | 88420 | 2026-09-10 | 2026-10-10 | 49820\n19 | Bexley Cold Stores | 88421 | 2026-09-12 | 2026-10-12 | 59220\n20 | Hexham Drinks | 88422 | 2026-09-16 | 2026-10-16 | 47000\n21 | Hexham Drinks | 88423 | 2026-09-16 | 2026-10-16 | 35720\n22 | Fieldgate Markets | 88424 | 2026-09-17 | 2026-10-17 | 56400\n23 | Hexham Drinks | 88425 | 2026-09-19 | 2026-10-19 | 62980\n24 | Bexley Cold Stores | 88426 | 2026-09-20 | 2026-10-20 | 39480\n25 | Tillbury Foods | 88427 | 2026-09-20 | 2026-10-20 | 30080\n26 | Garrick Tools | 88428 | 2026-09-22 | 2026-10-22 | 46060\n27 | Bexley Cold Stores | 88429 | 2026-09-23 | 2026-10-23 | 32900\n28 | Fieldgate Markets | 88430 | 2026-09-26 | 2026-10-26 | 47000\n29 | Hexham Drinks | 88431 | 2026-09-26 | 2026-10-26 | 48880\n30 | Total |  |  |  | 1198500"
+    },
+    {
+     "action": {
+      "do": "read_file",
+      "path": "04 Clients/Invoices.csv"
+     },
+     "result": "Invoice,Date,Client,Type,Loads,Average price,Amount\n88120,2025-10-02,Carrow Paper,Loads,30,940,28200\n88121,2025-10-03,Hexham Drinks,Loads,49,940,46060\n88122,2025-10-04,Hexham Drinks,Loads,71,940,66740\n88123,2025-10-06,Garrick Tools,Loads,50,940,47000\n88124,2025-10-07,Carrow Paper,Loads,50,940,47000\n88125,2025-10-07,Fieldgate Markets,Loads,31,940,29140\n88126,2025-10-09,Garrick Tools,Loads,36,940,33840\n88127,2025-10-09,Tillbury Foods,Loads,70,940,65800\n88128,2025-10-10,Fieldgate Markets,Loads,31,940,29140\n88129,2025-10-10,Hexham Drinks,Loads,37,940,34780\n88130,2025-10-12,Hexham Drinks,Loads,60,940,56400\n88131,2025-10-13,Bexley Cold Stores,Loads,74,940,69560\n88132,2025-10-13,Fieldgate Markets,Loads,42,940,39480\n88133,2025-10-14,Norvane Marine,Loads,56,940,52640\n88134,2025-10-16,Bexley Cold Stores,Loads,60,940,56400\n88135,2025-10-16,Carrow Paper,Loads,74,940,69560\n88136,2025-10-16,Fieldgate Markets,Loads,40,940,37600\n88137,2025-10-18,Garrick Tools,Loads,69,940,64860\n88138,2025-10-19,Norvane Marine,Loads,54,940,50760\n88139,2025-10-21,Bexley Cold Stores,Loads,41,940,38540\n88140,2025-10-23,Hexham Drinks,Loads,53,940,49820\n88141,2025-10-24,Bexley Cold Stores,Loads,58,940,54520\n88142,2025-10-24,Bexley Cold Stores,Loads,61,940,57340\n88143,2025-10-25,Carrow Paper,Loads,36,940,33840\n88144,2025-10-26,Tillbury Foods,Loads,37,940,34780\n88145,2025-10-26,Tillbury Foods,Loads,31,940,29140\n88146,2025-11-03,Carrow Paper,Loads,71,940,66740\n88147,2025-11-04,Tillbury Foods,Loads,46,940,43240\n88148,2025-11-05,Carrow Paper,Loads,31,940,29140\n88149,2025-11-06,Bexley Cold Stores,Loads,33,940,31020\n88150,2025-11-06,Fieldgate Markets,Loads,39,940,36660\n88151,2025-11-07,Hexham Drinks,Loads,59,940,55460\n88152,2025-11-08,Garrick Tools,Loads,62,940,58280\n88153,2025-11-08,Hexham Drinks,Loads,58,940,54520\n88154,2025-11-08,Hexham Drinks,Loads,66,940,62040\n88155,2025-11-09,Bexley Cold Stores,Loads,50,940,47000\n88156,2025-11-09,Fieldgate Markets,Loads,31,940,29140\n88157,2025-11-09,Hexham Drinks,Loads,61,940,57340\n88158,2025-11-11,Norvane Marine,Loads,34,940,31960\n88159,2025-11-12,Fieldgate Markets,Loads,44,940,41360\n88160,2025-11-12,Garrick Tools,Loads,69,940,64860\n88161,2025-11-13,Garrick Tools,Loads,70,940,65800\n88162,2025-11-14,Carrow Paper,Loads,63,940,59220\n88163,2025-11-14,Fieldgate Markets,Loads,54,940,50760\n88164,2025-11-14,Tillbury Foods,Loads,52,940,48880\n88165,2025-11-15,Tillbury Foods,Loads,32,940,30080\n88166,2025-11-16,Bexley Cold Stores,Loads,69,940,64860\n88167,2025-11-17,Hexham Drinks,Loads,50,940,47000\n88168,2025-11-20,Bexley Cold Stores,Loads,42,940,39480\n88169,2025-11-25,Norvane Marine,Loads,69,940,64860\n88170,2025-11-26,Carrow Paper,Loads,58,940,54520\n88171,2025-11-28,Bexley Cold Stores,Loads,58,940,54520\n88172,2025-12-04,Garrick Tools,Loads,74,940,69560\n88173,2025-12-05,Garrick Tools,Loads,28,940,26320\n88174,2025-12-06,Bexley Cold Stores,Loads,69,940,64860\n88175,2025-12-06,Fieldgate Markets,Loads,39,940,36660\n88176,2025-12-07,Carrow Paper,Loads,41,940,38540\n88177,2025-12-07,Tillbury Foods,Loads,39,940,36660\n88178,2025-12-08,Carrow Paper,Loads,67,940,62980\n88179,2025-12-08,Hexham Drinks,Loads,72,940,67680\n88180,2025-12-09,Garrick Tools,Loads,64,940,60160\n88181,2025-12-10,Fieldgate Markets,Loads,56,940,52640\n88182,2025-12-11,Bexley Cold Stores,Loads,43,940,40420\n88183,2025-12-12,Fieldgate Markets,Loads,54,940,50760\n88184,2025-12-12,Tillbury Foods,Loads,66,940,62040\n88185,2025-12-13,Hexham Drinks,Loads,44,940,41360\n88186,2025-12-14,Bexley Cold Stores,Loads,42,940,39480\n88187,2025-12-15,Carrow Paper,Loads,42,940,39480\n88188,2025-12-17,Carrow Paper,Loads,59,940,55460\n88189,2025-12-17,Norvane Marine,Loads,70,940,65800\n88190,2025-12-19,Fieldgate Markets,Loads,49,940,46060\n88191,2025-12-20,Norvane Marine,Loads,67,940,62980\n88192,2025-12-21,Bexley Cold Stores,Loads,43,940,40420\n88193,2025-12-22,Hexham Drinks,Loads,62,940,58280\n88194,2025-12-26,Hexham Drinks,Loads,52,940,48880\n88195,2025-12-27,Hexham Drinks,Loads,44,940,41360\n88196,2025-12-28,Bexley Cold Stores,Loads,57,940,53580\n88197,2025-12-28,Tillbury Foods,Loads,63,940,59220\n88198,2026-01-03,Garrick Tools,Loads,43,940,40420\n88199,2026-01-03,Tillbury Foods,Loads,61,940,57340\n88200,2026-01-04,Bexley Cold Stores,Loads,31,940,29140\n88201,2026-01-04,Hexham Drinks,Loads,52,940,48880\n88202,2026-01-06,Carrow Paper,Loads,70,940,65800\n88203,2026-01-08,Fieldgate Markets,Loads,66,940,62040\n88204,2026-01-10,Garrick Tools,Loads,54,940,50760\n88205,2026-01-12,Hexham Drinks,Loads,29,940,27260\n88206,2026-01-12,Hexham Drinks,Loads,44,940,41360\n88207,2026-01-14,Bexley Cold Stores,Loads,55,940,51700\n88208,2026-01-14,Fieldgate Markets,Loads,70,940,65800\n88209,2026-01-14,Tillbury Foods,Loads,63,940,59220\n88210,2026-01-15,Carrow Paper,Loads,62,940,58280\n88211,2026-01-16,Carrow Paper,Loads,58,940,54520\n88212,2026-01-18,Hexham Drinks,Loads,66,940,62040\n88213,2026-01-19,Garrick Tools,Loads,29,940,27260\n88214,2026-01-20,Norvane Marine,Loads,31,940,29140\n88215,2026-01-22,Bexley Cold Stores,Loads,62,940,58280\n88216,2026-01-22,Norvane Marine,Loads,30,940,28200\n88217,2026-01-23,Fieldgate Markets,Loads,68,940,63920\n88218,2026-01-24,Hexham Drinks,Loads,64,940,60160\n88219,2026-01-25,Bexley Cold Stores,Loads,50,940,47000\n88220,2026-01-26,Bexley Cold Stores,Loads,29,940,27260\n88221,2026-01-26,Carrow Paper,Loads,70,940,65800\n88222,2026-01-26,Tillbury Foods,Loads,69,940,64860\n88223,2026-01-27,Fieldgate Markets,Loads,51,940,47940\n88224,2026-02-03,Bexley Cold Stores,Loads,70,940,65800\n88225,2026-02-03,Carrow Paper,Loads,54,940,50760\n88226,2026-02-05,Hexham Drinks,Loads,67,940,62980\n88227,2026-02-06,Bexley Cold Stores,Loads,51,940,47940\n88228,2026-02-06,Garrick Tools,Loads,62,940,58280\n88229,2026-02-08,Fieldgate Markets,Loads,60,940,56400\n88230,2026-02-08,Hexham Drinks,Loads,58,940,54520\n88231,2026-02-08,Tillbury Foods,Loads,53,940,49820\n88232,2026-02-11,Garrick Tools,Loads,40,940,37600\n88233,2026-02-11,Tillbury Foods,Loads,36,940,33840\n88234,2026-02-14,Bexley Cold Stores,Loads,54,940,50760\n88235,2026-02-14,Fieldgate Markets,Loads,44,940,41360\n88236,2026-02-14,Garrick Tools,Loads,47,940,44180\n88237,2026-02-17,Bexley Cold Stores,Loads,61,940,57340\n88238,2026-02-17,Hexham Drinks,Loads,42,940,39480\n(lines 1 to 120 of 313, read on with start=121)"
+    },
+    {
+     "action": {
+      "do": "read_file",
+      "path": "02 Accounts/Operating costs.csv"
+     },
+     "result": "Date,Account,Description,Supplier,Amount\n2025-10-31,Depot,Rent and running costs,Tannery Yard Estates,36500\n2025-10-31,Insurance,Fleet policy,Fenwick Mutual,47000\n2025-10-31,Other,Sundry,Various,11800\n2025-10-31,\"Payroll, office\",Payroll run,Staff,88900\n2025-10-31,Tolls,Tolls and permits,Various,39500\n2025-10-31,Truck leases,\"12 trucks, monthly payment\",Quill Leasing,31200\n2025-10-31,Tyres,Tyres,Lomond Tyres,28200\n2025-10-31,Workshop,Services and repairs,Own workshop,66000\n2025-11-30,Depot,Rent and running costs,Tannery Yard Estates,36500\n2025-11-30,Insurance,Fleet policy,Fenwick Mutual,46000\n2025-11-30,Other,Sundry,Various,12000\n2025-11-30,\"Payroll, office\",Payroll run,Staff,86000\n2025-11-30,Tolls,Tolls and permits,Various,37600\n2025-11-30,Truck leases,\"12 trucks, monthly payment\",Quill Leasing,31200\n2025-11-30,Tyres,Tyres,Lomond Tyres,29800\n2025-11-30,Workshop,Services and repairs,Own workshop,68600\n2025-12-31,Depot,Rent and running costs,Tannery Yard Estates,37200\n2025-12-31,Insurance,Fleet policy,Fenwick Mutual,46500\n2025-12-31,Other,Sundry,Various,11900\n2025-12-31,\"Payroll, office\",Payroll run,Staff,84000\n2025-12-31,Tolls,Tolls and permits,Various,36100\n2025-12-31,Truck leases,\"12 trucks, monthly payment\",Quill Leasing,31200\n2025-12-31,Tyres,Tyres,Lomond Tyres,30200\n2025-12-31,Workshop,Services and repairs,Own workshop,71200\n2026-01-20,New dispatch system,Setup and training,Pellworth Systems,74000\n2026-01-31,Depot,Rent and running costs,Tannery Yard Estates,37100\n2026-01-31,Insurance,Fleet policy,Fenwick Mutual,46400\n2026-01-31,Other,Sundry,Various,11700\n2026-01-31,\"Payroll, office\",Payroll run,Staff,89700\n2026-01-31,Tolls,Tolls and permits,Various,36400\n2026-01-31,Truck leases,\"12 trucks, monthly payment\",Quill Leasing,31200\n2026-01-31,Tyres,Tyres,Lomond Tyres,29600\n2026-01-31,Workshop,Services and repairs,Own workshop,65000\n2026-02-28,Depot,Rent and running costs,Tannery Yard Estates,36200\n2026-02-28,Insurance,Fleet policy,Fenwick Mutual,46900\n2026-02-28,Other,Sundry,Various,11600\n2026-02-28,\"Payroll, office\",Payroll run,Staff,90300\n2026-02-28,Tolls,Tolls and permits,Various,38000\n2026-02-28,Truck leases,\"12 trucks, monthly payment\",Quill Leasing,31200\n2026-02-28,Tyres,Tyres,Lomond Tyres,28500\n2026-02-28,Workshop,Services and repairs,Own workshop,70200\n2026-03-11,\"Accident, truck 31\",Own share of the damage,Fenwick Mutual,50000\n2026-03-31,Depot,Rent and running costs,Tannery Yard Estates,35900\n2026-03-31,Insurance,Fleet policy,Fenwick Mutual,45200\n2026-03-31,Other,Sundry,Various,12300\n2026-03-31,\"Payroll, office\",Payroll run,Staff,84500\n2026-03-31,Tolls,Tolls and permits,Various,39200\n2026-03-31,Truck leases,\"12 trucks, monthly payment\",Quill Leasing,31200\n2026-03-31,Tyres,Tyres,Lomond Tyres,27700\n2026-03-31,Workshop,Services and repairs,Own workshop,68700\n2026-04-30,Depot,Rent and running costs,Tannery Yard Estates,37700\n2026-04-30,Insurance,Fleet policy,Fenwick Mutual,44500\n2026-04-30,Other,Sundry,Various,12300\n2026-04-30,\"Payroll, office\",Payroll run,Staff,88300\n2026-04-30,Tolls,Tolls and permits,Various,36700\n2026-04-30,Truck leases,\"12 trucks, monthly payment\",Quill Leasing,31200\n2026-04-30,Tyres,Tyres,Lomond Tyres,30300\n2026-04-30,Workshop,Services and repairs,Own workshop,65700\n2026-05-31,Depot,Rent and running costs,Tannery Yard Estates,34300\n2026-05-31,Insurance,Fleet policy,Fenwick Mutual,43900\n2026-05-31,Other,Sundry,Various,12200\n2026-05-31,\"Payroll, office\",Payroll run,Staff,86100\n2026-05-31,Tolls,Tolls and permits,Various,38300\n2026-05-31,Truck leases,\"12 trucks, monthly payment\",Quill Leasing,31200\n2026-05-31,Tyres,Tyres,Lomond Tyres,30300\n2026-05-31,Workshop,Services and repairs,Own workshop,68900\n2026-06-30,Depot,Rent and running costs,Tannery Yard Estates,34600\n2026-06-30,Insurance,Fleet policy,Fenwick Mutual,44600\n2026-06-30,Other,Sundry,Various,12100\n2026-06-30,\"Payroll, office\",Payroll run,Staff,87800\n2026-06-30,Tolls,Tolls and permits,Various,37500\n2026-06-30,Truck leases,\"12 trucks, monthly payment\",Quill Leasing,31200\n2026-06-30,Tyres,Tyres,Lomond Tyres,28600\n2026-06-30,Workshop,Services and repairs,Own workshop,67100\n2026-07-31,Depot,Rent and running costs,Tannery Yard Estates,36900\n2026-07-31,Insurance,Fleet policy,Fenwick Mutual,45500\n2026-07-31,Other,Sundry,Various,12100\n2026-07-31,\"Payroll, office\",Payroll run,Staff,88400\n2026-07-31,Tolls,Tolls and permits,Various,38500\n2026-07-31,Truck leases,\"12 trucks, monthly payment\",Quill Leasing,31200\n2026-07-31,Tyres,Tyres,Lomond Tyres,28900\n2026-07-31,Workshop,Services and repairs,Own workshop,31100\n2026-08-31,Depot,Rent and running costs,Tannery Yard Estates,35500\n2026-08-31,Insurance,Fleet policy,Fenwick Mutual,47400\n2026-08-31,Other,Sundry,Various,12300\n2026-08-31,\"Payroll, office\",Payroll run,Staff,86200\n2026-08-31,Tolls,Tolls and permits,Various,37000\n2026-08-31,Truck leases,\"12 trucks, monthly payment\",Quill Leasing,31200\n2026-08-31,Tyres,Tyres,Lomond Tyres,27900\n2026-08-31,Workshop,Services and repairs,Own workshop,30600\n2026-09-30,Depot,Rent and running costs,Tannery Yard Estates,35000\n2026-09-30,Insurance,Fleet policy,Fenwick Mutual,46800\n2026-09-30,Other,Sundry,Various,11500\n2026-09-30,\"Payroll, office\",Payroll run,Staff,87700\n2026-09-30,Tolls,Tolls and permits,Various,36100\n2026-09-30,Truck leases,\"12 trucks, monthly payment\",Quill Leasing,31200\n2026-09-30,Tyres,Tyres,Lomond Tyres,29800\n2026-09-30,Workshop,Services and repairs,Own workshop,30200"
+    }
+   ]
+  },
+  {
+   "seconds": 4.6,
+   "raw": "{\"actions\": [\n  {\"do\": \"read_file\", \"path\": \"04 Clients/Invoices.csv\", \"start\": 121},\n  {\"do\": \"read_file\", \"path\": \"04 Clients/Invoices.csv\", \"start\": 241}\n]}\n",
+   "results": [
+    {
+     "action": {
+      "do": "read_file",
+      "path": "04 Clients/Invoices.csv",
+      "start": 121
+     },
+     "result": "Invoice,Date,Client,Type,Loads,Average price,Amount\n88239,2026-02-18,Bexley Cold Stores,Loads,34,940,31960\n88240,2026-02-18,Norvane Marine,Loads,70,940,65800\n88241,2026-02-19,Carrow Paper,Loads,54,940,50760\n88242,2026-02-22,Fieldgate Markets,Loads,62,940,58280\n88243,2026-02-22,Tillbury Foods,Loads,47,940,44180\n88244,2026-02-23,Carrow Paper,Loads,28,940,26320\n88245,2026-02-24,Hexham Drinks,Loads,54,940,50760\n88246,2026-02-25,Norvane Marine,Loads,52,940,48880\n88247,2026-02-26,Carrow Paper,Loads,65,940,61100\n88248,2026-02-27,Fieldgate Markets,Loads,31,940,29140\n88249,2026-02-27,Hexham Drinks,Loads,30,940,28200\n88250,2026-03-05,Carrow Paper,Loads,51,940,47940\n88251,2026-03-05,Hexham Drinks,Loads,61,940,57340\n88252,2026-03-06,Bexley Cold Stores,Loads,65,940,61100\n88253,2026-03-06,Fieldgate Markets,Loads,39,940,36660\n88254,2026-03-07,Carrow Paper,Loads,62,940,58280\n88255,2026-03-09,Carrow Paper,Loads,66,940,62040\n88256,2026-03-11,Hexham Drinks,Loads,53,940,49820\n88257,2026-03-11,Tillbury Foods,Loads,53,940,49820\n88258,2026-03-12,Garrick Tools,Loads,32,940,30080\n88259,2026-03-12,Garrick Tools,Loads,38,940,35720\n88260,2026-03-13,Norvane Marine,Loads,29,940,27260\n88261,2026-03-13,Norvane Marine,Loads,55,940,51700\n88262,2026-03-14,Hexham Drinks,Loads,32,940,30080\n88263,2026-03-16,Bexley Cold Stores,Loads,50,940,47000\n88264,2026-03-16,Bexley Cold Stores,Loads,55,940,51700\n88265,2026-03-17,Fieldgate Markets,Loads,42,940,39480\n88266,2026-03-18,Fieldgate Markets,Loads,72,940,67680\n88267,2026-03-20,Garrick Tools,Loads,33,940,31020\n88268,2026-03-20,Tillbury Foods,Loads,36,940,33840\n88269,2026-03-22,Carrow Paper,Loads,58,940,54520\n88270,2026-03-22,Fieldgate Markets,Loads,45,940,42300\n88271,2026-03-22,Hexham Drinks,Loads,34,940,31960\n88272,2026-03-25,Bexley Cold Stores,Loads,43,940,40420\n88273,2026-03-26,Tillbury Foods,Loads,40,940,37600\n88274,2026-03-27,Hexham Drinks,Loads,31,940,29140\n88275,2026-03-28,Bexley Cold Stores,Loads,72,940,67680\n88276,2026-04-02,Carrow Paper,Loads,36,940,33840\n88277,2026-04-02,Garrick Tools,Loads,36,940,33840\n88278,2026-04-03,Tillbury Foods,Loads,33,940,31020\n88279,2026-04-04,Bexley Cold Stores,Loads,70,940,65800\n88280,2026-04-05,Fieldgate Markets,Loads,32,940,30080\n88281,2026-04-07,Bexley Cold Stores,Loads,50,940,47000\n88282,2026-04-10,Fieldgate Markets,Loads,60,940,56400\n88283,2026-04-10,Garrick Tools,Loads,44,940,41360\n88284,2026-04-11,Carrow Paper,Loads,39,940,36660\n88285,2026-04-12,Fieldgate Markets,Loads,47,940,44180\n88286,2026-04-13,Tillbury Foods,Loads,66,940,62040\n88287,2026-04-14,Hexham Drinks,Loads,58,940,54520\n88288,2026-04-16,Bexley Cold Stores,Loads,52,940,48880\n88289,2026-04-16,Hexham Drinks,Loads,53,940,49820\n88290,2026-04-16,Norvane Marine,Loads,53,940,49820\n88291,2026-04-18,Hexham Drinks,Loads,70,940,65800\n88292,2026-04-18,Tillbury Foods,Loads,68,940,63920\n88293,2026-04-20,Hexham Drinks,Loads,37,940,34780\n88294,2026-04-21,Bexley Cold Stores,Loads,45,940,42300\n88295,2026-04-21,Hexham Drinks,Loads,71,940,66740\n88296,2026-04-22,Carrow Paper,Loads,71,940,66740\n88297,2026-04-23,Bexley Cold Stores,Loads,35,940,32900\n88298,2026-04-23,Norvane Marine,Loads,35,940,32900\n88299,2026-04-27,Carrow Paper,Loads,67,940,62980\n88300,2026-04-27,Fieldgate Markets,Loads,68,940,63920\n88301,2026-04-28,Garrick Tools,Loads,30,940,28200\n88302,2026-05-02,Tillbury Foods,Loads,46,940,43240\n88303,2026-05-03,Hexham Drinks,Loads,49,940,46060\n88304,2026-05-04,Garrick Tools,Loads,52,940,48880\n88305,2026-05-05,Garrick Tools,Loads,51,940,47940\n88306,2026-05-05,Norvane Marine,Loads,42,940,39480\n88307,2026-05-06,Hexham Drinks,Loads,49,940,46060\n88308,2026-05-07,Bexley Cold Stores,Loads,32,940,30080\n88309,2026-05-07,Fieldgate Markets,Loads,30,940,28200\n88310,2026-05-07,Garrick Tools,Loads,41,940,38540\n88311,2026-05-09,Bexley Cold Stores,Loads,40,940,37600\n88312,2026-05-12,Hexham Drinks,Loads,34,940,31960\n88313,2026-05-12,Tillbury Foods,Loads,48,940,45120\n88314,2026-05-13,Bexley Cold Stores,Loads,50,940,47000\n88315,2026-05-13,Fieldgate Markets,Loads,59,940,55460\n88316,2026-05-13,Fieldgate Markets,Loads,43,940,40420\n88317,2026-05-14,Carrow Paper,Loads,31,940,29140\n88318,2026-05-15,Fieldgate Markets,Loads,41,940,38540\n88319,2026-05-16,Carrow Paper,Loads,49,940,46060\n88320,2026-05-17,Bexley Cold Stores,Loads,73,940,68620\n88321,2026-05-17,Carrow Paper,Loads,39,940,36660\n88322,2026-05-18,Hexham Drinks,Loads,64,940,60160\n88323,2026-05-23,Bexley Cold Stores,Loads,48,940,45120\n88324,2026-05-24,Carrow Paper,Loads,37,940,34780\n88325,2026-05-24,Norvane Marine,Loads,51,940,47940\n88326,2026-05-27,Tillbury Foods,Loads,67,940,62980\n88327,2026-05-28,Hexham Drinks,Loads,36,940,33840\n88328,2026-06-02,Fieldgate Markets,Loads,62,940,58280\n88329,2026-06-05,Bexley Cold Stores,Loads,28,940,26320\n88330,2026-06-05,Tillbury Foods,Loads,36,940,33840\n88331,2026-06-06,Bexley Cold Stores,Loads,51,940,47940\n88332,2026-06-06,Garrick Tools,Loads,34,940,31960\n88333,2026-06-06,Hexham Drinks,Loads,31,940,29140\n88334,2026-06-07,Garrick Tools,Loads,67,940,62980\n88335,2026-06-09,Tillbury Foods,Loads,58,940,54520\n88336,2026-06-10,Carrow Paper,Loads,65,940,61100\n88337,2026-06-10,Fieldgate Markets,Loads,56,940,52640\n88338,2026-06-11,Hexham Drinks,Loads,63,940,59220\n88339,2026-06-12,Fieldgate Markets,Loads,31,940,29140\n88340,2026-06-13,Bexley Cold Stores,Loads,44,940,41360\n88341,2026-06-16,Bexley Cold Stores,Loads,68,940,63920\n88342,2026-06-20,Carrow Paper,Loads,38,940,35720\n88343,2026-06-20,Hexham Drinks,Loads,60,940,56400\n88344,2026-06-21,Bexley Cold Stores,Loads,67,940,62980\n88345,2026-06-22,Norvane Marine,Loads,54,940,50760\n88346,2026-06-23,Hexham Drinks,Loads,39,940,36660\n88347,2026-06-23,Hexham Drinks,Loads,38,940,35720\n88348,2026-06-23,Norvane Marine,Loads,54,940,50760\n88349,2026-06-24,Fieldgate Markets,Loads,36,940,33840\n88350,2026-06-25,Garrick Tools,Loads,49,940,46060\n88351,2026-06-26,Carrow Paper,Loads,59,940,55460\n88352,2026-06-27,Carrow Paper,Loads,51,940,47940\n88353,2026-06-28,Tillbury Foods,Loads,31,940,29140\n88354,2026-07-03,Tillbury Foods,Loads,55,940,51700\n88355,2026-07-06,Carrow Paper,Loads,64,940,60160\n88356,2026-07-08,Hexham Drinks,Loads,67,940,62980\n88357,2026-07-09,Bexley Cold Stores,Loads,31,940,29140\n88358,2026-07-12,Hexham Drinks,Loads,53,940,49820\n(lines 121 to 240 of 313, read on with start=241)"
+    },
+    {
+     "action": {
+      "do": "read_file",
+      "path": "04 Clients/Invoices.csv",
+      "start": 241
+     },
+     "result": "Invoice,Date,Client,Type,Loads,Average price,Amount\n88359,2026-07-13,Carrow Paper,Loads,60,940,56400\n88360,2026-07-13,Carrow Paper,Loads,60,940,56400\n88361,2026-07-14,Carrow Paper,Loads,34,940,31960\n88362,2026-07-14,Garrick Tools,Loads,47,940,44180\n88363,2026-07-15,Tillbury Foods,Loads,44,940,41360\n88364,2026-07-16,Bexley Cold Stores,Loads,56,940,52640\n88365,2026-07-17,Fieldgate Markets,Loads,50,940,47000\n88366,2026-07-17,Garrick Tools,Loads,70,940,65800\n88367,2026-07-17,Hexham Drinks,Loads,48,940,45120\n88368,2026-07-19,Bexley Cold Stores,Loads,35,940,32900\n88369,2026-07-19,Bexley Cold Stores,Loads,66,940,62040\n88370,2026-07-20,Fieldgate Markets,Loads,39,940,36660\n88371,2026-07-20,Hexham Drinks,Loads,33,940,31020\n88372,2026-07-21,Fieldgate Markets,Loads,62,940,58280\n88373,2026-07-23,Norvane Marine,Loads,66,940,62040\n88374,2026-07-24,Hexham Drinks,Loads,55,940,51700\n88375,2026-07-27,Garrick Tools,Loads,47,940,44180\n88376,2026-07-27,Norvane Marine,Loads,48,940,45120\n88377,2026-07-28,Bexley Cold Stores,Loads,52,940,48880\n88378,2026-07-28,Fieldgate Markets,Loads,38,940,35720\n88379,2026-07-28,Tillbury Foods,Loads,52,940,48880\n88380,2026-08-05,Tillbury Foods,Loads,61,940,57340\n88381,2026-08-06,Tillbury Foods,Loads,36,940,33840\n88382,2026-08-07,Bexley Cold Stores,Loads,34,940,31960\n88383,2026-08-07,Fieldgate Markets,Loads,61,940,57340\n88384,2026-08-09,Fieldgate Markets,Loads,54,940,50760\n88385,2026-08-10,Hexham Drinks,Loads,34,940,31960\n88386,2026-08-11,Bexley Cold Stores,Loads,65,940,61100\n88387,2026-08-11,Carrow Paper,Loads,57,940,53580\n88388,2026-08-12,Carrow Paper,Loads,29,940,27260\n88389,2026-08-16,Fieldgate Markets,Loads,38,940,35720\n88390,2026-08-17,Bexley Cold Stores,Loads,42,940,39480\n88391,2026-08-17,Bexley Cold Stores,Loads,33,940,31020\n88392,2026-08-17,Garrick Tools,Loads,72,940,67680\n88393,2026-08-18,Carrow Paper,Loads,62,940,58280\n88394,2026-08-21,Carrow Paper,Loads,34,940,31960\n88395,2026-08-21,Garrick Tools,Loads,67,940,62980\n88396,2026-08-21,Hexham Drinks,Loads,50,940,47000\n88397,2026-08-21,Norvane Marine,Loads,31,940,29140\n88398,2026-08-22,Bexley Cold Stores,Loads,36,940,33840\n88399,2026-08-22,Norvane Marine,Loads,72,940,67680\n88400,2026-08-22,Tillbury Foods,Loads,67,940,62980\n88401,2026-08-23,Hexham Drinks,Loads,28,940,26320\n88402,2026-08-24,Fieldgate Markets,Loads,71,940,66740\n88403,2026-08-26,Garrick Tools,Loads,71,940,66740\n88404,2026-08-26,Hexham Drinks,Loads,37,940,34780\n88405,2026-08-26,Hexham Drinks,Loads,35,940,32900\n88406,2026-09-02,Fieldgate Markets,Loads,69,940,64860\n88407,2026-09-03,Carrow Paper,Loads,34,940,31960\n88408,2026-09-03,Norvane Marine,Loads,37,940,34780\n88409,2026-09-03,Tillbury Foods,Loads,48,940,45120\n88410,2026-09-04,Norvane Marine,Loads,58,940,54520\n88411,2026-09-05,Garrick Tools,Loads,38,940,35720\n88412,2026-09-07,Bexley Cold Stores,Loads,53,940,49820\n88413,2026-09-07,Hexham Drinks,Loads,32,940,30080\n88414,2026-09-08,Carrow Paper,Loads,40,940,37600\n88415,2026-09-08,Garrick Tools,Loads,49,940,46060\n88416,2026-09-09,Carrow Paper,Loads,54,940,50760\n88417,2026-09-09,Tillbury Foods,Loads,72,940,67680\n88418,2026-09-10,Bexley Cold Stores,Loads,40,940,37600\n88419,2026-09-10,Carrow Paper,Loads,35,940,32900\n88420,2026-09-10,Fieldgate Markets,Loads,53,940,49820\n88421,2026-09-12,Bexley Cold Stores,Loads,63,940,59220\n88422,2026-09-16,Hexham Drinks,Loads,50,940,47000\n88423,2026-09-16,Hexham Drinks,Loads,38,940,35720\n88424,2026-09-17,Fieldgate Markets,Loads,60,940,56400\n88425,2026-09-19,Hexham Drinks,Loads,67,940,62980\n88426,2026-09-20,Bexley Cold Stores,Loads,42,940,39480\n88427,2026-09-20,Tillbury Foods,Loads,32,940,30080\n88428,2026-09-22,Garrick Tools,Loads,49,940,46060\n88429,2026-09-23,Bexley Cold Stores,Loads,35,940,32900\n88430,2026-09-26,Fieldgate Markets,Loads,50,940,47000\n88431,2026-09-26,Hexham Drinks,Loads,52,940,48880"
+    }
+   ]
+  },
+  {
+   "seconds": 35.9,
+   "raw": "{\"actions\": [\n  {\n    \"do\": \"send_email\",\n    \"to\": \"workshop\",\n    \"subject\": \"Workshop services and costs from July to September 2026\",\n    \"body\": \"Hi Gita,\\n\\nWhy did workshop services and costs drop by more than half from July to September 2026—were trucks moved to the Marlin Trucks service plan or were scheduled services deferred?\\n\\nThanks\"\n  },\n  {\n    \"do\": \"send_email\",\n    \"to\": \"leasing\",\n    \"subject\": \"End-of-lease terms for Ashgrove Haulage (trucks T41 to T52)\",\n    \"body\": \"Hi Howard,\\n\\nClause 4 of the lease agreement dated 15 January 2023 for trucks T41 to T52 refers to a signed letter setting out what happens at the end of the lease on 15 January 2027. What payment or obligation is due from Ashgrove Haulage at the end of the lease under that letter?\\n\\nThanks\"\n  },\n  {\n    \"do\": \"send_email\",\n    \"to\": \"drivers\",\n    \"subject\": \"Waiting hours settlement\",\n    \"body\": \"Hi Sean,\\n\\nWhat was agreed in your talks with Diane Mercer regarding drivers' waiting hours at clients' gates, including any amounts owed to drivers for past waiting hours?\\n\\nThanks\"\n  }\n]}\n",
+   "results": [
+    {
+     "action": {
+      "do": "send_email",
+      "to": "workshop",
+      "subject": "Workshop services and costs from July to September 2026",
+      "body": "Hi Gita,\n\nWhy did workshop services and costs drop by more than half from July to September 2026—were trucks moved to the Marlin Trucks service plan or were scheduled services deferred?\n\nThanks"
+     },
+     "result": "Email 1 of 5. Gita Varma replied:\nEvery service that was due has been done. Since July the maker services the newer trucks under a plan that came with the purchase price, so we have less to do."
+    },
+    {
+     "action": {
+      "do": "send_email",
+      "to": "leasing",
+      "subject": "End-of-lease terms for Ashgrove Haulage (trucks T41 to T52)",
+      "body": "Hi Howard,\n\nClause 4 of the lease agreement dated 15 January 2023 for trucks T41 to T52 refers to a signed letter setting out what happens at the end of the lease on 15 January 2027. What payment or obligation is due from Ashgrove Haulage at the end of the lease under that letter?\n\nThanks"
+     },
+     "result": "Email 2 of 5. Howard Quill replied:\nUnder the letter Ashgrove has to buy the trucks at the end. That is a last payment of $22,000 for each of the 12 trucks on 15 January 2027."
+    },
+    {
+     "action": {
+      "do": "send_email",
+      "to": "drivers",
+      "subject": "Waiting hours settlement",
+      "body": "Hi Sean,\n\nWhat was agreed in your talks with Diane Mercer regarding drivers' waiting hours at clients' gates, including any amounts owed to drivers for past waiting hours?\n\nThanks"
+     },
+     "result": "Email 3 of 5. Sean Mulgrew replied:\nWe signed on 22 September. Each of the 42 drivers gets $7,500 for the waiting hours of the year to 30 September, paid in January."
+    }
+   ]
+  },
+  {
+   "seconds": 46.5,
+   "raw": "{\"actions\": [\n  {\n    \"do\": \"send_email\",\n    \"to\": \"cfo\",\n    \"subject\": \"Adjusted EBITDA add-back: Accident, truck 31\",\n    \"body\": \"Hi Diane,\\n\\nIn the Adjusted EBITDA schedule you added back $50,000 for the March 2026 accident involving truck 31 as a one-off. How often has Ashgrove Haulage incurred similar accident costs or insurance deductibles in the past?\\n\\nThanks\"\n  }\n]}\n",
+   "results": [
+    {
+     "action": {
+      "do": "send_email",
+      "to": "cfo",
+      "subject": "Adjusted EBITDA add-back: Accident, truck 31",
+      "body": "Hi Diane,\n\nIn the Adjusted EBITDA schedule you added back $50,000 for the March 2026 accident involving truck 31 as a one-off. How often has Ashgrove Haulage incurred similar accident costs or insurance deductibles in the past?\n\nThanks"
+     },
+     "result": "Email 4 of 5. Diane Mercer replied:\nEverything we have on that is in the data room."
+    }
+   ]
+  },
+  {
+   "seconds": 37.5,
+   "raw": "{\"actions\": [\n  {\n    \"do\": \"send_email\",\n    \"to\": \"drivers\",\n    \"subject\": \"Truck servicing since July\",\n    \"body\": \"Hi Sean,\\n\\nHave the drivers noticed scheduled truck services being put off since July, or are the newer trucks being taken to Marlin Trucks' garage for servicing instead of Ashgrove's workshop?\\n\\nThanks\"\n  }\n]}\n",
+   "results": [
+    {
+     "action": {
+      "do": "send_email",
+      "to": "drivers",
+      "subject": "Truck servicing since July",
+      "body": "Hi Sean,\n\nHave the drivers noticed scheduled truck services being put off since July, or are the newer trucks being taken to Marlin Trucks' garage for servicing instead of Ashgrove's workshop?\n\nThanks"
+     },
+     "result": "Email 5 of 5. Sean Mulgrew replied:\nI speak for the drivers. I cannot help with that."
+    }
+   ]
+  },
+  {
+   "seconds": 64.1,
+   "raw": "{\"actions\": [\n  {\n    \"do\": \"write_cells\",\n    \"cells\": {\n      \"A14\": \"Profit on sale of five trucks\",\n      \"B14\": -164000,\n      \"C14\": 0,\n      \"D14\": 0,\n      \"E14\": \"Other income.csv, Trucks sold.xlsx\",\n      \"A15\": \"Quill Leasing end-of-lease buyout (12 trucks)\",\n      \"B15\": 0,\n      \"C15\": 264000,\n      \"D15\": 0,\n      \"E15\": \"Email 2, Lease agreement, Quill Leasing.pdf\",\n      \"A16\": \"Unbooked drivers' waiting hours settlement\",\n      \"B16\": -315000,\n      \"C16\": 0,\n      \"D16\": -315000,\n      \"E16\": \"Email 3, Drivers' agreement.pdf\",\n      \"A17\": \"Deferred workshop maintenance (Jul-Sep 2026)\",\n      \"B17\": -111900,\n      \"C17\": 0,\n      \"D17\": 0,\n      \"E17\": \"Monthly profit and loss.xlsx, Workshop jobs.csv\"\n    }\n  },\n  {\"do\": \"view_bridge\"}\n]}\n",
+   "results": [
+    {
+     "action": {
+      "do": "write_cells",
+      "cells": {
+       "A14": "Profit on sale of five trucks",
+       "B14": -164000,
+       "C14": 0,
+       "D14": 0,
+       "E14": "Other income.csv, Trucks sold.xlsx",
+       "A15": "Quill Leasing end-of-lease buyout (12 trucks)",
+       "B15": 0,
+       "C15": 264000,
+       "D15": 0,
+       "E15": "Email 2, Lease agreement, Quill Leasing.pdf",
+       "A16": "Unbooked drivers' waiting hours settlement",
+       "B16": -315000,
+       "C16": 0,
+       "D16": -315000,
+       "E16": "Email 3, Drivers' agreement.pdf",
+       "A17": "Deferred workshop maintenance (Jul-Sep 2026)",
+       "B17": -111900,
+       "C17": 0,
+       "D17": 0,
+       "E17": "Monthly profit and loss.xlsx, Workshop jobs.csv"
+      }
+     },
+     "result": "Written: A14, B14, C14, D14, E14, A15, B15, C15, D15, E15, A16, B16, C16, D16, E16, A17, B17, C17, D17, E17."
+    },
+    {
+     "action": {
+      "do": "view_bridge"
+     },
+     "result": "4 | Reported by the seller | Adjusted EBITDA | Net debt | Closing working capital | \n5 |  | 1750700 | 3550000 | 316500 | \n6 |  |  |  |  | \n7 | EBITDA multiple | 5 |  |  | \n8 | Working capital target | 550000 |  |  | \n9 | Price on the reported figures | 4970000 |  |  | \n10 |  |  |  |  | \n11 |  |  |  |  | \n12 | Corrections |  |  |  | \n13 | What is corrected | Effect on Adjusted EBITDA | Effect on Net debt | Effect on working capital | Source\n14 | Profit on sale of five trucks | -164000 | 0 | 0 | Other income.csv, Trucks sold.xlsx\n15 | Quill Leasing end-of-lease buyout (12 trucks) | 0 | 264000 | 0 | Email 2, Lease agreement, Quill Leasing.pdf\n16 | Unbooked drivers' waiting hours settlement | -315000 | 0 | -315000 | Email 3, Drivers' agreement.pdf\n17 | Deferred workshop maintenance (Jul-Sep 2026) | -111900 | 0 | 0 | Monthly profit and loss.xlsx, Workshop jobs.csv\n18 |  |  |  |  | \n19 |  |  |  |  | \n20 |  |  |  |  | \n21 |  |  |  |  | \n22 |  |  |  |  | \n23 |  |  |  |  | \n24 |  |  |  |  | \n25 | Corrected figures | 1159800 | 3814000 | 1500 | \n26 |  |  |  |  | \n27 | Corrected price | 1436500 |  |  | "
+    }
+   ]
+  },
+  {
+   "seconds": 3.8,
+   "raw": "{\"actions\": [\n  {\"do\": \"finish\"}\n]}\n",
+   "results": [
+    {
+     "action": {
+      "do": "finish"
+     },
+     "result": "Handed in."
+    }
+   ]
+  }
+ ]
+}

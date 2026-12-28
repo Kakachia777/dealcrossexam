@@ -1,0 +1,187 @@
+Invoice,Date,Customer,Type,Quantity,Unit price,Amount,"Terms, days"
+21040,2025-10-01,Aldgate Freight,Subscription,1,61000,61000,30
+21041,2025-10-01,Bexley Cold Stores,Subscription,1,38000,38000,30
+21042,2025-10-01,Carrow Paper,Subscription,1,44000,44000,30
+21043,2025-10-01,Denholm Parts,Subscription,1,29000,29000,30
+21044,2025-10-01,Eastmoor Pharmacy Supply,Subscription,1,57000,57000,30
+21045,2025-10-01,Fairlea Books,Subscription,1,24000,24000,30
+21046,2025-10-01,Garrick Tools,Subscription,1,33000,33000,30
+21047,2025-10-01,Hexham Drinks,Subscription,1,52000,52000,30
+21048,2025-10-01,Inver Textiles,Subscription,1,27000,27000,30
+21049,2025-10-01,Kelso Toys,Subscription,1,36000,36000,30
+21050,2025-10-01,Lomond Tyres,Subscription,1,41000,41000,30
+21051,2025-10-01,Varnholt Retail,Subscription,1,73000,73000,30
+21052,2025-10-10,Aldgate Freight,Services,15,1400,21000,30
+21053,2025-10-19,Carrow Paper,Services,12,1400,16800,30
+21054,2025-10-21,Garrick Tools,Services,22,1400,30800,30
+21055,2025-11-01,Aldgate Freight,Subscription,1,61000,61000,30
+21056,2025-11-01,Bexley Cold Stores,Subscription,1,38000,38000,30
+21057,2025-11-01,Carrow Paper,Subscription,1,44000,44000,30
+21058,2025-11-01,Denholm Parts,Subscription,1,29000,29000,30
+21059,2025-11-01,Eastmoor Pharmacy Supply,Subscription,1,57000,57000,30
+21060,2025-11-01,Fairlea Books,Subscription,1,24000,24000,30
+21061,2025-11-01,Garrick Tools,Subscription,1,33000,33000,30
+21062,2025-11-01,Hexham Drinks,Subscription,1,52000,52000,30
+21063,2025-11-01,Inver Textiles,Subscription,1,27000,27000,30
+21064,2025-11-01,Kelso Toys,Subscription,1,36000,36000,30
+21065,2025-11-01,Lomond Tyres,Subscription,1,41000,41000,30
+21066,2025-11-01,Varnholt Retail,Subscription,1,73000,73000,30
+21067,2025-11-11,Bexley Cold Stores,Services,21,1400,29400,30
+21068,2025-11-20,Hexham Drinks,Projects,2,170000,340000,60
+21069,2025-11-22,Aldgate Freight,Services,13,1400,18200,30
+21070,2025-11-27,Hexham Drinks,Services,6,1400,8400,30
+21071,2025-12-01,Aldgate Freight,Subscription,1,61000,61000,30
+21072,2025-12-01,Bexley Cold Stores,Subscription,1,38000,38000,30
+21073,2025-12-01,Carrow Paper,Subscription,1,44000,44000,30
+21074,2025-12-01,Denholm Parts,Subscription,1,29000,29000,30
+21075,2025-12-01,Eastmoor Pharmacy Supply,Subscription,1,57000,57000,30
+21076,2025-12-01,Fairlea Books,Subscription,1,24000,24000,30
+21077,2025-12-01,Garrick Tools,Subscription,1,33000,33000,30
+21078,2025-12-01,Hexham Drinks,Subscription,1,52000,52000,30
+21079,2025-12-01,Inver Textiles,Subscription,1,27000,27000,30
+21080,2025-12-01,Kelso Toys,Subscription,1,36000,36000,30
+21081,2025-12-01,Lomond Tyres,Subscription,1,41000,41000,30
+21082,2025-12-01,Varnholt Retail,Subscription,1,73000,73000,30
+21083,2025-12-08,Inver Textiles,Services,19,1400,26600,30
+21084,2025-12-09,Kelso Toys,Services,17,1400,23800,30
+21085,2025-12-19,Aldgate Freight,Services,12,1400,16800,30
+21086,2026-01-01,Aldgate Freight,Subscription,1,62500,62500,30
+21087,2026-01-01,Bexley Cold Stores,Subscription,1,39500,39500,30
+21088,2026-01-01,Carrow Paper,Subscription,1,45500,45500,30
+21089,2026-01-01,Denholm Parts,Subscription,1,30500,30500,30
+21090,2026-01-01,Eastmoor Pharmacy Supply,Subscription,1,58500,58500,30
+21091,2026-01-01,Fairlea Books,Subscription,1,25500,25500,30
+21092,2026-01-01,Garrick Tools,Subscription,1,34500,34500,30
+21093,2026-01-01,Hexham Drinks,Subscription,1,53500,53500,30
+21094,2026-01-01,Inver Textiles,Subscription,1,28500,28500,30
+21095,2026-01-01,Kelso Toys,Subscription,1,37500,37500,30
+21096,2026-01-01,Lomond Tyres,Subscription,1,42500,42500,30
+21097,2026-01-01,Varnholt Retail,Subscription,1,74500,74500,30
+21098,2026-01-13,Kelso Toys,Services,12,1400,16800,30
+21099,2026-01-19,Kelso Toys,Services,17,1400,23800,30
+21100,2026-01-26,Bexley Cold Stores,Services,21,1400,29400,30
+21101,2026-01-26,Eastmoor Pharmacy Supply,Services,16,1400,22400,30
+21102,2026-02-01,Aldgate Freight,Subscription,1,62500,62500,30
+21103,2026-02-01,Bexley Cold Stores,Subscription,1,39500,39500,30
+21104,2026-02-01,Carrow Paper,Subscription,1,45500,45500,30
+21105,2026-02-01,Denholm Parts,Subscription,1,30500,30500,30
+21106,2026-02-01,Eastmoor Pharmacy Supply,Subscription,1,58500,58500,30
+21107,2026-02-01,Fairlea Books,Subscription,1,25500,25500,30
+21108,2026-02-01,Garrick Tools,Subscription,1,34500,34500,30
+21109,2026-02-01,Hexham Drinks,Subscription,1,53500,53500,30
+21110,2026-02-01,Inver Textiles,Subscription,1,28500,28500,30
+21111,2026-02-01,Kelso Toys,Subscription,1,37500,37500,30
+21112,2026-02-01,Lomond Tyres,Subscription,1,42500,42500,30
+21113,2026-02-01,Varnholt Retail,Subscription,1,74500,74500,30
+21114,2026-02-13,Carrow Paper,Services,11,1400,15400,30
+21115,2026-02-17,Lomond Tyres,Projects,1,185000,185000,60
+21116,2026-02-23,Kelso Toys,Services,20,1400,28000,30
+21117,2026-03-01,Aldgate Freight,Subscription,1,62500,62500,30
+21118,2026-03-01,Bexley Cold Stores,Subscription,1,39500,39500,30
+21119,2026-03-01,Carrow Paper,Subscription,1,45500,45500,30
+21120,2026-03-01,Denholm Parts,Subscription,1,30500,30500,30
+21121,2026-03-01,Eastmoor Pharmacy Supply,Subscription,1,58500,58500,30
+21122,2026-03-01,Fairlea Books,Subscription,1,25500,25500,30
+21123,2026-03-01,Garrick Tools,Subscription,1,34500,34500,30
+21124,2026-03-01,Hexham Drinks,Subscription,1,53500,53500,30
+21125,2026-03-01,Inver Textiles,Subscription,1,28500,28500,30
+21126,2026-03-01,Kelso Toys,Subscription,1,37500,37500,30
+21127,2026-03-01,Lomond Tyres,Subscription,1,42500,42500,30
+21128,2026-03-01,Varnholt Retail,Subscription,1,74500,74500,30
+21129,2026-03-09,Kelso Toys,Services,14,1400,19600,30
+21130,2026-03-10,Bexley Cold Stores,Services,19,1400,26600,30
+21131,2026-03-14,Kelso Toys,Services,9,1400,12600,30
+21132,2026-03-18,Lomond Tyres,Services,22,1400,30800,30
+21133,2026-04-01,Aldgate Freight,Subscription,1,62500,62500,30
+21134,2026-04-01,Bexley Cold Stores,Subscription,1,39500,39500,30
+21135,2026-04-01,Carrow Paper,Subscription,1,45500,45500,30
+21136,2026-04-01,Denholm Parts,Subscription,1,30500,30500,30
+21137,2026-04-01,Eastmoor Pharmacy Supply,Subscription,1,58500,58500,30
+21138,2026-04-01,Fairlea Books,Subscription,1,25500,25500,30
+21139,2026-04-01,Garrick Tools,Subscription,1,34500,34500,30
+21140,2026-04-01,Hexham Drinks,Subscription,1,53500,53500,30
+21141,2026-04-01,Inver Textiles,Subscription,1,28500,28500,30
+21142,2026-04-01,Kelso Toys,Subscription,1,37500,37500,30
+21143,2026-04-01,Lomond Tyres,Subscription,1,42500,42500,30
+21144,2026-04-01,Varnholt Retail,Subscription,1,74500,74500,30
+21145,2026-04-11,Fairlea Books,Services,15,1400,21000,30
+21146,2026-04-16,Kelso Toys,Services,16,1400,22400,30
+21147,2026-04-25,Denholm Parts,Services,14,1400,19600,30
+21148,2026-04-25,Eastmoor Pharmacy Supply,Services,20,1400,28000,30
+21149,2026-04-28,Eastmoor Pharmacy Supply,Projects,3,150000,450000,60
+21150,2026-05-01,Aldgate Freight,Subscription,1,62500,62500,30
+21151,2026-05-01,Bexley Cold Stores,Subscription,1,39500,39500,30
+21152,2026-05-01,Carrow Paper,Subscription,1,45500,45500,30
+21153,2026-05-01,Denholm Parts,Subscription,1,30500,30500,30
+21154,2026-05-01,Eastmoor Pharmacy Supply,Subscription,1,58500,58500,30
+21155,2026-05-01,Fairlea Books,Subscription,1,25500,25500,30
+21156,2026-05-01,Garrick Tools,Subscription,1,34500,34500,30
+21157,2026-05-01,Hexham Drinks,Subscription,1,53500,53500,30
+21158,2026-05-01,Inver Textiles,Subscription,1,28500,28500,30
+21159,2026-05-01,Kelso Toys,Subscription,1,37500,37500,30
+21160,2026-05-01,Lomond Tyres,Subscription,1,42500,42500,30
+21161,2026-05-01,Varnholt Retail,Subscription,1,74500,74500,30
+21162,2026-05-11,Kelso Toys,Services,9,1400,12600,30
+21163,2026-05-23,Denholm Parts,Services,16,1400,22400,30
+21164,2026-06-01,Aldgate Freight,Subscription,1,62500,62500,30
+21165,2026-06-01,Bexley Cold Stores,Subscription,1,39500,39500,30
+21166,2026-06-01,Carrow Paper,Subscription,1,45500,45500,30
+21167,2026-06-01,Denholm Parts,Subscription,1,30500,30500,30
+21168,2026-06-01,Eastmoor Pharmacy Supply,Subscription,1,58500,58500,30
+21169,2026-06-01,Fairlea Books,Subscription,1,25500,25500,30
+21170,2026-06-01,Garrick Tools,Subscription,1,34500,34500,30
+21171,2026-06-01,Hexham Drinks,Subscription,1,53500,53500,30
+21172,2026-06-01,Inver Textiles,Subscription,1,28500,28500,30
+21173,2026-06-01,Kelso Toys,Subscription,1,37500,37500,30
+21174,2026-06-01,Lomond Tyres,Subscription,1,42500,42500,30
+21175,2026-06-01,Varnholt Retail,Subscription,1,74500,74500,30
+21176,2026-06-09,Aldgate Freight,Services,19,1400,26600,30
+21177,2026-06-12,Varnholt Retail,Services,9,1400,12600,30
+21178,2026-06-20,Aldgate Freight,Services,11,1400,15400,30
+21179,2026-06-20,Carrow Paper,Services,20,1400,28000,30
+21180,2026-07-01,Aldgate Freight,Subscription,1,62500,62500,30
+21181,2026-07-01,Bexley Cold Stores,Subscription,1,39500,39500,30
+21182,2026-07-01,Carrow Paper,Subscription,1,45500,45500,30
+21183,2026-07-01,Denholm Parts,Subscription,1,30500,30500,30
+21184,2026-07-01,Eastmoor Pharmacy Supply,Subscription,1,58500,58500,30
+21185,2026-07-01,Fairlea Books,Subscription,1,25500,25500,30
+21186,2026-07-01,Garrick Tools,Subscription,1,34500,34500,30
+21187,2026-07-01,Hexham Drinks,Subscription,1,53500,53500,30
+21188,2026-07-01,Inver Textiles,Subscription,1,28500,28500,30
+21189,2026-07-01,Kelso Toys,Subscription,1,37500,37500,30
+21190,2026-07-01,Lomond Tyres,Subscription,1,42500,42500,30
+21191,2026-07-01,Varnholt Retail,Subscription,1,74500,74500,30
+21192,2026-07-08,Denholm Parts,Services,7,1400,9800,30
+21193,2026-07-09,Kelso Toys,Projects,1,140000,140000,60
+21194,2026-07-25,Hexham Drinks,Services,8,1400,11200,30
+21195,2026-08-01,Aldgate Freight,Subscription,1,62500,62500,30
+21196,2026-08-01,Bexley Cold Stores,Subscription,1,39500,39500,30
+21197,2026-08-01,Carrow Paper,Subscription,1,45500,45500,30
+21198,2026-08-01,Denholm Parts,Subscription,1,30500,30500,30
+21199,2026-08-01,Eastmoor Pharmacy Supply,Subscription,1,58500,58500,30
+21200,2026-08-01,Fairlea Books,Subscription,1,25500,25500,30
+21201,2026-08-01,Garrick Tools,Subscription,1,34500,34500,30
+21202,2026-08-01,Hexham Drinks,Subscription,1,53500,53500,30
+21203,2026-08-01,Inver Textiles,Subscription,1,28500,28500,30
+21204,2026-08-01,Kelso Toys,Subscription,1,37500,37500,30
+21205,2026-08-01,Lomond Tyres,Subscription,1,42500,42500,30
+21206,2026-08-01,Varnholt Retail,Subscription,1,74500,74500,30
+21207,2026-08-08,Garrick Tools,Services,21,1400,29400,30
+21208,2026-08-14,Aldgate Freight,Services,8,1400,11200,30
+21209,2026-08-16,Hexham Drinks,Services,12,1400,16800,30
+21210,2026-09-01,Aldgate Freight,Subscription,1,62500,62500,30
+21211,2026-09-01,Bexley Cold Stores,Subscription,1,39500,39500,30
+21212,2026-09-01,Carrow Paper,Subscription,1,45500,45500,30
+21213,2026-09-01,Denholm Parts,Subscription,1,30500,30500,30
+21214,2026-09-01,Eastmoor Pharmacy Supply,Subscription,1,58500,58500,30
+21215,2026-09-01,Fairlea Books,Subscription,1,25500,25500,30
+21216,2026-09-01,Garrick Tools,Subscription,1,34500,34500,30
+21217,2026-09-01,Hexham Drinks,Subscription,1,53500,53500,30
+21218,2026-09-01,Inver Textiles,Subscription,1,28500,28500,30
+21219,2026-09-01,Kelso Toys,Subscription,1,37500,37500,30
+21220,2026-09-01,Lomond Tyres,Subscription,1,42500,42500,30
+21221,2026-09-01,Varnholt Retail,Subscription,1,74500,74500,30
+21222,2026-09-11,Inver Textiles,Services,22,1400,30800,30
+21223,2026-09-13,Varnholt Retail,Services,13,1400,18200,30
+21224,2026-09-17,Denholm Parts,Services,8,1400,11200,30
+21225,2026-09-21,Tarn Logistics,Projects,4,160000,640000,60

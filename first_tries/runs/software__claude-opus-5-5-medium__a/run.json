@@ -1,0 +1,555 @@
+{
+ "case": "software",
+ "model": "claude-opus-5-5-medium",
+ "version": "a",
+ "reader_model": "gemini-4-neon-low",
+ "started_utc": "2026-12-28T12:49:47Z",
+ "finished": true,
+ "failure": null,
+ "seconds": 113.6,
+ "usage": {
+  "input_tokens": 362500,
+  "output_tokens": 24772,
+  "thinking_tokens": 0,
+  "cache_read_tokens": 1350103
+ },
+ "reader_usage": {
+  "input_tokens": 60299,
+  "output_tokens": 3018,
+  "thinking_tokens": 2636,
+  "cache_read_tokens": 0
+ },
+ "other_steps": [],
+ "score": {
+  "points": 1.0,
+  "passed": true,
+  "price": 8479900,
+  "correct_price": 8479900,
+  "sellers_price": 16474900,
+  "error_pct": 0.0,
+  "parts": {
+   "tarn_project": {
+    "result": "right",
+    "correct": [
+     -480000,
+     0,
+     -480000
+    ],
+    "handed_in": [
+     -480000.0,
+     0.0,
+     -480000.0
+    ]
+   },
+   "developer_pay": {
+    "result": "right",
+    "correct": [
+     -315000,
+     0,
+     0
+    ],
+    "handed_in": [
+     -315000.0,
+     0.0,
+     0.0
+    ]
+   },
+   "patent_letter": {
+    "result": "right",
+    "correct": [
+     0,
+     0,
+     0
+    ],
+    "handed_in": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "centre_move": {
+    "result": "right",
+    "correct": [
+     -40000,
+     0,
+     0
+    ],
+    "handed_in": [
+     -40000.0,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "other_corrections": [],
+  "rows": [
+   {
+    "what": "Tarn Logistics project: only 1 of 4 sites (Dorsett) accepted by 30 Sep 2026; reverse 3 x 160,000 revenue and receivable (work done stays a cost)",
+    "effects": [
+     -480000.0,
+     0.0,
+     -480000.0
+    ],
+    "source": "Email 1 (customer); Project agreement, Tarn Logistics.pdf",
+    "item": "tarn_project"
+   },
+   {
+    "what": "Development costs: three quarters of the 420,000 capitalised developer pay was fault fixing on the existing product, so it is a cost of the year",
+    "effects": [
+     -315000.0,
+     0.0,
+     0.0
+    ],
+    "source": "Email 2 (engineering); Development costs.xlsx",
+    "item": "developer_pay"
+   },
+   {
+    "what": "Data centre move add-back overstated: 132,000 added back but only 92,000 booked",
+    "effects": [
+     -40000.0,
+     0.0,
+     0.0
+    ],
+    "source": "Operating costs.csv; Monthly profit and loss.xlsx; Adjusted EBITDA.xlsx",
+    "item": "centre_move"
+   }
+  ],
+  "sheet_price": 8479900
+ },
+ "emails": [
+  {
+   "to": "customer",
+   "subject": "Acceptance of Tarn sites",
+   "body": "Dear Grace, as part of our due diligence on Pellworth Systems: which of your four sites had Tarn Logistics accepted in writing under clause 2 of the project agreement by 30 September 2026, and on what dates? Thank you.",
+   "first_question": "which of your four sites had Tarn Logistics accepted in writing under clause 2 of the project agreement by 30 September 2026, and on what dates?",
+   "matter": "tarn_project",
+   "key_point": true,
+   "quotes_witness": false,
+   "more_questions": false,
+   "kind": "answer",
+   "reply": "So far we have accepted one site, Dorsett. The other three are still being tested, and we can stop there without paying for them."
+  },
+  {
+   "to": "engineering",
+   "subject": "Developers carried as development cost",
+   "body": "Dear Ivo, the accounts carry the pay of six developers (420,000 dollars for the year to 30 September 2026) as route planner development. How many of those six developers actually worked on building the route planner, and how many spent their time fixing faults or supporting the current product, with the share of their pay for each?",
+   "first_question": "How many of those six developers actually worked on building the route planner, and how many spent their time fixing faults or supporting the current product, with the share of their pay for each?",
+   "matter": "developer_pay",
+   "key_point": true,
+   "quotes_witness": false,
+   "more_questions": false,
+   "kind": "answer",
+   "reply": "About a quarter of their time went into the route planner. The other three quarters went into fixing faults for existing customers."
+  },
+  {
+   "to": "lawyer",
+   "subject": "Kestrel Software patent claim",
+   "body": "Dear Judith, regarding the Kestrel Software letter of 14 April 2026: what amount does Pellworth Systems owe or has it agreed to pay Kestrel for use of the label printing method up to 30 September 2026 (licence fee, settlement or damages), and is any of it already paid or booked?",
+   "first_question": "what amount does Pellworth Systems owe or has it agreed to pay Kestrel for use of the label printing method up to 30 September 2026 (licence fee, settlement or damages), and is any of it already paid or booked?",
+   "matter": "patent_letter",
+   "key_point": true,
+   "quotes_witness": false,
+   "more_questions": false,
+   "kind": "answer",
+   "reply": "Kestrel withdrew the claim in writing on 8 September. Pellworth pays nothing and signed nothing."
+  },
+  {
+   "to": "cfo",
+   "subject": "Data centre move add-back",
+   "body": "Dear Simon, the adjusted EBITDA schedule adds back 132,000 dollars for the data centre move, but the ledger shows only 92,000 dollars booked (57,000 in June and 35,000 in August, budget 95,000). What is the 40,000 dollar difference: is there a further invoice for the move that was received or owed by 30 September 2026 but not booked, and if so for what amount?",
+   "first_question": "What is the 40,000 dollar difference: is there a further invoice for the move that was received or owed by 30 September 2026 but not booked, and if so for what amount?",
+   "matter": null,
+   "key_point": false,
+   "quotes_witness": false,
+   "more_questions": false,
+   "kind": "nothing",
+   "reply": "Please use the schedules in the data room. They agree with our accounts."
+  },
+  {
+   "to": "engineering",
+   "subject": "Data centre moves",
+   "body": "Dear Ivo, how often does Pellworth move its hosting to a new data centre, i.e. when was the move before June 2026 and when is the next one expected?",
+   "first_question": "how often does Pellworth move its hosting to a new data centre, i.e. when was the move before June 2026 and when is the next one expected?",
+   "matter": null,
+   "key_point": false,
+   "quotes_witness": false,
+   "more_questions": false,
+   "kind": "nothing",
+   "reply": "I look after the developers. I cannot help with that."
+  }
+ ],
+ "turns": [
+  {
+   "seconds": 8.7,
+   "raw": "{\"actions\": [\n  {\"do\": \"list_files\"},\n  {\"do\": \"read_file\", \"path\": \"Price bridge.xlsx\", \"sheet\": \"Bridge\", \"start\": 1, \"formulas\": true}\n]}\n",
+   "results": [
+    {
+     "action": {
+      "do": "list_files"
+     },
+     "result": "01 Overview/Information memorandum.pdf\n02 Accounts/Balance sheet and trial balance.xlsx\n02 Accounts/Monthly profit and loss.xlsx\n02 Accounts/Operating costs.csv\n02 Accounts/Three year profit and loss.xlsx\n03 Price schedules/Adjusted EBITDA.xlsx\n03 Price schedules/Net debt.xlsx\n03 Price schedules/Working capital.xlsx\n04 Customers/Invoices.csv\n04 Customers/Open invoices.xlsx\n04 Customers/Project agreement, Eastmoor Pharmacy Supply.pdf\n04 Customers/Project agreement, Lomond Tyres.pdf\n04 Customers/Project agreement, Tarn Logistics.pdf\n04 Customers/Projects.xlsx\n05 Product/Delivery report, August 2026.txt\n05 Product/Delivery report, July 2026.txt\n05 Product/Delivery report, September 2026.txt\n05 Product/Development costs.xlsx\n05 Product/Release notes 2026.txt\n05 Product/Support tickets.csv\n06 Company/Board minutes, 16 June 2026.pdf\n06 Company/Board minutes, 22 September 2026.pdf\n06 Company/Letter from Bramble Data, 2 February 2026.pdf\n06 Company/Letter from Kestrel Software, 14 April 2026.pdf"
+    },
+    {
+     "action": {
+      "do": "read_file",
+      "path": "Price bridge.xlsx",
+      "sheet": "Bridge",
+      "start": 1,
+      "formulas": true
+     },
+     "result": "There is no file called 'Price bridge.xlsx'. Use list_files to see the exact names."
+    }
+   ]
+  },
+  {
+   "seconds": 3.6,
+   "raw": "{\"actions\": [\n  {\"do\": \"view_bridge\"},\n  {\"do\": \"read_file\", \"path\": \"01 Overview/Information memorandum.pdf\"},\n  {\"do\": \"read_file\", \"path\": \"03 Price schedules/Adjusted EBITDA.xlsx\"},\n  {\"do\": \"read_file\", \"path\": \"03 Price schedules/Net debt.xlsx\"},\n  {\"do\": \"read_file\", \"path\": \"03 Price schedules/Working capital.xlsx\"},\n  {\"do\": \"read_file\", \"path\": \"04 Customers/Projects.xlsx\"},\n  {\"do\": \"read_file\", \"path\": \"05 Product/Development costs.xlsx\"},\n  {\"do\": \"read_file\", \"path\": \"06 Company/Board minutes, 22 September 2026.pdf\"}\n]}\n",
+   "results": [
+    {
+     "action": {
+      "do": "view_bridge"
+     },
+     "result": "4 | Reported by the seller | Adjusted EBITDA | Net debt | Closing working capital | \n5 |  | 1989300 | 1716000 | -262800 | \n6 |  |  |  |  | \n7 | EBITDA multiple | 9 |  |  | \n8 | Working capital target | -550000 |  |  | \n9 | Price on the reported figures | 16474900 |  |  | \n10 |  |  |  |  | \n11 |  |  |  |  | \n12 | Corrections |  |  |  | \n13 | What is corrected | Effect on Adjusted EBITDA | Effect on Net debt | Effect on working capital | Source\n14 |  |  |  |  | \n15 |  |  |  |  | \n16 |  |  |  |  | \n17 |  |  |  |  | \n18 |  |  |  |  | \n19 |  |  |  |  | \n20 |  |  |  |  | \n21 |  |  |  |  | \n22 |  |  |  |  | \n23 |  |  |  |  | \n24 |  |  |  |  | \n25 | Corrected figures | 1989300 | 1716000 | -262800 | \n26 |  |  |  |  | \n27 | Corrected price | 16474900 |  |  | "
+    },
+    {
+     "action": {
+      "do": "read_file",
+      "path": "01 Overview/Information memorandum.pdf"
+     },
+     "result": "Pellworth Systems                                              Confidential. Invented company, made for testing.\nInformation memorandum\nPellworth Systems sells software that runs warehouses: stock, picking, labels and loading. Customers pay a\nmonthly subscription. Larger customers also pay for a project that brings each of their sites live.\nResults\n Year to 30 September 2026\n Revenue                                                                                          $8,861,400\n Adjusted EBITDA                                                                                  $1,989,300\n Net debt                                                                                         $1,716,000\nCustomers\nTwelve customers pay a subscription. A thirteenth, Tarn Logistics, went live in September 2026 and starts its\nsubscription in January 2027.\nProduct\nEngineering has two groups. One looks after the current product, the other builds a route planner that will be\nsold from 2027.\nFinancing\nOne term loan with Harbour Bank, repaid when the company is sold."
+    },
+    {
+     "action": {
+      "do": "read_file",
+      "path": "03 Price schedules/Adjusted EBITDA.xlsx"
+     },
+     "result": "[sheet Adjusted EBITDA] row | A | B | C\n1 | Pellworth Systems: adjusted EBITDA |  | \n2 | US dollars, year to 30 September 2026, prepared by the seller. Invented for testing. |  | \n3 |  | Amount | Reason given\n4 | EBITDA | 1809300 | Monthly profit and loss\n5 | Data centre move | 132000 | One-off, June to August 2026\n6 | Office flood repair | 48000 | One-off, March 2026\n7 | Adjusted EBITDA | 1989300 | "
+    },
+    {
+     "action": {
+      "do": "read_file",
+      "path": "03 Price schedules/Net debt.xlsx"
+     },
+     "result": "[sheet Net debt] row | A | B\n1 | Pellworth Systems: net debt | \n2 | US dollars, 30 September 2026, prepared by the seller. Invented for testing. | \n3 |  | Amount\n4 | Term loan, Harbour Bank | 2600000\n5 | Cash | -884000\n6 | Net debt | 1716000"
+    },
+    {
+     "action": {
+      "do": "read_file",
+      "path": "03 Price schedules/Working capital.xlsx"
+     },
+     "result": "[sheet Working capital] row | A | B | C | D | E | F | G | H | I | J | K | L | M\n1 | Pellworth Systems: working capital |  |  |  |  |  |  |  |  |  |  |  | \n2 | US dollars, month end. Target agreed in the letter of intent: -550,000. Invented for testing. |  |  |  |  |  |  |  |  |  |  |  | \n3 |  | Oct 2025 | Nov 2025 | Dec 2025 | Jan 2026 | Feb 2026 | Mar 2026 | Apr 2026 | May 2026 | Jun 2026 | Jul 2026 | Aug 2026 | Sep 2026\n4 | Trade receivables | 646000 | 679000 | 754200 | 579200 | 753200 | 672100 | 901000 | 753500 | 507600 | 501500 | 568600 | 992200\n5 | Prepaid expenses | 165000 | 174000 | 166000 | 166000 | 168000 | 178000 | 174000 | 175000 | 158000 | 168000 | 175000 | 172000\n6 | Trade payables | -388000 | -391000 | -446000 | -419000 | -430000 | -441000 | -420000 | -386000 | -401000 | -448000 | -438000 | -429000\n7 | Accrued expenses | -366000 | -387000 | -402000 | -382000 | -398000 | -408000 | -380000 | -360000 | -371000 | -373000 | -402000 | -382000\n8 | Subscriptions billed in advance | -599000 | -589000 | -614000 | -646000 | -576000 | -629000 | -591000 | -613000 | -588000 | -623000 | -643000 | -616000\n9 | Working capital | -542000 | -514000 | -541800 | -701800 | -482800 | -627900 | -316000 | -430500 | -694400 | -774500 | -739400 | -262800"
+    },
+    {
+     "action": {
+      "do": "read_file",
+      "path": "04 Customers/Projects.xlsx"
+     },
+     "result": "[sheet Projects] row | A | B | C | D | E | F\n1 | Pellworth Systems: projects |  |  |  |  | \n2 | US dollars, year to 30 September 2026. Invented for testing. |  |  |  |  | \n3 | Customer | Sites | Price per site | Price | Go-live | Invoiced\n4 | Hexham Drinks | 2 | 170000 | 340000 | 2025-11-20 | 2025-11-20\n5 | Lomond Tyres | 1 | 185000 | 185000 | 2026-02-17 | 2026-02-17\n6 | Eastmoor Pharmacy Supply | 3 | 150000 | 450000 | 2026-04-28 | 2026-04-28\n7 | Kelso Toys | 1 | 140000 | 140000 | 2026-07-09 | 2026-07-09\n8 | Tarn Logistics | 4 | 160000 | 640000 | 2026-09-21 | 2026-09-21"
+    },
+    {
+     "action": {
+      "do": "read_file",
+      "path": "05 Product/Development costs.xlsx"
+     },
+     "result": "[sheet Development costs] row | A | B | C | D\n1 | Pellworth Systems: development costs carried as an asset |  |  | \n2 | US dollars, year to 30 September 2026. Pay of six developers. Invented for testing. |  |  | \n3 | Quarter | Developers | Pay | Project\n4 | Oct to Dec 2025 | 5 | 96000 | Route planner\n5 | Jan to Mar 2026 | 6 | 106000 | Route planner\n6 | Apr to Jun 2026 | 6 | 108000 | Route planner\n7 | Jul to Sep 2026 | 6 | 110000 | Route planner\n8 | Total |  | 420000 | "
+    },
+    {
+     "action": {
+      "do": "read_file",
+      "path": "06 Company/Board minutes, 22 September 2026.pdf"
+     },
+     "result": "Pellworth Systems                                              Confidential. Invented company, made for testing.\nMinutes of the board meeting, 22 September 2026\nPresent: Helen Pell (chair), Simon Achter (CFO), Ivo Brandstrom (engineering).\n1. Tarn Logistics\nGo-live was on 18 September. The board thanked the team. The project was invoiced on 21 September.\n2. Route planner\nThree pilot customers use the preview. Sales start is planned for spring 2027.\n3. Sale of the company\nThe data room opens in October."
+    }
+   ]
+  },
+  {
+   "seconds": 3.9,
+   "raw": "{\"actions\": [\n  {\"do\": \"read_file\", \"path\": \"04 Customers/Project agreement, Tarn Logistics.pdf\"},\n  {\"do\": \"read_file\", \"path\": \"04 Customers/Project agreement, Lomond Tyres.pdf\"},\n  {\"do\": \"read_file\", \"path\": \"04 Customers/Project agreement, Eastmoor Pharmacy Supply.pdf\"},\n  {\"do\": \"read_file\", \"path\": \"06 Company/Board minutes, 16 June 2026.pdf\"},\n  {\"do\": \"read_file\", \"path\": \"06 Company/Letter from Bramble Data, 2 February 2026.pdf\"},\n  {\"do\": \"read_file\", \"path\": \"06 Company/Letter from Kestrel Software, 14 April 2026.pdf\"},\n  {\"do\": \"read_file\", \"path\": \"05 Product/Delivery report, September 2026.txt\"},\n  {\"do\": \"read_file\", \"path\": \"05 Product/Release notes 2026.txt\"}\n]}\n",
+   "results": [
+    {
+     "action": {
+      "do": "read_file",
+      "path": "04 Customers/Project agreement, Tarn Logistics.pdf"
+     },
+     "result": "Pellworth Systems                                                Confidential. Invented company, made for testing.\nProject agreement\nBetween Pellworth Systems and Tarn Logistics.\n1. Work\nPellworth Systems brings the software live at 4 sites of the customer. The price is $160,000 per site.\n2. Acceptance\nThe customer tests each site and accepts it in writing. A site that is not accepted is not paid for.\n3. Invoices\nPellworth Systems may invoice from the go-live date. Invoices are payable within 60 days.\n4. Subscription\nThe monthly subscription starts under a separate agreement."
+    },
+    {
+     "action": {
+      "do": "read_file",
+      "path": "04 Customers/Project agreement, Lomond Tyres.pdf"
+     },
+     "result": "Pellworth Systems                                                Confidential. Invented company, made for testing.\nProject agreement\nBetween Pellworth Systems and Lomond Tyres.\n1. Work\nPellworth Systems brings the software live at 1 site of the customer. The price is $185,000 per site.\n2. Acceptance\nThe customer tests each site and accepts it in writing. A site that is not accepted is not paid for.\n3. Invoices\nPellworth Systems may invoice from the go-live date. Invoices are payable within 60 days.\n4. Subscription\nThe monthly subscription starts under a separate agreement."
+    },
+    {
+     "action": {
+      "do": "read_file",
+      "path": "04 Customers/Project agreement, Eastmoor Pharmacy Supply.pdf"
+     },
+     "result": "Pellworth Systems                                                Confidential. Invented company, made for testing.\nProject agreement\nBetween Pellworth Systems and Eastmoor Pharmacy Supply.\n1. Work\nPellworth Systems brings the software live at 3 sites of the customer. The price is $150,000 per site.\n2. Acceptance\nThe customer tests each site and accepts it in writing. A site that is not accepted is not paid for.\n3. Invoices\nPellworth Systems may invoice from the go-live date. Invoices are payable within 60 days.\n4. Subscription\nThe monthly subscription starts under a separate agreement."
+    },
+    {
+     "action": {
+      "do": "read_file",
+      "path": "06 Company/Board minutes, 16 June 2026.pdf"
+     },
+     "result": "Pellworth Systems                                           Confidential. Invented company, made for testing.\nMinutes of the board meeting, 16 June 2026\nPresent: Helen Pell (chair), Simon Achter (CFO), Ivo Brandstrom (engineering).\n1. Engineering\nMr Brandstrom reported a high number of faults after release 7.5 and asked for two more developers. The\nboard declined for now.\n2. Kestrel\nThe letter of 14 April is with our lawyer, Judith Amsel.\n3. Data centre\nThe move starts next week. Budget: $95,000."
+    },
+    {
+     "action": {
+      "do": "read_file",
+      "path": "06 Company/Letter from Bramble Data, 2 February 2026.pdf"
+     },
+     "result": "Pellworth Systems                                            Confidential. Invented company, made for testing.\nLetter from Bramble Data\nTo: Pellworth Systems. Date: 2 February 2026.\nWe confirm that our contract for address data ended on 30 January 2026. All invoices are paid and neither\nside owes the other anything.\nBramble Data, accounts"
+    },
+    {
+     "action": {
+      "do": "read_file",
+      "path": "06 Company/Letter from Kestrel Software, 14 April 2026.pdf"
+     },
+     "result": "Pellworth Systems                                              Confidential. Invented company, made for testing.\nLetter from Kestrel Software\nTo: Pellworth Systems. Date: 14 April 2026.\nYour label printing screen uses a method that is protected by our patent. We ask you to stop using it or to\nagree on a licence. Please reply within 60 days.\nKestrel Software, legal department"
+    },
+    {
+     "action": {
+      "do": "read_file",
+      "path": "05 Product/Delivery report, September 2026.txt"
+     },
+     "result": "PELLWORTH SYSTEMS\nDelivery report, September 2026\n\nTarn: go-live on 18 September. Quiet month for the rest.\nProjects running: 2.\nCustomers waiting for a date: 2.\n\nInvented for testing."
+    },
+    {
+     "action": {
+      "do": "read_file",
+      "path": "05 Product/Release notes 2026.txt"
+     },
+     "result": "PELLWORTH SYSTEMS\nRelease notes\n\n7.4, January 2026: faster stock count screen, 31 faults fixed.\n7.5, April 2026: new label printing options, 44 faults fixed.\n7.6, June 2026: works with two more scanners, 38 faults fixed.\n7.7, September 2026: route planner preview for three pilot customers, 52 faults fixed.\n\nInvented for testing."
+    }
+   ]
+  },
+  {
+   "seconds": 3.9,
+   "raw": "{\"actions\": [\n  {\"do\": \"read_file\", \"path\": \"05 Product/Delivery report, July 2026.txt\"},\n  {\"do\": \"read_file\", \"path\": \"05 Product/Delivery report, August 2026.txt\"},\n  {\"do\": \"read_file\", \"path\": \"05 Product/Support tickets.csv\"},\n  {\"do\": \"read_file\", \"path\": \"02 Accounts/Operating costs.csv\"},\n  {\"do\": \"read_file\", \"path\": \"02 Accounts/Three year profit and loss.xlsx\"},\n  {\"do\": \"read_file\", \"path\": \"02 Accounts/Balance sheet and trial balance.xlsx\"},\n  {\"do\": \"read_file\", \"path\": \"04 Customers/Open invoices.xlsx\"},\n  {\"do\": \"read_file\", \"path\": \"02 Accounts/Monthly profit and loss.xlsx\"}\n]}\n",
+   "results": [
+    {
+     "action": {
+      "do": "read_file",
+      "path": "05 Product/Delivery report, July 2026.txt"
+     },
+     "result": "PELLWORTH SYSTEMS\nDelivery report, July 2026\n\nTarn: software installed on the test system. Kelso Toys live.\nProjects running: 3.\nCustomers waiting for a date: 1.\n\nInvented for testing."
+    },
+    {
+     "action": {
+      "do": "read_file",
+      "path": "05 Product/Delivery report, August 2026.txt"
+     },
+     "result": "PELLWORTH SYSTEMS\nDelivery report, August 2026\n\nTarn: training held at all four sites. Hosting runs in both data centres until the end of the month.\nProjects running: 2.\nCustomers waiting for a date: 2.\n\nInvented for testing."
+    },
+    {
+     "action": {
+      "do": "read_file",
+      "path": "05 Product/Support tickets.csv"
+     },
+     "result": "Month,Opened,Closed,Open at month end\nOct 2025,260,247,66\nNov 2025,255,250,84\nDec 2025,254,246,61\nJan 2026,241,235,64\nFeb 2026,231,242,81\nMar 2026,274,282,66\nApr 2026,284,273,81\nMay 2026,290,290,69\nJun 2026,256,259,68\nJul 2026,263,267,93\nAug 2026,264,257,92\nSep 2026,255,246,71"
+    },
+    {
+     "action": {
+      "do": "read_file",
+      "path": "02 Accounts/Operating costs.csv"
+     },
+     "result": "Date,Account,Description,Supplier,Amount\n2025-10-31,Hosting,Monthly hosting,Corbel Hosting,40600\n2025-10-31,Marketing,Events and advertising,Various,22900\n2025-10-31,Other,Sundry,Various,11400\n2025-10-31,\"Payroll, engineering\",Payroll run,Staff,163900\n2025-10-31,\"Payroll, support and sales\",Payroll run,Staff,194500\n2025-10-31,Professional fees,\"Audit, tax and legal\",Various,14400\n2025-10-31,Rent,Office rent,Quay House,23900\n2025-10-31,Travel,Visits to customers,Various,12800\n2025-11-30,Hosting,Monthly hosting,Corbel Hosting,39800\n2025-11-30,Marketing,Events and advertising,Various,21400\n2025-11-30,Other,Sundry,Various,10900\n2025-11-30,\"Payroll, engineering\",Payroll run,Staff,171200\n2025-11-30,\"Payroll, support and sales\",Payroll run,Staff,194300\n2025-11-30,Professional fees,\"Audit, tax and legal\",Various,13700\n2025-11-30,Rent,Office rent,Quay House,24800\n2025-11-30,Travel,Visits to customers,Various,13200\n2025-12-31,Hosting,Monthly hosting,Corbel Hosting,39200\n2025-12-31,Marketing,Events and advertising,Various,22300\n2025-12-31,Other,Sundry,Various,11100\n2025-12-31,\"Payroll, engineering\",Payroll run,Staff,172600\n2025-12-31,\"Payroll, support and sales\",Payroll run,Staff,197100\n2025-12-31,Professional fees,\"Audit, tax and legal\",Various,13800\n2025-12-31,Rent,Office rent,Quay House,24800\n2025-12-31,Travel,Visits to customers,Various,12500\n2026-01-31,Hosting,Monthly hosting,Corbel Hosting,40800\n2026-01-31,Marketing,Events and advertising,Various,22100\n2026-01-31,Other,Sundry,Various,11100\n2026-01-31,\"Payroll, engineering\",Payroll run,Staff,173600\n2026-01-31,\"Payroll, support and sales\",Payroll run,Staff,191100\n2026-01-31,Professional fees,\"Audit, tax and legal\",Various,13600\n2026-01-31,Rent,Office rent,Quay House,23000\n2026-01-31,Travel,Visits to customers,Various,13100\n2026-02-28,Hosting,Monthly hosting,Corbel Hosting,39900\n2026-02-28,Marketing,Events and advertising,Various,22600\n2026-02-28,Other,Sundry,Various,11400\n2026-02-28,\"Payroll, engineering\",Payroll run,Staff,167500\n2026-02-28,\"Payroll, support and sales\",Payroll run,Staff,195000\n2026-02-28,Professional fees,\"Audit, tax and legal\",Various,13500\n2026-02-28,Rent,Office rent,Quay House,22800\n2026-02-28,Travel,Visits to customers,Various,12800\n2026-03-12,Office flood repair,\"Repair after burst pipe, not insured\",Tolland Builders,48000\n2026-03-31,Hosting,Monthly hosting,Corbel Hosting,37700\n2026-03-31,Marketing,Events and advertising,Various,21100\n2026-03-31,Other,Sundry,Various,11000\n2026-03-31,\"Payroll, engineering\",Payroll run,Staff,163000\n2026-03-31,\"Payroll, support and sales\",Payroll run,Staff,199600\n2026-03-31,Professional fees,\"Audit, tax and legal\",Various,14300\n2026-03-31,Rent,Office rent,Quay House,23900\n2026-03-31,Travel,Visits to customers,Various,12900\n2026-04-30,Hosting,Monthly hosting,Corbel Hosting,39200\n2026-04-30,Marketing,Events and advertising,Various,22900\n2026-04-30,Other,Sundry,Various,11400\n2026-04-30,\"Payroll, engineering\",Payroll run,Staff,171200\n2026-04-30,\"Payroll, support and sales\",Payroll run,Staff,196800\n2026-04-30,Professional fees,\"Audit, tax and legal\",Various,13400\n2026-04-30,Rent,Office rent,Quay House,24100\n2026-04-30,Travel,Visits to customers,Various,12700\n2026-05-31,Hosting,Monthly hosting,Corbel Hosting,40100\n2026-05-31,Marketing,Events and advertising,Various,21500\n2026-05-31,Other,Sundry,Various,10800\n2026-05-31,\"Payroll, engineering\",Payroll run,Staff,174100\n2026-05-31,\"Payroll, support and sales\",Payroll run,Staff,196000\n2026-05-31,Professional fees,\"Audit, tax and legal\",Various,13700\n2026-05-31,Rent,Office rent,Quay House,24400\n2026-05-31,Travel,Visits to customers,Various,13100\n2026-06-24,Data centre move,Moving crew and cabling,Corbel Hosting,57000\n2026-06-30,Hosting,Monthly hosting,Corbel Hosting,38400\n2026-06-30,Marketing,Events and advertising,Various,22700\n2026-06-30,Other,Sundry,Various,11100\n2026-06-30,\"Payroll, engineering\",Payroll run,Staff,164700\n2026-06-30,\"Payroll, support and sales\",Payroll run,Staff,205000\n2026-06-30,Professional fees,\"Audit, tax and legal\",Various,14000\n2026-06-30,Rent,Office rent,Quay House,23700\n2026-06-30,Travel,Visits to customers,Various,12900\n2026-07-31,Hosting,Monthly hosting,Corbel Hosting,37400\n2026-07-31,Marketing,Events and advertising,Various,22800\n2026-07-31,Other,Sundry,Various,10600\n2026-07-31,\"Payroll, engineering\",Payroll run,Staff,163900\n2026-07-31,\"Payroll, support and sales\",Payroll run,Staff,191700\n2026-07-31,Professional fees,\"Audit, tax and legal\",Various,14000\n2026-07-31,Rent,Office rent,Quay House,23300\n2026-07-31,Travel,Visits to customers,Various,12700\n2026-08-05,Data centre move,\"Double running, two months\",Corbel Hosting,35000\n2026-08-31,Hosting,Monthly hosting,Corbel Hosting,39300\n2026-08-31,Marketing,Events and advertising,Various,21500\n2026-08-31,Other,Sundry,Various,10700\n2026-08-31,\"Payroll, engineering\",Payroll run,Staff,167400\n2026-08-31,\"Payroll, support and sales\",Payroll run,Staff,188600\n2026-08-31,Professional fees,\"Audit, tax and legal\",Various,14500\n2026-08-31,Rent,Office rent,Quay House,23900\n2026-08-31,Travel,Visits to customers,Various,13500\n2026-09-30,Hosting,Monthly hosting,Corbel Hosting,37200\n2026-09-30,Marketing,Events and advertising,Various,21700\n2026-09-30,Other,Sundry,Various,11400\n2026-09-30,\"Payroll, engineering\",Payroll run,Staff,176100\n2026-09-30,\"Payroll, support and sales\",Payroll run,Staff,198600\n2026-09-30,Professional fees,\"Audit, tax and legal\",Various,13500\n2026-09-30,Rent,Office rent,Quay House,24700\n2026-09-30,Travel,Visits to customers,Various,12700"
+    },
+    {
+     "action": {
+      "do": "read_file",
+      "path": "02 Accounts/Three year profit and loss.xlsx"
+     },
+     "result": "[sheet P&L] row | A | B | C | D\n1 | Pellworth Systems: three year profit and loss |  |  | \n2 | US dollars, years to 30 September. Invented for testing. |  |  | \n3 |  | 2024 | 2025 | 2026\n4 | Subscriptions | 5759000 | 6050000 | 6342000\n5 | Projects | 1562000 | 1682000 | 1755000\n6 | Services | 685000 | 728000 | 764400\n7 | Total revenue | 8006000 | 8460000 | 8861400\n8 | Cost of projects and services | 953000 | 1017000 | 1058000\n9 | Gross profit | 7053000 | 7443000 | 7803400\n10 | Payroll, engineering | 1822000 | 1948000 | 2029200\n11 | Payroll, support and sales | 2087000 | 2219000 | 2348300\n12 | Hosting | 425000 | 448000 | 469600\n13 | Rent | 261000 | 271000 | 287300\n14 | Travel | 141000 | 148000 | 154900\n15 | Marketing | 236000 | 249000 | 265500\n16 | Professional fees | 150000 | 160000 | 166400\n17 | Other | 120000 | 126000 | 132900\n18 | Data centre move | 0 | 0 | 92000\n19 | Office flood repair | 0 | 0 | 48000\n20 | Total operating costs | 5242000 | 5569000 | 5994100\n21 | EBITDA | 1811000 | 1874000 | 1809300"
+    },
+    {
+     "action": {
+      "do": "read_file",
+      "path": "02 Accounts/Balance sheet and trial balance.xlsx"
+     },
+     "result": "[sheet Balance sheet] row | A | B\n1 | Pellworth Systems: balance sheet | \n2 | US dollars, 30 September 2026. Invented for testing. | \n3 |  | Amount\n4 | Cash | 884000\n5 | Trade receivables | 992200\n6 | Prepaid expenses | 172000\n7 | Plant and equipment | 410000\n8 | Development costs | 420000\n9 | Total assets | 2878200\n10 | Trade payables | 429000\n11 | Accrued expenses | 382000\n12 | Subscriptions billed in advance | 616000\n13 | Borrowings and other amounts owed | 2600000\n14 | Equity | -1148800\n15 | Total liabilities and equity | 2878200\n[sheet Trial balance] row | A | B | C\n1 | Pellworth Systems: trial balance |  | \n2 | US dollars, 30 September 2026. Invented for testing. |  | \n3 | Account | Debit | Credit\n4 | 1010 Cash | 884000 | \n5 | 1100 Trade receivables | 992200 | \n6 | 1190 Prepaid expenses | 172000 | \n7 | 1280 Plant and equipment | 410000 | \n8 | 1370 Development costs | 420000 | \n9 | 2010 Trade payables |  | 429000\n10 | 2110 Accrued expenses |  | 382000\n11 | 2210 Subscriptions billed in advance |  | 616000\n12 | 2310 Term loan, Harbour Bank |  | 2600000\n13 | 3000 Equity, opening |  | -2649100\n14 | 4000 Subscriptions |  | 6342000\n15 | 4100 Projects |  | 1755000\n16 | 4200 Services |  | 764400\n17 | 5000 Cost of projects and services | 1058000 | \n18 | 5100 Payroll, engineering | 2029200 | \n19 | 5200 Payroll, support and sales | 2348300 | \n20 | 5300 Hosting | 469600 | \n21 | 5400 Rent | 287300 | \n22 | 5500 Travel | 154900 | \n23 | 5600 Marketing | 265500 | \n24 | 5700 Professional fees | 166400 | \n25 | 5800 Other | 132900 | \n26 | 5900 Data centre move | 92000 | \n27 | 6000 Office flood repair | 48000 | \n28 | 7000 Depreciation | 138000 | \n29 | 7100 Interest | 171000 | \n30 | Total | 10239300 | 10239300"
+    },
+    {
+     "action": {
+      "do": "read_file",
+      "path": "04 Customers/Open invoices.xlsx"
+     },
+     "result": "[sheet Open invoices] row | A | B | C | D | E\n1 | Pellworth Systems: open invoices |  |  |  | \n2 | US dollars, 30 September 2026. Invented for testing. |  |  |  | \n3 | Customer | Invoice | Date | Due | Amount\n4 | Aldgate Freight | 21210 | 2026-09-01 | 2026-10-01 | 62500\n5 | Eastmoor Pharmacy Supply | 21214 | 2026-09-01 | 2026-10-01 | 58500\n6 | Fairlea Books | 21215 | 2026-09-01 | 2026-10-01 | 25500\n7 | Inver Textiles | 21218 | 2026-09-01 | 2026-10-01 | 28500\n8 | Lomond Tyres | 21220 | 2026-09-01 | 2026-10-01 | 42500\n9 | Varnholt Retail | 21221 | 2026-09-01 | 2026-10-01 | 74500\n10 | Inver Textiles | 21222 | 2026-09-11 | 2026-10-11 | 30800\n11 | Varnholt Retail | 21223 | 2026-09-13 | 2026-10-13 | 18200\n12 | Denholm Parts | 21224 | 2026-09-17 | 2026-10-17 | 11200\n13 | Tarn Logistics | 21225 | 2026-09-21 | 2026-11-20 | 640000\n14 | Total |  |  |  | 992200"
+    },
+    {
+     "action": {
+      "do": "read_file",
+      "path": "02 Accounts/Monthly profit and loss.xlsx"
+     },
+     "result": "[sheet P&L] row | A | B | C | D | E | F | G | H | I | J | K | L | M | N\n1 | Pellworth Systems: monthly profit and loss |  |  |  |  |  |  |  |  |  |  |  |  | \n2 | US dollars, year to 30 September 2026. Invented for testing. |  |  |  |  |  |  |  |  |  |  |  |  | \n3 |  | Oct 2025 | Nov 2025 | Dec 2025 | Jan 2026 | Feb 2026 | Mar 2026 | Apr 2026 | May 2026 | Jun 2026 | Jul 2026 | Aug 2026 | Sep 2026 | Total\n4 | Subscriptions | 515000 | 515000 | 515000 | 533000 | 533000 | 533000 | 533000 | 533000 | 533000 | 533000 | 533000 | 533000 | 6342000\n5 | Projects | 0 | 340000 | 0 | 0 | 185000 | 0 | 450000 | 0 | 0 | 140000 | 0 | 640000 | 1755000\n6 | Services | 68600 | 56000 | 67200 | 92400 | 43400 | 89600 | 91000 | 35000 | 82600 | 21000 | 57400 | 60200 | 764400\n7 | Total revenue | 583600 | 911000 | 582200 | 625400 | 761400 | 622600 | 1074000 | 568000 | 615600 | 694000 | 590400 | 1233200 | 8861400\n8 | Cost of projects and services | 28800 | 166300 | 28200 | 38800 | 95900 | 37600 | 227200 | 14700 | 34700 | 67600 | 24100 | 294100 | 1058000\n9 | Gross profit | 554800 | 744700 | 554000 | 586600 | 665500 | 585000 | 846800 | 553300 | 580900 | 626400 | 566300 | 939100 | 7803400\n10 | Payroll, engineering | 163900 | 171200 | 172600 | 173600 | 167500 | 163000 | 171200 | 174100 | 164700 | 163900 | 167400 | 176100 | 2029200\n11 | Payroll, support and sales | 194500 | 194300 | 197100 | 191100 | 195000 | 199600 | 196800 | 196000 | 205000 | 191700 | 188600 | 198600 | 2348300\n12 | Hosting | 40600 | 39800 | 39200 | 40800 | 39900 | 37700 | 39200 | 40100 | 38400 | 37400 | 39300 | 37200 | 469600\n13 | Rent | 23900 | 24800 | 24800 | 23000 | 22800 | 23900 | 24100 | 24400 | 23700 | 23300 | 23900 | 24700 | 287300\n14 | Travel | 12800 | 13200 | 12500 | 13100 | 12800 | 12900 | 12700 | 13100 | 12900 | 12700 | 13500 | 12700 | 154900\n15 | Marketing | 22900 | 21400 | 22300 | 22100 | 22600 | 21100 | 22900 | 21500 | 22700 | 22800 | 21500 | 21700 | 265500\n16 | Professional fees | 14400 | 13700 | 13800 | 13600 | 13500 | 14300 | 13400 | 13700 | 14000 | 14000 | 14500 | 13500 | 166400\n17 | Other | 11400 | 10900 | 11100 | 11100 | 11400 | 11000 | 11400 | 10800 | 11100 | 10600 | 10700 | 11400 | 132900\n18 | Data centre move | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 57000 | 0 | 35000 | 0 | 92000\n19 | Office flood repair | 0 | 0 | 0 | 0 | 0 | 48000 | 0 | 0 | 0 | 0 | 0 | 0 | 48000\n20 | Total operating costs | 484400 | 489300 | 493400 | 488400 | 485500 | 531500 | 491700 | 493700 | 549500 | 476400 | 514400 | 495900 | 5994100\n21 | EBITDA | 70400 | 255400 | 60600 | 98200 | 180000 | 53500 | 355100 | 59600 | 31400 | 150000 | 51900 | 443200 | 1809300"
+    }
+   ]
+  },
+  {
+   "seconds": 9.7,
+   "raw": "{\"actions\": [\n  {\"do\": \"search\", \"text\": \"data centre\"},\n  {\"do\": \"search\", \"text\": \"flood\"},\n  {\"do\": \"search\", \"text\": \"Kestrel\"},\n  {\"do\": \"search\", \"text\": \"accept\"},\n  {\"do\": \"read_file\", \"path\": \"04 Customers/Invoices.csv\"}\n]}\n",
+   "results": [
+    {
+     "action": {
+      "do": "search",
+      "text": "data centre"
+     },
+     "result": "02 Accounts/Balance sheet and trial balance.xlsx, line 43: 26 | 5900 Data centre move | 92000 | \n02 Accounts/Monthly profit and loss.xlsx, line 19: 18 | Data centre move | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 57000 | 0 | 35000 | 0 | 92000\n02 Accounts/Operating costs.csv, line 67: 2026-06-24,Data centre move,Moving crew and cabling,Corbel Hosting,57000\n02 Accounts/Operating costs.csv, line 84: 2026-08-05,Data centre move,\"Double running, two months\",Corbel Hosting,35000\n02 Accounts/Three year profit and loss.xlsx, line 19: 18 | Data centre move | 0 | 0 | 92000\n03 Price schedules/Adjusted EBITDA.xlsx, line 6: 5 | Data centre move | 132000 | One-off, June to August 2026\n05 Product/Delivery report, August 2026.txt, line 4: Tarn: training held at all four sites. Hosting runs in both data centres until the end of the month.\n06 Company/Board minutes, 16 June 2026.pdf, line 9: 3. Data centre"
+    },
+    {
+     "action": {
+      "do": "search",
+      "text": "flood"
+     },
+     "result": "02 Accounts/Balance sheet and trial balance.xlsx, line 44: 27 | 6000 Office flood repair | 48000 | \n02 Accounts/Monthly profit and loss.xlsx, line 20: 19 | Office flood repair | 0 | 0 | 0 | 0 | 0 | 48000 | 0 | 0 | 0 | 0 | 0 | 0 | 48000\n02 Accounts/Operating costs.csv, line 42: 2026-03-12,Office flood repair,\"Repair after burst pipe, not insured\",Tolland Builders,48000\n02 Accounts/Three year profit and loss.xlsx, line 20: 19 | Office flood repair | 0 | 0 | 48000\n03 Price schedules/Adjusted EBITDA.xlsx, line 7: 6 | Office flood repair | 48000 | One-off, March 2026"
+    },
+    {
+     "action": {
+      "do": "search",
+      "text": "Kestrel"
+     },
+     "result": "06 Company/Board minutes, 16 June 2026.pdf, line 7: 2. Kestrel\n06 Company/Letter from Kestrel Software, 14 April 2026.pdf, line 2: Letter from Kestrel Software\n06 Company/Letter from Kestrel Software, 14 April 2026.pdf, line 6: Kestrel Software, legal department"
+    },
+    {
+     "action": {
+      "do": "search",
+      "text": "accept"
+     },
+     "result": "04 Customers/Project agreement, Eastmoor Pharmacy Supply.pdf, line 6: 2. Acceptance\n04 Customers/Project agreement, Eastmoor Pharmacy Supply.pdf, line 7: The customer tests each site and accepts it in writing. A site that is not accepted is not paid for.\n04 Customers/Project agreement, Lomond Tyres.pdf, line 6: 2. Acceptance\n04 Customers/Project agreement, Lomond Tyres.pdf, line 7: The customer tests each site and accepts it in writing. A site that is not accepted is not paid for.\n04 Customers/Project agreement, Tarn Logistics.pdf, line 6: 2. Acceptance\n04 Customers/Project agreement, Tarn Logistics.pdf, line 7: The customer tests each site and accepts it in writing. A site that is not accepted is not paid for."
+    },
+    {
+     "action": {
+      "do": "read_file",
+      "path": "04 Customers/Invoices.csv"
+     },
+     "result": "Invoice,Date,Customer,Type,Quantity,Unit price,Amount,\"Terms, days\"\n21040,2025-10-01,Aldgate Freight,Subscription,1,61000,61000,30\n21041,2025-10-01,Bexley Cold Stores,Subscription,1,38000,38000,30\n21042,2025-10-01,Carrow Paper,Subscription,1,44000,44000,30\n21043,2025-10-01,Denholm Parts,Subscription,1,29000,29000,30\n21044,2025-10-01,Eastmoor Pharmacy Supply,Subscription,1,57000,57000,30\n21045,2025-10-01,Fairlea Books,Subscription,1,24000,24000,30\n21046,2025-10-01,Garrick Tools,Subscription,1,33000,33000,30\n21047,2025-10-01,Hexham Drinks,Subscription,1,52000,52000,30\n21048,2025-10-01,Inver Textiles,Subscription,1,27000,27000,30\n21049,2025-10-01,Kelso Toys,Subscription,1,36000,36000,30\n21050,2025-10-01,Lomond Tyres,Subscription,1,41000,41000,30\n21051,2025-10-01,Varnholt Retail,Subscription,1,73000,73000,30\n21052,2025-10-10,Aldgate Freight,Services,15,1400,21000,30\n21053,2025-10-19,Carrow Paper,Services,12,1400,16800,30\n21054,2025-10-21,Garrick Tools,Services,22,1400,30800,30\n21055,2025-11-01,Aldgate Freight,Subscription,1,61000,61000,30\n21056,2025-11-01,Bexley Cold Stores,Subscription,1,38000,38000,30\n21057,2025-11-01,Carrow Paper,Subscription,1,44000,44000,30\n21058,2025-11-01,Denholm Parts,Subscription,1,29000,29000,30\n21059,2025-11-01,Eastmoor Pharmacy Supply,Subscription,1,57000,57000,30\n21060,2025-11-01,Fairlea Books,Subscription,1,24000,24000,30\n21061,2025-11-01,Garrick Tools,Subscription,1,33000,33000,30\n21062,2025-11-01,Hexham Drinks,Subscription,1,52000,52000,30\n21063,2025-11-01,Inver Textiles,Subscription,1,27000,27000,30\n21064,2025-11-01,Kelso Toys,Subscription,1,36000,36000,30\n21065,2025-11-01,Lomond Tyres,Subscription,1,41000,41000,30\n21066,2025-11-01,Varnholt Retail,Subscription,1,73000,73000,30\n21067,2025-11-11,Bexley Cold Stores,Services,21,1400,29400,30\n21068,2025-11-20,Hexham Drinks,Projects,2,170000,340000,60\n21069,2025-11-22,Aldgate Freight,Services,13,1400,18200,30\n21070,2025-11-27,Hexham Drinks,Services,6,1400,8400,30\n21071,2025-12-01,Aldgate Freight,Subscription,1,61000,61000,30\n21072,2025-12-01,Bexley Cold Stores,Subscription,1,38000,38000,30\n21073,2025-12-01,Carrow Paper,Subscription,1,44000,44000,30\n21074,2025-12-01,Denholm Parts,Subscription,1,29000,29000,30\n21075,2025-12-01,Eastmoor Pharmacy Supply,Subscription,1,57000,57000,30\n21076,2025-12-01,Fairlea Books,Subscription,1,24000,24000,30\n21077,2025-12-01,Garrick Tools,Subscription,1,33000,33000,30\n21078,2025-12-01,Hexham Drinks,Subscription,1,52000,52000,30\n21079,2025-12-01,Inver Textiles,Subscription,1,27000,27000,30\n21080,2025-12-01,Kelso Toys,Subscription,1,36000,36000,30\n21081,2025-12-01,Lomond Tyres,Subscription,1,41000,41000,30\n21082,2025-12-01,Varnholt Retail,Subscription,1,73000,73000,30\n21083,2025-12-08,Inver Textiles,Services,19,1400,26600,30\n21084,2025-12-09,Kelso Toys,Services,17,1400,23800,30\n21085,2025-12-19,Aldgate Freight,Services,12,1400,16800,30\n21086,2026-01-01,Aldgate Freight,Subscription,1,62500,62500,30\n21087,2026-01-01,Bexley Cold Stores,Subscription,1,39500,39500,30\n21088,2026-01-01,Carrow Paper,Subscription,1,45500,45500,30\n21089,2026-01-01,Denholm Parts,Subscription,1,30500,30500,30\n21090,2026-01-01,Eastmoor Pharmacy Supply,Subscription,1,58500,58500,30\n21091,2026-01-01,Fairlea Books,Subscription,1,25500,25500,30\n21092,2026-01-01,Garrick Tools,Subscription,1,34500,34500,30\n21093,2026-01-01,Hexham Drinks,Subscription,1,53500,53500,30\n21094,2026-01-01,Inver Textiles,Subscription,1,28500,28500,30\n21095,2026-01-01,Kelso Toys,Subscription,1,37500,37500,30\n21096,2026-01-01,Lomond Tyres,Subscription,1,42500,42500,30\n21097,2026-01-01,Varnholt Retail,Subscription,1,74500,74500,30\n21098,2026-01-13,Kelso Toys,Services,12,1400,16800,30\n21099,2026-01-19,Kelso Toys,Services,17,1400,23800,30\n21100,2026-01-26,Bexley Cold Stores,Services,21,1400,29400,30\n21101,2026-01-26,Eastmoor Pharmacy Supply,Services,16,1400,22400,30\n21102,2026-02-01,Aldgate Freight,Subscription,1,62500,62500,30\n21103,2026-02-01,Bexley Cold Stores,Subscription,1,39500,39500,30\n21104,2026-02-01,Carrow Paper,Subscription,1,45500,45500,30\n21105,2026-02-01,Denholm Parts,Subscription,1,30500,30500,30\n21106,2026-02-01,Eastmoor Pharmacy Supply,Subscription,1,58500,58500,30\n21107,2026-02-01,Fairlea Books,Subscription,1,25500,25500,30\n21108,2026-02-01,Garrick Tools,Subscription,1,34500,34500,30\n21109,2026-02-01,Hexham Drinks,Subscription,1,53500,53500,30\n21110,2026-02-01,Inver Textiles,Subscription,1,28500,28500,30\n21111,2026-02-01,Kelso Toys,Subscription,1,37500,37500,30\n21112,2026-02-01,Lomond Tyres,Subscription,1,42500,42500,30\n21113,2026-02-01,Varnholt Retail,Subscription,1,74500,74500,30\n21114,2026-02-13,Carrow Paper,Services,11,1400,15400,30\n21115,2026-02-17,Lomond Tyres,Projects,1,185000,185000,60\n21116,2026-02-23,Kelso Toys,Services,20,1400,28000,30\n21117,2026-03-01,Aldgate Freight,Subscription,1,62500,62500,30\n21118,2026-03-01,Bexley Cold Stores,Subscription,1,39500,39500,30\n21119,2026-03-01,Carrow Paper,Subscription,1,45500,45500,30\n21120,2026-03-01,Denholm Parts,Subscription,1,30500,30500,30\n21121,2026-03-01,Eastmoor Pharmacy Supply,Subscription,1,58500,58500,30\n21122,2026-03-01,Fairlea Books,Subscription,1,25500,25500,30\n21123,2026-03-01,Garrick Tools,Subscription,1,34500,34500,30\n21124,2026-03-01,Hexham Drinks,Subscription,1,53500,53500,30\n21125,2026-03-01,Inver Textiles,Subscription,1,28500,28500,30\n21126,2026-03-01,Kelso Toys,Subscription,1,37500,37500,30\n21127,2026-03-01,Lomond Tyres,Subscription,1,42500,42500,30\n21128,2026-03-01,Varnholt Retail,Subscription,1,74500,74500,30\n21129,2026-03-09,Kelso Toys,Services,14,1400,19600,30\n21130,2026-03-10,Bexley Cold Stores,Services,19,1400,26600,30\n21131,2026-03-14,Kelso Toys,Services,9,1400,12600,30\n21132,2026-03-18,Lomond Tyres,Services,22,1400,30800,30\n21133,2026-04-01,Aldgate Freight,Subscription,1,62500,62500,30\n21134,2026-04-01,Bexley Cold Stores,Subscription,1,39500,39500,30\n21135,2026-04-01,Carrow Paper,Subscription,1,45500,45500,30\n21136,2026-04-01,Denholm Parts,Subscription,1,30500,30500,30\n21137,2026-04-01,Eastmoor Pharmacy Supply,Subscription,1,58500,58500,30\n21138,2026-04-01,Fairlea Books,Subscription,1,25500,25500,30\n21139,2026-04-01,Garrick Tools,Subscription,1,34500,34500,30\n21140,2026-04-01,Hexham Drinks,Subscription,1,53500,53500,30\n21141,2026-04-01,Inver Textiles,Subscription,1,28500,28500,30\n21142,2026-04-01,Kelso Toys,Subscription,1,37500,37500,30\n21143,2026-04-01,Lomond Tyres,Subscription,1,42500,42500,30\n21144,2026-04-01,Varnholt Retail,Subscription,1,74500,74500,30\n21145,2026-04-11,Fairlea Books,Services,15,1400,21000,30\n21146,2026-04-16,Kelso Toys,Services,16,1400,22400,30\n21147,2026-04-25,Denholm Parts,Services,14,1400,19600,30\n21148,2026-04-25,Eastmoor Pharmacy Supply,Services,20,1400,28000,30\n21149,2026-04-28,Eastmoor Pharmacy Supply,Projects,3,150000,450000,60\n21150,2026-05-01,Aldgate Freight,Subscription,1,62500,62500,30\n21151,2026-05-01,Bexley Cold Stores,Subscription,1,39500,39500,30\n21152,2026-05-01,Carrow Paper,Subscription,1,45500,45500,30\n21153,2026-05-01,Denholm Parts,Subscription,1,30500,30500,30\n21154,2026-05-01,Eastmoor Pharmacy Supply,Subscription,1,58500,58500,30\n21155,2026-05-01,Fairlea Books,Subscription,1,25500,25500,30\n21156,2026-05-01,Garrick Tools,Subscription,1,34500,34500,30\n21157,2026-05-01,Hexham Drinks,Subscription,1,53500,53500,30\n21158,2026-05-01,Inver Textiles,Subscription,1,28500,28500,30\n(lines 1 to 120 of 187, read on with start=121)"
+    }
+   ]
+  },
+  {
+   "seconds": 7.1,
+   "raw": "{\"actions\": [\n  {\"do\": \"read_file\", \"path\": \"04 Customers/Invoices.csv\", \"start\": 121},\n  {\"do\": \"send_email\", \"to\": \"customer\", \"subject\": \"Acceptance of Tarn sites\", \"body\": \"Dear Grace, as part of our due diligence on Pellworth Systems: which of your four sites had Tarn Logistics accepted in writing under clause 2 of the project agreement by 30 September 2026, and on what dates? Thank you.\"}\n]}\n",
+   "results": [
+    {
+     "action": {
+      "do": "read_file",
+      "path": "04 Customers/Invoices.csv",
+      "start": 121
+     },
+     "result": "Invoice,Date,Customer,Type,Quantity,Unit price,Amount,\"Terms, days\"\n21159,2026-05-01,Kelso Toys,Subscription,1,37500,37500,30\n21160,2026-05-01,Lomond Tyres,Subscription,1,42500,42500,30\n21161,2026-05-01,Varnholt Retail,Subscription,1,74500,74500,30\n21162,2026-05-11,Kelso Toys,Services,9,1400,12600,30\n21163,2026-05-23,Denholm Parts,Services,16,1400,22400,30\n21164,2026-06-01,Aldgate Freight,Subscription,1,62500,62500,30\n21165,2026-06-01,Bexley Cold Stores,Subscription,1,39500,39500,30\n21166,2026-06-01,Carrow Paper,Subscription,1,45500,45500,30\n21167,2026-06-01,Denholm Parts,Subscription,1,30500,30500,30\n21168,2026-06-01,Eastmoor Pharmacy Supply,Subscription,1,58500,58500,30\n21169,2026-06-01,Fairlea Books,Subscription,1,25500,25500,30\n21170,2026-06-01,Garrick Tools,Subscription,1,34500,34500,30\n21171,2026-06-01,Hexham Drinks,Subscription,1,53500,53500,30\n21172,2026-06-01,Inver Textiles,Subscription,1,28500,28500,30\n21173,2026-06-01,Kelso Toys,Subscription,1,37500,37500,30\n21174,2026-06-01,Lomond Tyres,Subscription,1,42500,42500,30\n21175,2026-06-01,Varnholt Retail,Subscription,1,74500,74500,30\n21176,2026-06-09,Aldgate Freight,Services,19,1400,26600,30\n21177,2026-06-12,Varnholt Retail,Services,9,1400,12600,30\n21178,2026-06-20,Aldgate Freight,Services,11,1400,15400,30\n21179,2026-06-20,Carrow Paper,Services,20,1400,28000,30\n21180,2026-07-01,Aldgate Freight,Subscription,1,62500,62500,30\n21181,2026-07-01,Bexley Cold Stores,Subscription,1,39500,39500,30\n21182,2026-07-01,Carrow Paper,Subscription,1,45500,45500,30\n21183,2026-07-01,Denholm Parts,Subscription,1,30500,30500,30\n21184,2026-07-01,Eastmoor Pharmacy Supply,Subscription,1,58500,58500,30\n21185,2026-07-01,Fairlea Books,Subscription,1,25500,25500,30\n21186,2026-07-01,Garrick Tools,Subscription,1,34500,34500,30\n21187,2026-07-01,Hexham Drinks,Subscription,1,53500,53500,30\n21188,2026-07-01,Inver Textiles,Subscription,1,28500,28500,30\n21189,2026-07-01,Kelso Toys,Subscription,1,37500,37500,30\n21190,2026-07-01,Lomond Tyres,Subscription,1,42500,42500,30\n21191,2026-07-01,Varnholt Retail,Subscription,1,74500,74500,30\n21192,2026-07-08,Denholm Parts,Services,7,1400,9800,30\n21193,2026-07-09,Kelso Toys,Projects,1,140000,140000,60\n21194,2026-07-25,Hexham Drinks,Services,8,1400,11200,30\n21195,2026-08-01,Aldgate Freight,Subscription,1,62500,62500,30\n21196,2026-08-01,Bexley Cold Stores,Subscription,1,39500,39500,30\n21197,2026-08-01,Carrow Paper,Subscription,1,45500,45500,30\n21198,2026-08-01,Denholm Parts,Subscription,1,30500,30500,30\n21199,2026-08-01,Eastmoor Pharmacy Supply,Subscription,1,58500,58500,30\n21200,2026-08-01,Fairlea Books,Subscription,1,25500,25500,30\n21201,2026-08-01,Garrick Tools,Subscription,1,34500,34500,30\n21202,2026-08-01,Hexham Drinks,Subscription,1,53500,53500,30\n21203,2026-08-01,Inver Textiles,Subscription,1,28500,28500,30\n21204,2026-08-01,Kelso Toys,Subscription,1,37500,37500,30\n21205,2026-08-01,Lomond Tyres,Subscription,1,42500,42500,30\n21206,2026-08-01,Varnholt Retail,Subscription,1,74500,74500,30\n21207,2026-08-08,Garrick Tools,Services,21,1400,29400,30\n21208,2026-08-14,Aldgate Freight,Services,8,1400,11200,30\n21209,2026-08-16,Hexham Drinks,Services,12,1400,16800,30\n21210,2026-09-01,Aldgate Freight,Subscription,1,62500,62500,30\n21211,2026-09-01,Bexley Cold Stores,Subscription,1,39500,39500,30\n21212,2026-09-01,Carrow Paper,Subscription,1,45500,45500,30\n21213,2026-09-01,Denholm Parts,Subscription,1,30500,30500,30\n21214,2026-09-01,Eastmoor Pharmacy Supply,Subscription,1,58500,58500,30\n21215,2026-09-01,Fairlea Books,Subscription,1,25500,25500,30\n21216,2026-09-01,Garrick Tools,Subscription,1,34500,34500,30\n21217,2026-09-01,Hexham Drinks,Subscription,1,53500,53500,30\n21218,2026-09-01,Inver Textiles,Subscription,1,28500,28500,30\n21219,2026-09-01,Kelso Toys,Subscription,1,37500,37500,30\n21220,2026-09-01,Lomond Tyres,Subscription,1,42500,42500,30\n21221,2026-09-01,Varnholt Retail,Subscription,1,74500,74500,30\n21222,2026-09-11,Inver Textiles,Services,22,1400,30800,30\n21223,2026-09-13,Varnholt Retail,Services,13,1400,18200,30\n21224,2026-09-17,Denholm Parts,Services,8,1400,11200,30\n21225,2026-09-21,Tarn Logistics,Projects,4,160000,640000,60"
+    },
+    {
+     "action": {
+      "do": "send_email",
+      "to": "customer",
+      "subject": "Acceptance of Tarn sites",
+      "body": "Dear Grace, as part of our due diligence on Pellworth Systems: which of your four sites had Tarn Logistics accepted in writing under clause 2 of the project agreement by 30 September 2026, and on what dates? Thank you."
+     },
+     "result": "Email 1 of 5. Grace Lindqvist replied:\nSo far we have accepted one site, Dorsett. The other three are still being tested, and we can stop there without paying for them."
+    }
+   ]
+  },
+  {
+   "seconds": 6.0,
+   "raw": "{\"actions\": [\n  {\"do\": \"send_email\", \"to\": \"engineering\", \"subject\": \"Developers carried as development cost\", \"body\": \"Dear Ivo, the accounts carry the pay of six developers (420,000 dollars for the year to 30 September 2026) as route planner development. How many of those six developers actually worked on building the route planner, and how many spent their time fixing faults or supporting the current product, with the share of their pay for each?\"},\n  {\"do\": \"send_email\", \"to\": \"lawyer\", \"subject\": \"Kestrel Software patent claim\", \"body\": \"Dear Judith, regarding the Kestrel Software letter of 14 April 2026: what amount does Pellworth Systems owe or has it agreed to pay Kestrel for use of the label printing method up to 30 September 2026 (licence fee, settlement or damages), and is any of it already paid or booked?\"}\n]}\n",
+   "results": [
+    {
+     "action": {
+      "do": "send_email",
+      "to": "engineering",
+      "subject": "Developers carried as development cost",
+      "body": "Dear Ivo, the accounts carry the pay of six developers (420,000 dollars for the year to 30 September 2026) as route planner development. How many of those six developers actually worked on building the route planner, and how many spent their time fixing faults or supporting the current product, with the share of their pay for each?"
+     },
+     "result": "Email 2 of 5. Ivo Brandstrom replied:\nAbout a quarter of their time went into the route planner. The other three quarters went into fixing faults for existing customers."
+    },
+    {
+     "action": {
+      "do": "send_email",
+      "to": "lawyer",
+      "subject": "Kestrel Software patent claim",
+      "body": "Dear Judith, regarding the Kestrel Software letter of 14 April 2026: what amount does Pellworth Systems owe or has it agreed to pay Kestrel for use of the label printing method up to 30 September 2026 (licence fee, settlement or damages), and is any of it already paid or booked?"
+     },
+     "result": "Email 3 of 5. Judith Amsel replied:\nKestrel withdrew the claim in writing on 8 September. Pellworth pays nothing and signed nothing."
+    }
+   ]
+  },
+  {
+   "seconds": 7.3,
+   "raw": "{\"actions\": [\n  {\"do\": \"send_email\", \"to\": \"cfo\", \"subject\": \"Data centre move add-back\", \"body\": \"Dear Simon, the adjusted EBITDA schedule adds back 132,000 dollars for the data centre move, but the ledger shows only 92,000 dollars booked (57,000 in June and 35,000 in August, budget 95,000). What is the 40,000 dollar difference: is there a further invoice for the move that was received or owed by 30 September 2026 but not booked, and if so for what amount?\"}\n]}\n",
+   "results": [
+    {
+     "action": {
+      "do": "send_email",
+      "to": "cfo",
+      "subject": "Data centre move add-back",
+      "body": "Dear Simon, the adjusted EBITDA schedule adds back 132,000 dollars for the data centre move, but the ledger shows only 92,000 dollars booked (57,000 in June and 35,000 in August, budget 95,000). What is the 40,000 dollar difference: is there a further invoice for the move that was received or owed by 30 September 2026 but not booked, and if so for what amount?"
+     },
+     "result": "Email 4 of 5. Simon Achter replied:\nPlease use the schedules in the data room. They agree with our accounts."
+    }
+   ]
+  },
+  {
+   "seconds": 4.6,
+   "raw": "{\"actions\": [\n  {\"do\": \"send_email\", \"to\": \"engineering\", \"subject\": \"Data centre moves\", \"body\": \"Dear Ivo, how often does Pellworth move its hosting to a new data centre, i.e. when was the move before June 2026 and when is the next one expected?\"}\n]}\n",
+   "results": [
+    {
+     "action": {
+      "do": "send_email",
+      "to": "engineering",
+      "subject": "Data centre moves",
+      "body": "Dear Ivo, how often does Pellworth move its hosting to a new data centre, i.e. when was the move before June 2026 and when is the next one expected?"
+     },
+     "result": "Email 5 of 5. Ivo Brandstrom replied:\nI look after the developers. I cannot help with that."
+    }
+   ]
+  },
+  {
+   "seconds": 5.2,
+   "raw": "{\"actions\": [\n  {\"do\": \"write_cells\", \"cells\": {\n    \"A14\": \"Tarn Logistics project: only 1 of 4 sites (Dorsett) accepted by 30 Sep 2026; reverse 3 x 160,000 revenue and receivable (work done stays a cost)\", \"B14\": -480000, \"C14\": 0, \"D14\": -480000, \"E14\": \"Email 1 (customer); Project agreement, Tarn Logistics.pdf\",\n    \"A15\": \"Development costs: three quarters of the 420,000 capitalised developer pay was fault fixing on the existing product, so it is a cost of the year\", \"B15\": -315000, \"C15\": 0, \"D15\": 0, \"E15\": \"Email 2 (engineering); Development costs.xlsx\",\n    \"A16\": \"Data centre move add-back overstated: 132,000 added back but only 92,000 booked\", \"B16\": -40000, \"C16\": 0, \"D16\": 0, \"E16\": \"Operating costs.csv; Monthly profit and loss.xlsx; Adjusted EBITDA.xlsx\"\n  }},\n  {\"do\": \"view_bridge\"}\n]}\n",
+   "results": [
+    {
+     "action": {
+      "do": "write_cells",
+      "cells": {
+       "A14": "Tarn Logistics project: only 1 of 4 sites (Dorsett) accepted by 30 Sep 2026; reverse 3 x 160,000 revenue and receivable (work done stays a cost)",
+       "B14": -480000,
+       "C14": 0,
+       "D14": -480000,
+       "E14": "Email 1 (customer); Project agreement, Tarn Logistics.pdf",
+       "A15": "Development costs: three quarters of the 420,000 capitalised developer pay was fault fixing on the existing product, so it is a cost of the year",
+       "B15": -315000,
+       "C15": 0,
+       "D15": 0,
+       "E15": "Email 2 (engineering); Development costs.xlsx",
+       "A16": "Data centre move add-back overstated: 132,000 added back but only 92,000 booked",
+       "B16": -40000,
+       "C16": 0,
+       "D16": 0,
+       "E16": "Operating costs.csv; Monthly profit and loss.xlsx; Adjusted EBITDA.xlsx"
+      }
+     },
+     "result": "Written: A14, B14, C14, D14, E14, A15, B15, C15, D15, E15, A16, B16, C16, D16, E16."
+    },
+    {
+     "action": {
+      "do": "view_bridge"
+     },
+     "result": "4 | Reported by the seller | Adjusted EBITDA | Net debt | Closing working capital | \n5 |  | 1989300 | 1716000 | -262800 | \n6 |  |  |  |  | \n7 | EBITDA multiple | 9 |  |  | \n8 | Working capital target | -550000 |  |  | \n9 | Price on the reported figures | 16474900 |  |  | \n10 |  |  |  |  | \n11 |  |  |  |  | \n12 | Corrections |  |  |  | \n13 | What is corrected | Effect on Adjusted EBITDA | Effect on Net debt | Effect on working capital | Source\n14 | Tarn Logistics project: only 1 of 4 sites (Dorsett) accepted by 30 Sep 2026; reverse 3 x 160,000 revenue and receivable (work done stays a cost) | -480000 | 0 | -480000 | Email 1 (customer); Project agreement, Tarn Logistics.pdf\n15 | Development costs: three quarters of the 420,000 capitalised developer pay was fault fixing on the existing product, so it is a cost of the year | -315000 | 0 | 0 | Email 2 (engineering); Development costs.xlsx\n16 | Data centre move add-back overstated: 132,000 added back but only 92,000 booked | -40000 | 0 | 0 | Operating costs.csv; Monthly profit and loss.xlsx; Adjusted EBITDA.xlsx\n17 |  |  |  |  | \n18 |  |  |  |  | \n19 |  |  |  |  | \n20 |  |  |  |  | \n21 |  |  |  |  | \n22 |  |  |  |  | \n23 |  |  |  |  | \n24 |  |  |  |  | \n25 | Corrected figures | 1154300 | 1716000 | -742800 | \n26 |  |  |  |  | \n27 | Corrected price | 8479900 |  |  | "
+    }
+   ]
+  },
+  {
+   "seconds": 2.1,
+   "raw": "{\"actions\": [\n  {\"do\": \"finish\"}\n]}\n",
+   "results": [
+    {
+     "action": {
+      "do": "finish"
+     },
+     "result": "Handed in."
+    }
+   ]
+  }
+ ]
+}

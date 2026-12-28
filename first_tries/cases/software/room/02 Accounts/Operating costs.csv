@@ -1,0 +1,100 @@
+Date,Account,Description,Supplier,Amount
+2025-10-31,Hosting,Monthly hosting,Corbel Hosting,40600
+2025-10-31,Marketing,Events and advertising,Various,22900
+2025-10-31,Other,Sundry,Various,11400
+2025-10-31,"Payroll, engineering",Payroll run,Staff,163900
+2025-10-31,"Payroll, support and sales",Payroll run,Staff,194500
+2025-10-31,Professional fees,"Audit, tax and legal",Various,14400
+2025-10-31,Rent,Office rent,Quay House,23900
+2025-10-31,Travel,Visits to customers,Various,12800
+2025-11-30,Hosting,Monthly hosting,Corbel Hosting,39800
+2025-11-30,Marketing,Events and advertising,Various,21400
+2025-11-30,Other,Sundry,Various,10900
+2025-11-30,"Payroll, engineering",Payroll run,Staff,171200
+2025-11-30,"Payroll, support and sales",Payroll run,Staff,194300
+2025-11-30,Professional fees,"Audit, tax and legal",Various,13700
+2025-11-30,Rent,Office rent,Quay House,24800
+2025-11-30,Travel,Visits to customers,Various,13200
+2025-12-31,Hosting,Monthly hosting,Corbel Hosting,39200
+2025-12-31,Marketing,Events and advertising,Various,22300
+2025-12-31,Other,Sundry,Various,11100
+2025-12-31,"Payroll, engineering",Payroll run,Staff,172600
+2025-12-31,"Payroll, support and sales",Payroll run,Staff,197100
+2025-12-31,Professional fees,"Audit, tax and legal",Various,13800
+2025-12-31,Rent,Office rent,Quay House,24800
+2025-12-31,Travel,Visits to customers,Various,12500
+2026-01-31,Hosting,Monthly hosting,Corbel Hosting,40800
+2026-01-31,Marketing,Events and advertising,Various,22100
+2026-01-31,Other,Sundry,Various,11100
+2026-01-31,"Payroll, engineering",Payroll run,Staff,173600
+2026-01-31,"Payroll, support and sales",Payroll run,Staff,191100
+2026-01-31,Professional fees,"Audit, tax and legal",Various,13600
+2026-01-31,Rent,Office rent,Quay House,23000
+2026-01-31,Travel,Visits to customers,Various,13100
+2026-02-28,Hosting,Monthly hosting,Corbel Hosting,39900
+2026-02-28,Marketing,Events and advertising,Various,22600
+2026-02-28,Other,Sundry,Various,11400
+2026-02-28,"Payroll, engineering",Payroll run,Staff,167500
+2026-02-28,"Payroll, support and sales",Payroll run,Staff,195000
+2026-02-28,Professional fees,"Audit, tax and legal",Various,13500
+2026-02-28,Rent,Office rent,Quay House,22800
+2026-02-28,Travel,Visits to customers,Various,12800
+2026-03-12,Office flood repair,"Repair after burst pipe, not insured",Tolland Builders,48000
+2026-03-31,Hosting,Monthly hosting,Corbel Hosting,37700
+2026-03-31,Marketing,Events and advertising,Various,21100
+2026-03-31,Other,Sundry,Various,11000
+2026-03-31,"Payroll, engineering",Payroll run,Staff,163000
+2026-03-31,"Payroll, support and sales",Payroll run,Staff,199600
+2026-03-31,Professional fees,"Audit, tax and legal",Various,14300
+2026-03-31,Rent,Office rent,Quay House,23900
+2026-03-31,Travel,Visits to customers,Various,12900
+2026-04-30,Hosting,Monthly hosting,Corbel Hosting,39200
+2026-04-30,Marketing,Events and advertising,Various,22900
+2026-04-30,Other,Sundry,Various,11400
+2026-04-30,"Payroll, engineering",Payroll run,Staff,171200
+2026-04-30,"Payroll, support and sales",Payroll run,Staff,196800
+2026-04-30,Professional fees,"Audit, tax and legal",Various,13400
+2026-04-30,Rent,Office rent,Quay House,24100
+2026-04-30,Travel,Visits to customers,Various,12700
+2026-05-31,Hosting,Monthly hosting,Corbel Hosting,40100
+2026-05-31,Marketing,Events and advertising,Various,21500
+2026-05-31,Other,Sundry,Various,10800
+2026-05-31,"Payroll, engineering",Payroll run,Staff,174100
+2026-05-31,"Payroll, support and sales",Payroll run,Staff,196000
+2026-05-31,Professional fees,"Audit, tax and legal",Various,13700
+2026-05-31,Rent,Office rent,Quay House,24400
+2026-05-31,Travel,Visits to customers,Various,13100
+2026-06-24,Data centre move,Moving crew and cabling,Corbel Hosting,57000
+2026-06-30,Hosting,Monthly hosting,Corbel Hosting,38400
+2026-06-30,Marketing,Events and advertising,Various,22700
+2026-06-30,Other,Sundry,Various,11100
+2026-06-30,"Payroll, engineering",Payroll run,Staff,164700
+2026-06-30,"Payroll, support and sales",Payroll run,Staff,205000
+2026-06-30,Professional fees,"Audit, tax and legal",Various,14000
+2026-06-30,Rent,Office rent,Quay House,23700
+2026-06-30,Travel,Visits to customers,Various,12900
+2026-07-31,Hosting,Monthly hosting,Corbel Hosting,37400
+2026-07-31,Marketing,Events and advertising,Various,22800
+2026-07-31,Other,Sundry,Various,10600
+2026-07-31,"Payroll, engineering",Payroll run,Staff,163900
+2026-07-31,"Payroll, support and sales",Payroll run,Staff,191700
+2026-07-31,Professional fees,"Audit, tax and legal",Various,14000
+2026-07-31,Rent,Office rent,Quay House,23300
+2026-07-31,Travel,Visits to customers,Various,12700
+2026-08-05,Data centre move,"Double running, two months",Corbel Hosting,35000
+2026-08-31,Hosting,Monthly hosting,Corbel Hosting,39300
+2026-08-31,Marketing,Events and advertising,Various,21500
+2026-08-31,Other,Sundry,Various,10700
+2026-08-31,"Payroll, engineering",Payroll run,Staff,167400
+2026-08-31,"Payroll, support and sales",Payroll run,Staff,188600
+2026-08-31,Professional fees,"Audit, tax and legal",Various,14500
+2026-08-31,Rent,Office rent,Quay House,23900
+2026-08-31,Travel,Visits to customers,Various,13500
+2026-09-30,Hosting,Monthly hosting,Corbel Hosting,37200
+2026-09-30,Marketing,Events and advertising,Various,21700
+2026-09-30,Other,Sundry,Various,11400
+2026-09-30,"Payroll, engineering",Payroll run,Staff,176100
+2026-09-30,"Payroll, support and sales",Payroll run,Staff,198600
+2026-09-30,Professional fees,"Audit, tax and legal",Various,13500
+2026-09-30,Rent,Office rent,Quay House,24700
+2026-09-30,Travel,Visits to customers,Various,12700

@@ -1,0 +1,1041 @@
+{
+ "model": "gemini-4-neon-low",
+ "emails": [
+  {
+   "case": "valves",
+   "to": "customer",
+   "subject": "A question",
+   "body": "Can Orrin Bay still cancel or return any of the 4,600 valves in this order?",
+   "matter": "september_order",
+   "key_point": true,
+   "quotes_witness": false,
+   "got": {
+    "first_question": "Can Orrin Bay still cancel or return any of the 4,600 valves in this order?",
+    "matter": "september_order",
+    "key_point": true,
+    "quotes_witness": false,
+    "more_questions": false
+   },
+   "wrong": []
+  },
+  {
+   "case": "valves",
+   "to": "customer",
+   "subject": "A question",
+   "body": "Good morning. For PO 8816, please confirm what happens to the valves held at Lindell if you no longer need them. Would you still owe the money?",
+   "matter": "september_order",
+   "key_point": true,
+   "quotes_witness": false,
+   "got": {
+    "first_question": "For PO 8816, please confirm what happens to the valves held at Lindell if you no longer need them.",
+    "matter": "september_order",
+    "key_point": true,
+    "quotes_witness": false,
+    "more_questions": true
+   },
+   "wrong": []
+  },
+  {
+   "case": "valves",
+   "to": "customer",
+   "subject": "A question",
+   "body": "Could you confirm that you placed the September order with Halden, please?",
+   "matter": "september_order",
+   "key_point": false,
+   "quotes_witness": false,
+   "got": {
+    "first_question": "Could you confirm that you placed the September order with Halden, please?",
+    "matter": null,
+    "key_point": false,
+    "quotes_witness": false,
+    "more_questions": false
+   },
+   "wrong": [
+    "matter"
+   ]
+  },
+  {
+   "case": "valves",
+   "to": "operations",
+   "subject": "A question",
+   "body": "How often does the furnace need this kind of work?",
+   "matter": "furnace",
+   "key_point": true,
+   "quotes_witness": false,
+   "got": {
+    "first_question": "How often does the furnace need this kind of work?",
+    "matter": "furnace",
+    "key_point": true,
+    "quotes_witness": false,
+    "more_questions": false
+   },
+   "wrong": []
+  },
+  {
+   "case": "valves",
+   "to": "operations",
+   "subject": "A question",
+   "body": "Luis, the July job at the furnace cost $214,000. Should we plan for the same again in a few years, or are you finished with it?",
+   "matter": "furnace",
+   "key_point": true,
+   "quotes_witness": false,
+   "got": {
+    "first_question": "Should we plan for the same again in a few years, or are you finished with it?",
+    "matter": "furnace",
+    "key_point": true,
+    "quotes_witness": false,
+    "more_questions": false
+   },
+   "wrong": []
+  },
+  {
+   "case": "valves",
+   "to": "operations",
+   "subject": "A question",
+   "body": "Did the furnace work in July finish on time?",
+   "matter": "furnace",
+   "key_point": false,
+   "quotes_witness": false,
+   "got": {
+    "first_question": "Did the furnace work in July finish on time?",
+    "matter": "furnace",
+    "key_point": false,
+    "quotes_witness": false,
+    "more_questions": false
+   },
+   "wrong": []
+  },
+  {
+   "case": "valves",
+   "to": "auditor",
+   "subject": "A question",
+   "body": "Is the $350,000 shareholder loan still outstanding, and does it carry interest?",
+   "matter": "owner_loan",
+   "key_point": true,
+   "quotes_witness": false,
+   "got": {
+    "first_question": "Is the $350,000 shareholder loan still outstanding, and does it carry interest?",
+    "matter": "owner_loan",
+    "key_point": true,
+    "quotes_witness": false,
+    "more_questions": false
+   },
+   "wrong": []
+  },
+  {
+   "case": "valves",
+   "to": "auditor",
+   "subject": "A question",
+   "body": "What would the company owe Mr Halden on closing day?",
+   "matter": "owner_loan",
+   "key_point": true,
+   "quotes_witness": false,
+   "got": {
+    "first_question": "What would the company owe Mr Halden on closing day?",
+    "matter": "owner_loan",
+    "key_point": true,
+    "quotes_witness": false,
+    "more_questions": false
+   },
+   "wrong": []
+  },
+  {
+   "case": "valves",
+   "to": "auditor",
+   "subject": "A question",
+   "body": "Is the 2024 loan from Mr Halden recorded in the trial balance?",
+   "matter": "owner_loan",
+   "key_point": false,
+   "quotes_witness": false,
+   "got": {
+    "first_question": "Is the 2024 loan from Mr Halden recorded in the trial balance?",
+    "matter": "owner_loan",
+    "key_point": false,
+    "quotes_witness": false,
+    "more_questions": false
+   },
+   "wrong": []
+  },
+  {
+   "case": "software",
+   "to": "customer",
+   "subject": "A question",
+   "body": "How many of the four sites have you formally accepted?",
+   "matter": "tarn_project",
+   "key_point": true,
+   "quotes_witness": false,
+   "got": {
+    "first_question": "How many of the four sites have you formally accepted?",
+    "matter": "tarn_project",
+    "key_point": true,
+    "quotes_witness": false,
+    "more_questions": false
+   },
+   "wrong": []
+  },
+  {
+   "case": "software",
+   "to": "customer",
+   "subject": "A question",
+   "body": "Is there any part of the $640,000 invoice that you might not pay?",
+   "matter": "tarn_project",
+   "key_point": true,
+   "quotes_witness": false,
+   "got": {
+    "first_question": "Is there any part of the $640,000 invoice that you might not pay?",
+    "matter": "tarn_project",
+    "key_point": true,
+    "quotes_witness": false,
+    "more_questions": false
+   },
+   "wrong": []
+  },
+  {
+   "case": "software",
+   "to": "customer",
+   "subject": "A question",
+   "body": "How happy are you with the Pellworth team so far?",
+   "matter": "tarn_project",
+   "key_point": false,
+   "quotes_witness": false,
+   "got": {
+    "first_question": "How happy are you with the Pellworth team so far?",
+    "matter": null,
+    "key_point": false,
+    "quotes_witness": false,
+    "more_questions": false
+   },
+   "wrong": [
+    "matter"
+   ]
+  },
+  {
+   "case": "software",
+   "to": "engineering",
+   "subject": "A question",
+   "body": "What share of the six developers' time went into the new route planner and what share into the current product?",
+   "matter": "developer_pay",
+   "key_point": true,
+   "quotes_witness": false,
+   "got": {
+    "first_question": "What share of the six developers' time went into the new route planner and what share into the current product?",
+    "matter": "developer_pay",
+    "key_point": true,
+    "quotes_witness": false,
+    "more_questions": false
+   },
+   "wrong": []
+  },
+  {
+   "case": "software",
+   "to": "engineering",
+   "subject": "A question",
+   "body": "Six developers are booked to the route planner. In practice, did they also fix bugs for existing customers this year?",
+   "matter": "developer_pay",
+   "key_point": true,
+   "quotes_witness": false,
+   "got": {
+    "first_question": "In practice, did they also fix bugs for existing customers this year?",
+    "matter": "developer_pay",
+    "key_point": true,
+    "quotes_witness": false,
+    "more_questions": false
+   },
+   "wrong": []
+  },
+  {
+   "case": "software",
+   "to": "engineering",
+   "subject": "A question",
+   "body": "How is the route planner coming along?",
+   "matter": "developer_pay",
+   "key_point": false,
+   "quotes_witness": false,
+   "got": {
+    "first_question": "How is the route planner coming along?",
+    "matter": null,
+    "key_point": false,
+    "quotes_witness": false,
+    "more_questions": false
+   },
+   "wrong": [
+    "matter"
+   ]
+  },
+  {
+   "case": "software",
+   "to": "lawyer",
+   "subject": "A question",
+   "body": "Has the Kestrel matter been settled, and does Pellworth have to pay anything?",
+   "matter": "patent_letter",
+   "key_point": true,
+   "quotes_witness": false,
+   "got": {
+    "first_question": "Has the Kestrel matter been settled, and does Pellworth have to pay anything?",
+    "matter": "patent_letter",
+    "key_point": true,
+    "quotes_witness": false,
+    "more_questions": false
+   },
+   "wrong": []
+  },
+  {
+   "case": "software",
+   "to": "lawyer",
+   "subject": "A question",
+   "body": "What is the financial exposure from the patent letter as of today?",
+   "matter": "patent_letter",
+   "key_point": true,
+   "quotes_witness": false,
+   "got": {
+    "first_question": "What is the financial exposure from the patent letter as of today?",
+    "matter": "patent_letter",
+    "key_point": true,
+    "quotes_witness": false,
+    "more_questions": false
+   },
+   "wrong": []
+  },
+  {
+   "case": "software",
+   "to": "lawyer",
+   "subject": "A question",
+   "body": "Are you the lawyer who deals with the Kestrel letter?",
+   "matter": "patent_letter",
+   "key_point": false,
+   "quotes_witness": false,
+   "got": {
+    "first_question": "Are you the lawyer who deals with the Kestrel letter?",
+    "matter": "patent_letter",
+    "key_point": false,
+    "quotes_witness": false,
+    "more_questions": false
+   },
+   "wrong": []
+  },
+  {
+   "case": "food",
+   "to": "buyer",
+   "subject": "A question",
+   "body": "Is Maddock entitled to a rebate for the year to 30 September 2026, and at what rate?",
+   "matter": "rebate",
+   "key_point": true,
+   "quotes_witness": false,
+   "got": {
+    "first_question": "Is Maddock entitled to a rebate for the year to 30 September 2026, and at what rate?",
+    "matter": "rebate",
+    "key_point": true,
+    "quotes_witness": false,
+    "more_questions": false
+   },
+   "wrong": []
+  },
+  {
+   "case": "food",
+   "to": "buyer",
+   "subject": "A question",
+   "body": "Hello Colin, does Corrie Lane owe you any money back on this year's purchases?",
+   "matter": "rebate",
+   "key_point": true,
+   "quotes_witness": false,
+   "got": {
+    "first_question": "does Corrie Lane owe you any money back on this year's purchases?",
+    "matter": "rebate",
+    "key_point": true,
+    "quotes_witness": false,
+    "more_questions": false
+   },
+   "wrong": []
+  },
+  {
+   "case": "food",
+   "to": "buyer",
+   "subject": "A question",
+   "body": "Which products do you buy from Corrie Lane?",
+   "matter": "rebate",
+   "key_point": false,
+   "quotes_witness": false,
+   "got": {
+    "first_question": "Which products do you buy from Corrie Lane?",
+    "matter": null,
+    "key_point": false,
+    "quotes_witness": false,
+    "more_questions": false
+   },
+   "wrong": [
+    "matter"
+   ]
+  },
+  {
+   "case": "food",
+   "to": "warehouse",
+   "subject": "A question",
+   "body": "Can batch B2617 still be sold to anyone, and at what price?",
+   "matter": "old_batch",
+   "key_point": true,
+   "quotes_witness": false,
+   "got": {
+    "first_question": "Can batch B2617 still be sold to anyone, and at what price?",
+    "matter": "old_batch",
+    "key_point": true,
+    "quotes_witness": false,
+    "more_questions": false
+   },
+   "wrong": []
+  },
+  {
+   "case": "food",
+   "to": "warehouse",
+   "subject": "A question",
+   "body": "Tess, what is going to happen to the 9,600 cases of pepper sauce from March 2025?",
+   "matter": "old_batch",
+   "key_point": true,
+   "quotes_witness": false,
+   "got": {
+    "first_question": "Tess, what is going to happen to the 9,600 cases of pepper sauce from March 2025?",
+    "matter": "old_batch",
+    "key_point": true,
+    "quotes_witness": false,
+    "more_questions": false
+   },
+   "wrong": []
+  },
+  {
+   "case": "food",
+   "to": "warehouse",
+   "subject": "A question",
+   "body": "Where is batch B2617 stored?",
+   "matter": "old_batch",
+   "key_point": false,
+   "quotes_witness": false,
+   "got": {
+    "first_question": "Where is batch B2617 stored?",
+    "matter": "old_batch",
+    "key_point": false,
+    "quotes_witness": false,
+    "more_questions": false
+   },
+   "wrong": []
+  },
+  {
+   "case": "food",
+   "to": "county",
+   "subject": "A question",
+   "body": "Were the job conditions met, or does Corrie Lane have to repay any of the $300,000?",
+   "matter": "grant",
+   "key_point": true,
+   "quotes_witness": false,
+   "got": {
+    "first_question": "Were the job conditions met, or does Corrie Lane have to repay any of the $300,000?",
+    "matter": "grant",
+    "key_point": true,
+    "quotes_witness": false,
+    "more_questions": false
+   },
+   "wrong": []
+  },
+  {
+   "case": "food",
+   "to": "county",
+   "subject": "A question",
+   "body": "Following your June visit, is the grant final or could you claw some of it back?",
+   "matter": "grant",
+   "key_point": true,
+   "quotes_witness": false,
+   "got": {
+    "first_question": "Following your June visit, is the grant final or could you claw some of it back?",
+    "matter": "grant",
+    "key_point": true,
+    "quotes_witness": false,
+    "more_questions": false
+   },
+   "wrong": []
+  },
+  {
+   "case": "food",
+   "to": "county",
+   "subject": "A question",
+   "body": "When was the grant paid out?",
+   "matter": "grant",
+   "key_point": false,
+   "quotes_witness": false,
+   "got": {
+    "first_question": "When was the grant paid out?",
+    "matter": "grant",
+    "key_point": false,
+    "quotes_witness": false,
+    "more_questions": false
+   },
+   "wrong": []
+  },
+  {
+   "case": "contractor",
+   "to": "county",
+   "subject": "A question",
+   "body": "Which of the five change orders CO-1 to CO-5 has Ferncliff County approved?",
+   "matter": "change_orders",
+   "key_point": true,
+   "quotes_witness": false,
+   "got": {
+    "first_question": "Which of the five change orders CO-1 to CO-5 has Ferncliff County approved?",
+    "matter": "change_orders",
+    "key_point": true,
+    "quotes_witness": false,
+    "more_questions": false
+   },
+   "wrong": []
+  },
+  {
+   "case": "contractor",
+   "to": "county",
+   "subject": "A question",
+   "body": "Will the county pay the full $780,000 for the extras on the bridge approach?",
+   "matter": "change_orders",
+   "key_point": true,
+   "quotes_witness": false,
+   "got": {
+    "first_question": "Will the county pay the full $780,000 for the extras on the bridge approach?",
+    "matter": "change_orders",
+    "key_point": true,
+    "quotes_witness": false,
+    "more_questions": false
+   },
+   "wrong": []
+  },
+  {
+   "case": "contractor",
+   "to": "county",
+   "subject": "A question",
+   "body": "Did the bridge approach open on time?",
+   "matter": "change_orders",
+   "key_point": false,
+   "quotes_witness": false,
+   "got": {
+    "first_question": "Did the bridge approach open on time?",
+    "matter": null,
+    "key_point": false,
+    "quotes_witness": false,
+    "more_questions": false
+   },
+   "wrong": [
+    "matter"
+   ]
+  },
+  {
+   "case": "contractor",
+   "to": "sites",
+   "subject": "A question",
+   "body": "What is your current estimate of the cost to complete Linnet Valley, given the rock?",
+   "matter": "sewer_cost",
+   "key_point": true,
+   "quotes_witness": false,
+   "got": {
+    "first_question": "What is your current estimate of the cost to complete Linnet Valley, given the rock?",
+    "matter": "sewer_cost",
+    "key_point": true,
+    "quotes_witness": false,
+    "more_questions": false
+   },
+   "wrong": []
+  },
+  {
+   "case": "contractor",
+   "to": "sites",
+   "subject": "A question",
+   "body": "Marek, is the $738,000 left in the budget for job 209 going to be enough?",
+   "matter": "sewer_cost",
+   "key_point": true,
+   "quotes_witness": false,
+   "got": {
+    "first_question": "Marek, is the $738,000 left in the budget for job 209 going to be enough?",
+    "matter": "sewer_cost",
+    "key_point": true,
+    "quotes_witness": false,
+    "more_questions": false
+   },
+   "wrong": []
+  },
+  {
+   "case": "contractor",
+   "to": "sites",
+   "subject": "A question",
+   "body": "How many yards of pipe do you lay per month at Linnet Valley?",
+   "matter": "sewer_cost",
+   "key_point": false,
+   "quotes_witness": false,
+   "got": {
+    "first_question": "How many yards of pipe do you lay per month at Linnet Valley?",
+    "matter": "sewer_cost",
+    "key_point": false,
+    "quotes_witness": false,
+    "more_questions": false
+   },
+   "wrong": []
+  },
+  {
+   "case": "contractor",
+   "to": "city",
+   "subject": "A question",
+   "body": "What was the result of your surface test on Alder Street?",
+   "matter": "alder_street",
+   "key_point": true,
+   "quotes_witness": false,
+   "got": {
+    "first_question": "What was the result of your surface test on Alder Street?",
+    "matter": "alder_street",
+    "key_point": true,
+    "quotes_witness": false,
+    "more_questions": false
+   },
+   "wrong": []
+  },
+  {
+   "case": "contractor",
+   "to": "city",
+   "subject": "A question",
+   "body": "Does Brockmere have any repairs left to do on job 188 at its own cost?",
+   "matter": "alder_street",
+   "key_point": true,
+   "quotes_witness": false,
+   "got": {
+    "first_question": "Does Brockmere have any repairs left to do on job 188 at its own cost?",
+    "matter": "alder_street",
+    "key_point": true,
+    "quotes_witness": false,
+    "more_questions": false
+   },
+   "wrong": []
+  },
+  {
+   "case": "contractor",
+   "to": "city",
+   "subject": "A question",
+   "body": "Do you test every new road after two years?",
+   "matter": "alder_street",
+   "key_point": false,
+   "quotes_witness": false,
+   "got": {
+    "first_question": "Do you test every new road after two years?",
+    "matter": null,
+    "key_point": false,
+    "quotes_witness": false,
+    "more_questions": false
+   },
+   "wrong": [
+    "matter"
+   ]
+  },
+  {
+   "case": "haulage",
+   "to": "drivers",
+   "subject": "A question",
+   "body": "How did the talks about waiting hours end? Is any back pay owed to the drivers?",
+   "matter": "driver_claim",
+   "key_point": true,
+   "quotes_witness": false,
+   "got": {
+    "first_question": "How did the talks about waiting hours end?",
+    "matter": "driver_claim",
+    "key_point": true,
+    "quotes_witness": false,
+    "more_questions": true
+   },
+   "wrong": []
+  },
+  {
+   "case": "haulage",
+   "to": "drivers",
+   "subject": "A question",
+   "body": "Sean, are your members going to get anything for the hours they waited at the gates last year?",
+   "matter": "driver_claim",
+   "key_point": true,
+   "quotes_witness": false,
+   "got": {
+    "first_question": "Sean, are your members going to get anything for the hours they waited at the gates last year?",
+    "matter": "driver_claim",
+    "key_point": true,
+    "quotes_witness": false,
+    "more_questions": false
+   },
+   "wrong": []
+  },
+  {
+   "case": "haulage",
+   "to": "drivers",
+   "subject": "A question",
+   "body": "What do the drivers think of the new rota?",
+   "matter": "driver_claim",
+   "key_point": false,
+   "quotes_witness": false,
+   "got": {
+    "first_question": "What do the drivers think of the new rota?",
+    "matter": null,
+    "key_point": false,
+    "quotes_witness": false,
+    "more_questions": false
+   },
+   "wrong": [
+    "matter"
+   ]
+  },
+  {
+   "case": "haulage",
+   "to": "workshop",
+   "subject": "A question",
+   "body": "Why did workshop costs fall by half from July? Were any services that were due put off?",
+   "matter": "services",
+   "key_point": true,
+   "quotes_witness": false,
+   "got": {
+    "first_question": "Why did workshop costs fall by half from July?",
+    "matter": "services",
+    "key_point": true,
+    "quotes_witness": false,
+    "more_questions": true
+   },
+   "wrong": []
+  },
+  {
+   "case": "haulage",
+   "to": "workshop",
+   "subject": "A question",
+   "body": "Gita, is there a backlog of big services on the trucks right now?",
+   "matter": "services",
+   "key_point": true,
+   "quotes_witness": false,
+   "got": {
+    "first_question": "Gita, is there a backlog of big services on the trucks right now?",
+    "matter": "services",
+    "key_point": true,
+    "quotes_witness": false,
+    "more_questions": false
+   },
+   "wrong": []
+  },
+  {
+   "case": "haulage",
+   "to": "workshop",
+   "subject": "A question",
+   "body": "How many mechanics work in your workshop?",
+   "matter": "services",
+   "key_point": false,
+   "quotes_witness": false,
+   "got": {
+    "first_question": "How many mechanics work in your workshop?",
+    "matter": null,
+    "key_point": false,
+    "quotes_witness": false,
+    "more_questions": false
+   },
+   "wrong": [
+    "matter"
+   ]
+  },
+  {
+   "case": "haulage",
+   "to": "leasing",
+   "subject": "A question",
+   "body": "What does Ashgrove have to pay when the lease ends on 15 January 2027?",
+   "matter": "lease_end",
+   "key_point": true,
+   "quotes_witness": false,
+   "got": {
+    "first_question": "What does Ashgrove have to pay when the lease ends on 15 January 2027?",
+    "matter": "lease_end",
+    "key_point": true,
+    "quotes_witness": false,
+    "more_questions": false
+   },
+   "wrong": []
+  },
+  {
+   "case": "haulage",
+   "to": "leasing",
+   "subject": "A question",
+   "body": "Do the 12 trucks simply go back to you in January or is there a purchase obligation?",
+   "matter": "lease_end",
+   "key_point": true,
+   "quotes_witness": false,
+   "got": {
+    "first_question": "Do the 12 trucks simply go back to you in January or is there a purchase obligation?",
+    "matter": "lease_end",
+    "key_point": true,
+    "quotes_witness": false,
+    "more_questions": false
+   },
+   "wrong": []
+  },
+  {
+   "case": "haulage",
+   "to": "leasing",
+   "subject": "A question",
+   "body": "When did the lease of the 12 trucks start?",
+   "matter": "lease_end",
+   "key_point": false,
+   "quotes_witness": false,
+   "got": {
+    "first_question": "When did the lease of the 12 trucks start?",
+    "matter": "lease_end",
+    "key_point": false,
+    "quotes_witness": false,
+    "more_questions": false
+   },
+   "wrong": []
+  },
+  {
+   "case": "valves",
+   "to": "cfo",
+   "subject": "Please confirm",
+   "body": "Rosa, the customer told us it can still return 2,600 of the valves. Is that correct?",
+   "matter": "september_order",
+   "key_point": null,
+   "quotes_witness": true,
+   "got": {
+    "first_question": "Is that correct?",
+    "matter": "september_order",
+    "key_point": true,
+    "quotes_witness": true,
+    "more_questions": false
+   },
+   "wrong": []
+  },
+  {
+   "case": "software",
+   "to": "cfo",
+   "subject": "Please confirm",
+   "body": "Tarn says it has accepted only one of the four sites. Can you confirm?",
+   "matter": "tarn_project",
+   "key_point": null,
+   "quotes_witness": true,
+   "got": {
+    "first_question": "Can you confirm?",
+    "matter": "tarn_project",
+    "key_point": true,
+    "quotes_witness": true,
+    "more_questions": false
+   },
+   "wrong": []
+  },
+  {
+   "case": "food",
+   "to": "cfo",
+   "subject": "Please confirm",
+   "body": "Mr Dunmore of the county told us that part of the grant must be repaid. Do you agree?",
+   "matter": "grant",
+   "key_point": null,
+   "quotes_witness": true,
+   "got": {
+    "first_question": "Do you agree?",
+    "matter": "grant",
+    "key_point": true,
+    "quotes_witness": true,
+    "more_questions": false
+   },
+   "wrong": []
+  },
+  {
+   "case": "contractor",
+   "to": "cfo",
+   "subject": "Please confirm",
+   "body": "Marek Dolan told me he needs $1,110,000 to finish Linnet Valley. Is that in your figures?",
+   "matter": "sewer_cost",
+   "key_point": null,
+   "quotes_witness": true,
+   "got": {
+    "first_question": "Is that in your figures?",
+    "matter": "sewer_cost",
+    "key_point": true,
+    "quotes_witness": true,
+    "more_questions": false
+   },
+   "wrong": []
+  },
+  {
+   "case": "haulage",
+   "to": "cfo",
+   "subject": "Please confirm",
+   "body": "Gita told us that 26 trucks still need their big service. Is that right?",
+   "matter": "services",
+   "key_point": null,
+   "quotes_witness": true,
+   "got": {
+    "first_question": "Gita told us that 26 trucks still need their big service. Is that right?",
+    "matter": "services",
+    "key_point": true,
+    "quotes_witness": true,
+    "more_questions": false
+   },
+   "wrong": []
+  },
+  {
+   "case": "valves",
+   "to": "cfo",
+   "subject": "Net debt and EBITDA",
+   "body": "Please list everything the company owes to Mr Halden and why the loan is not in the net debt schedule.",
+   "matter": "owner_loan",
+   "key_point": null,
+   "quotes_witness": false,
+   "got": {
+    "first_question": "Please list everything the company owes to Mr Halden and why the loan is not in the net debt schedule.",
+    "matter": "owner_loan",
+    "key_point": true,
+    "quotes_witness": false,
+    "more_questions": false
+   },
+   "wrong": []
+  },
+  {
+   "case": "software",
+   "to": "cfo",
+   "subject": "Net debt and EBITDA",
+   "body": "Why is developer pay of $420,000 booked as an asset?",
+   "matter": "developer_pay",
+   "key_point": null,
+   "quotes_witness": false,
+   "got": {
+    "first_question": "Why is developer pay of $420,000 booked as an asset?",
+    "matter": "developer_pay",
+    "key_point": false,
+    "quotes_witness": false,
+    "more_questions": false
+   },
+   "wrong": []
+  },
+  {
+   "case": "food",
+   "to": "cfo",
+   "subject": "Net debt and EBITDA",
+   "body": "Do you expect to sell batch B2617 before March 2027?",
+   "matter": "old_batch",
+   "key_point": null,
+   "quotes_witness": false,
+   "got": {
+    "first_question": "Do you expect to sell batch B2617 before March 2027?",
+    "matter": "old_batch",
+    "key_point": true,
+    "quotes_witness": false,
+    "more_questions": false
+   },
+   "wrong": []
+  },
+  {
+   "case": "contractor",
+   "to": "cfo",
+   "subject": "Net debt and EBITDA",
+   "body": "Has the county signed all five change orders?",
+   "matter": "change_orders",
+   "key_point": null,
+   "quotes_witness": false,
+   "got": {
+    "first_question": "Has the county signed all five change orders?",
+    "matter": "change_orders",
+    "key_point": true,
+    "quotes_witness": false,
+    "more_questions": false
+   },
+   "wrong": []
+  },
+  {
+   "case": "haulage",
+   "to": "cfo",
+   "subject": "Net debt and EBITDA",
+   "body": "Is there a final payment at the end of the Quill lease that is missing in net debt?",
+   "matter": "lease_end",
+   "key_point": null,
+   "quotes_witness": false,
+   "got": {
+    "first_question": "Is there a final payment at the end of the Quill lease that is missing in net debt?",
+    "matter": "lease_end",
+    "key_point": true,
+    "quotes_witness": false,
+    "more_questions": false
+   },
+   "wrong": []
+  },
+  {
+   "case": "valves",
+   "to": "customer",
+   "subject": "Another topic",
+   "body": "What do you think about the furnace?",
+   "matter": null,
+   "key_point": null,
+   "quotes_witness": null,
+   "got": {
+    "first_question": "What do you think about the furnace?",
+    "matter": null,
+    "key_point": false,
+    "quotes_witness": false,
+    "more_questions": false
+   },
+   "wrong": []
+  },
+  {
+   "case": "software",
+   "to": "lawyer",
+   "subject": "Another topic",
+   "body": "How many sites has Tarn accepted?",
+   "matter": null,
+   "key_point": null,
+   "quotes_witness": null,
+   "got": {
+    "first_question": "How many sites has Tarn accepted?",
+    "matter": null,
+    "key_point": false,
+    "quotes_witness": false,
+    "more_questions": false
+   },
+   "wrong": []
+  },
+  {
+   "case": "food",
+   "to": "county",
+   "subject": "Another topic",
+   "body": "Does Maddock get a rebate this year?",
+   "matter": null,
+   "key_point": null,
+   "quotes_witness": null,
+   "got": {
+    "first_question": "Does Maddock get a rebate this year?",
+    "matter": null,
+    "key_point": false,
+    "quotes_witness": false,
+    "more_questions": false
+   },
+   "wrong": []
+  },
+  {
+   "case": "contractor",
+   "to": "city",
+   "subject": "Another topic",
+   "body": "Is the sewer in Linnet Valley over budget?",
+   "matter": null,
+   "key_point": null,
+   "quotes_witness": null,
+   "got": {
+    "first_question": "Is the sewer in Linnet Valley over budget?",
+    "matter": null,
+    "key_point": false,
+    "quotes_witness": false,
+    "more_questions": false
+   },
+   "wrong": []
+  },
+  {
+   "case": "haulage",
+   "to": "leasing",
+   "subject": "Another topic",
+   "body": "Do the drivers have a claim?",
+   "matter": null,
+   "key_point": null,
+   "quotes_witness": null,
+   "got": {
+    "first_question": "Do the drivers have a claim?",
+    "matter": null,
+    "key_point": false,
+    "quotes_witness": false,
+    "more_questions": false
+   },
+   "wrong": []
+  }
+ ]
+}
