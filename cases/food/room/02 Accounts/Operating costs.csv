@@ -1,0 +1,111 @@
+Date,Account,Description,Supplier,Amount
+2025-10-31,Energy,Power and gas,Lakeland Power,60800
+2025-10-31,Haulage,Deliveries to supermarkets,Marrow Trucking,75700
+2025-10-31,Insurance,Monthly premium,Fenwick Mutual,17500
+2025-10-31,Laboratory,Food safety tests,Selby Labs,8800
+2025-10-31,Marketing,Shelf displays and samples,Various,33500
+2025-10-31,Other,Sundry,Various,13400
+2025-10-31,Payroll,Payroll run,Staff,314800
+2025-10-31,Rent,Factory and warehouse,Tannery Yard Estates,41600
+2025-10-31,Repairs,Repairs and cleaning,Various,19100
+2025-11-30,Energy,Power and gas,Lakeland Power,58400
+2025-11-30,Haulage,Deliveries to supermarkets,Marrow Trucking,75500
+2025-11-30,Insurance,Monthly premium,Fenwick Mutual,17600
+2025-11-30,Laboratory,Food safety tests,Selby Labs,8600
+2025-11-30,Marketing,Shelf displays and samples,Various,31700
+2025-11-30,Other,Sundry,Various,14600
+2025-11-30,Payroll,Payroll run,Staff,311700
+2025-11-30,Rent,Factory and warehouse,Tannery Yard Estates,43000
+2025-11-30,Repairs,Repairs and cleaning,Various,19000
+2025-12-31,Energy,Power and gas,Lakeland Power,58400
+2025-12-31,Haulage,Deliveries to supermarkets,Marrow Trucking,73000
+2025-12-31,Insurance,Monthly premium,Fenwick Mutual,17600
+2025-12-31,Laboratory,Food safety tests,Selby Labs,9400
+2025-12-31,Marketing,Shelf displays and samples,Various,34200
+2025-12-31,Other,Sundry,Various,14600
+2025-12-31,Payroll,Payroll run,Staff,319300
+2025-12-31,Rent,Factory and warehouse,Tannery Yard Estates,39700
+2025-12-31,Repairs,Repairs and cleaning,Various,19500
+2026-01-31,Energy,Power and gas,Lakeland Power,55700
+2026-01-31,Haulage,Deliveries to supermarkets,Marrow Trucking,73300
+2026-01-31,Insurance,Monthly premium,Fenwick Mutual,17000
+2026-01-31,Laboratory,Food safety tests,Selby Labs,8700
+2026-01-31,Marketing,Shelf displays and samples,Various,32100
+2026-01-31,Other,Sundry,Various,14300
+2026-01-31,Payroll,Payroll run,Staff,334200
+2026-01-31,Rent,Factory and warehouse,Tannery Yard Estates,39000
+2026-01-31,Repairs,Repairs and cleaning,Various,19200
+2026-02-28,Energy,Power and gas,Lakeland Power,55100
+2026-02-28,Haulage,Deliveries to supermarkets,Marrow Trucking,73300
+2026-02-28,Insurance,Monthly premium,Fenwick Mutual,17500
+2026-02-28,Laboratory,Food safety tests,Selby Labs,8800
+2026-02-28,Marketing,Shelf displays and samples,Various,33700
+2026-02-28,Other,Sundry,Various,13900
+2026-02-28,Payroll,Payroll run,Staff,327900
+2026-02-28,Rent,Factory and warehouse,Tannery Yard Estates,41800
+2026-02-28,Repairs,Repairs and cleaning,Various,19300
+2026-03-31,Energy,Power and gas,Lakeland Power,60900
+2026-03-31,Haulage,Deliveries to supermarkets,Marrow Trucking,77100
+2026-03-31,Insurance,Monthly premium,Fenwick Mutual,16700
+2026-03-31,Laboratory,Food safety tests,Selby Labs,9300
+2026-03-31,Marketing,Shelf displays and samples,Various,32200
+2026-03-31,Other,Sundry,Various,13700
+2026-03-31,Payroll,Payroll run,Staff,307800
+2026-03-31,Rent,Factory and warehouse,Tannery Yard Estates,41200
+2026-03-31,Repairs,Repairs and cleaning,Various,18500
+2026-04-14,New range launch,"Recipes, labels and shop tastings",Various,155000
+2026-04-30,Energy,Power and gas,Lakeland Power,56000
+2026-04-30,Haulage,Deliveries to supermarkets,Marrow Trucking,77100
+2026-04-30,Insurance,Monthly premium,Fenwick Mutual,17400
+2026-04-30,Laboratory,Food safety tests,Selby Labs,8700
+2026-04-30,Marketing,Shelf displays and samples,Various,32700
+2026-04-30,Other,Sundry,Various,14200
+2026-04-30,Payroll,Payroll run,Staff,329700
+2026-04-30,Rent,Factory and warehouse,Tannery Yard Estates,42900
+2026-04-30,Repairs,Repairs and cleaning,Various,18900
+2026-05-20,Conveyor fire,"Repair after fire, below the insurance limit",Aster Engineering,67000
+2026-05-31,Energy,Power and gas,Lakeland Power,57800
+2026-05-31,Haulage,Deliveries to supermarkets,Marrow Trucking,75100
+2026-05-31,Insurance,Monthly premium,Fenwick Mutual,16600
+2026-05-31,Laboratory,Food safety tests,Selby Labs,8600
+2026-05-31,Marketing,Shelf displays and samples,Various,32800
+2026-05-31,Other,Sundry,Various,14600
+2026-05-31,Payroll,Payroll run,Staff,320400
+2026-05-31,Rent,Factory and warehouse,Tannery Yard Estates,41500
+2026-05-31,Repairs,Repairs and cleaning,Various,19600
+2026-06-30,Energy,Power and gas,Lakeland Power,59400
+2026-06-30,Haulage,Deliveries to supermarkets,Marrow Trucking,71500
+2026-06-30,Insurance,Monthly premium,Fenwick Mutual,16300
+2026-06-30,Laboratory,Food safety tests,Selby Labs,8900
+2026-06-30,Marketing,Shelf displays and samples,Various,31600
+2026-06-30,Other,Sundry,Various,14700
+2026-06-30,Payroll,Payroll run,Staff,317300
+2026-06-30,Rent,Factory and warehouse,Tannery Yard Estates,42500
+2026-06-30,Repairs,Repairs and cleaning,Various,19000
+2026-07-31,Energy,Power and gas,Lakeland Power,59500
+2026-07-31,Haulage,Deliveries to supermarkets,Marrow Trucking,71200
+2026-07-31,Insurance,Monthly premium,Fenwick Mutual,17800
+2026-07-31,Laboratory,Food safety tests,Selby Labs,9100
+2026-07-31,Marketing,Shelf displays and samples,Various,34400
+2026-07-31,Other,Sundry,Various,14100
+2026-07-31,Payroll,Payroll run,Staff,323400
+2026-07-31,Rent,Factory and warehouse,Tannery Yard Estates,42200
+2026-07-31,Repairs,Repairs and cleaning,Various,19600
+2026-08-31,Energy,Power and gas,Lakeland Power,57400
+2026-08-31,Haulage,Deliveries to supermarkets,Marrow Trucking,76300
+2026-08-31,Insurance,Monthly premium,Fenwick Mutual,17300
+2026-08-31,Laboratory,Food safety tests,Selby Labs,8700
+2026-08-31,Marketing,Shelf displays and samples,Various,31400
+2026-08-31,Other,Sundry,Various,14700
+2026-08-31,Payroll,Payroll run,Staff,328900
+2026-08-31,Rent,Factory and warehouse,Tannery Yard Estates,41700
+2026-08-31,Repairs,Repairs and cleaning,Various,18600
+2026-09-30,Energy,Power and gas,Lakeland Power,56400
+2026-09-30,Haulage,Deliveries to supermarkets,Marrow Trucking,74500
+2026-09-30,Insurance,Monthly premium,Fenwick Mutual,16300
+2026-09-30,Laboratory,Food safety tests,Selby Labs,9400
+2026-09-30,Marketing,Shelf displays and samples,Various,33500
+2026-09-30,Other,Sundry,Various,13700
+2026-09-30,Payroll,Payroll run,Staff,320600
+2026-09-30,Rent,Factory and warehouse,Tannery Yard Estates,41500
+2026-09-30,Repairs,Repairs and cleaning,Various,18700
