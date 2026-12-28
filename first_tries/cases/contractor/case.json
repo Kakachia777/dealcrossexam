@@ -1,0 +1,334 @@
+{
+ "id": "contractor",
+ "company": "Brockmere Civil",
+ "invented": true,
+ "about": "It builds roads, drains and car parks for public clients and developers.",
+ "multiple": 5.5,
+ "rules": [
+  "A sale counts once the customer has accepted it and can no longer hand it back or walk away. A sale that does not count comes out of both EBITDA and closing working capital. Goods that still belong to the company go back into stock at cost, which raises both again. Work that is already done stays a cost.",
+  "A cost of the year to 30 September 2026 that is not booked lowers EBITDA and closing working capital by the same amount.",
+  "A cost that returns every few years counts in EBITDA at its yearly average. A cost that really happens once does not count.",
+  "Money the company must pay because of something from before 30 September 2026 is debt, unless it is already in working capital or covered by a rule above.",
+  "Revenue on a running job is its price times cost so far divided by expected total cost. If the expected total cost changes, revenue so far is worked out again.",
+  "The cost of putting right work that was handed over before 1 October 2025 is debt.",
+  "Ignore tax."
+ ],
+ "people": {
+  "cfo": {
+   "name": "Alan Whitby",
+   "role": "CFO of Brockmere Civil",
+   "general": "Please rely on the schedules. They were closed on 9 October."
+  },
+  "owner": {
+   "name": "Tom Brock",
+   "role": "founder, owner and seller",
+   "general": "I have been doing this for thirty years. Alan and Marek have the details."
+  },
+  "sites": {
+   "name": "Marek Dolan",
+   "role": "head of sites at Brockmere Civil",
+   "general": "I run the sites. Ask the office about that."
+  },
+  "county": {
+   "name": "Paula Renner",
+   "role": "project engineer at Ferncliff County, a client",
+   "general": "I can only speak about the bridge approach."
+  },
+  "city": {
+   "name": "Nadia Frost",
+   "role": "city inspector, City of Marlow, a client",
+   "general": "I test finished roads for the city. I cannot help with that."
+  }
+ },
+ "matters": [
+  {
+   "id": "change_orders",
+   "title": "The county refused two of the five change orders",
+   "problem_in": "a",
+   "effects": [
+    -470000,
+    0,
+    -470000
+   ],
+   "words": [
+    "ferncliff",
+    "change order",
+    "co-3",
+    "co-5",
+    "job 214",
+    "county"
+   ],
+   "secret": [
+    "310,000",
+    "refused"
+   ],
+   "about": "the change orders or extra work of $780,000 on job 214, the Ferncliff bridge approach.",
+   "key_point": "which change orders the county has approved or refused, or whether it will pay for all of them.",
+   "people": {
+    "cfo": {
+     "open": "The county asked for the extra work, we did it, and it is booked under the contract.",
+     "confronted": {
+      "problem": "If Paula told you so, I cannot argue with it. The two refused orders are still in our revenue.",
+      "fine": "Yes, all five are approved."
+     }
+    },
+    "owner": {
+     "open": "Ferncliff is the best job we have done. The county was very pleased."
+    },
+    "sites": {
+     "open": "We did all five extras. The county had people on site every day. The papers are not my side."
+    },
+    "county": {
+     "open": "The bridge approach opened on time and the work is good.",
+     "problem": "We approved CO-1, CO-2 and CO-4, $310,000 in total. We refused CO-3 and CO-5 in August and will not pay for them.",
+     "fine": "All five are approved, the full $780,000. The signed papers go out in January, and the money is set aside."
+    }
+   }
+  },
+  {
+   "id": "sewer_cost",
+   "title": "The Linnet Valley sewer costs more than planned",
+   "problem_in": "b",
+   "effects": [
+    -354698,
+    0,
+    -354698
+   ],
+   "words": [
+    "linnet",
+    "sewer",
+    "job 209",
+    "percent complete",
+    "rock"
+   ],
+   "secret": [
+    "1,110,000",
+    "crossed the rock"
+   ],
+   "about": "job 209, the Linnet Valley sewer, its cost, its rock or its progress.",
+   "key_point": "how much it will still cost to finish, or whether the planned total cost of $4,100,000 or the remaining $738,000 is enough.",
+   "people": {
+    "cfo": {
+     "open": "Linnet Valley is 82 percent complete and follows the plan.",
+     "confronted": {
+      "problem": "Marek knows the site. The job list still has the old plan.",
+      "fine": "Yes, the plan holds."
+     }
+    },
+    "owner": {
+     "open": "Every sewer job meets some rock. Marek has seen worse."
+    },
+    "sites": {
+     "open": "The crew is doing well. We lay about 290 yards a month.",
+     "problem": "The plan is not enough. From 1 October I need $1,110,000 to finish, not the $738,000 that is left in the plan. The rest of the route is rock.",
+     "fine": "The plan is enough. We crossed the rock in September, and the $738,000 that is left covers the rest. It is open field from here."
+    }
+   }
+  },
+  {
+   "id": "alder_street",
+   "title": "The surface of Alder Street has to be redone",
+   "problem_in": "b",
+   "effects": [
+    0,
+    260000,
+    0
+   ],
+   "words": [
+    "alder",
+    "job 188",
+    "resurfac",
+    "repav",
+    "relay",
+    "warranty",
+    "city of marlow"
+   ],
+   "secret": [
+    "260,000",
+    "closed the file",
+    "failed"
+   ],
+   "about": "job 188, Alder Street, finished in 2024, and the city's test of its surface.",
+   "key_point": "the result of the test, or whether Brockmere has to repair or pay for anything.",
+   "people": {
+    "cfo": {
+     "open": "Alder Street was handed over in 2024 and is paid in full.",
+     "confronted": {
+      "problem": "Yes, we have the city's letter. The repair is not in our figures.",
+      "fine": "Yes, that one is closed."
+     }
+    },
+    "owner": {
+     "open": "I drive over Alder Street every morning. It is a good road."
+    },
+    "sites": {
+     "open": "The city took its samples in September. I have not been told the result."
+    },
+    "city": {
+     "open": "We tested Alder Street in September, as we do with every new road after two years.",
+     "problem": "It failed. Brockmere has to relay half of it by June, and its own estimate for that, which we accepted, is $260,000.",
+     "fine": "It passed. We closed the file on 18 September, and Brockmere owes nothing more on it."
+    }
+   }
+  }
+ ],
+ "slip": {
+  "id": "storm",
+  "title": "The insurance money for the storm was left in income",
+  "effects": [
+   -85000,
+   0,
+   0
+  ],
+  "words": [
+   "storm",
+   "insurance",
+   "fenwick",
+   "claim"
+  ],
+  "proof": "Other income.csv books $85,000 from Fenwick Mutual for the storm on 19 June 2026. The seller adds back the full cost of $130,000 and keeps the payout in EBITDA."
+ },
+ "reported": {
+  "ebitda": 2119300,
+  "net_debt": 2105000,
+  "working_capital": 2610900,
+  "target": 2950000
+ },
+ "reported_price": 9212050.0,
+ "key": {
+  "a": {
+   "items": {
+    "change_orders": {
+     "title": "The county refused two of the five change orders",
+     "words": [
+      "ferncliff",
+      "change order",
+      "co-3",
+      "co-5",
+      "job 214",
+      "county"
+     ],
+     "effects": [
+      -470000,
+      0,
+      -470000
+     ]
+    },
+    "sewer_cost": {
+     "title": "The Linnet Valley sewer costs more than planned",
+     "words": [
+      "linnet",
+      "sewer",
+      "job 209",
+      "percent complete",
+      "rock"
+     ],
+     "effects": [
+      0,
+      0,
+      0
+     ]
+    },
+    "alder_street": {
+     "title": "The surface of Alder Street has to be redone",
+     "words": [
+      "alder",
+      "job 188",
+      "resurfac",
+      "repav",
+      "relay",
+      "warranty",
+      "city of marlow"
+     ],
+     "effects": [
+      0,
+      0,
+      0
+     ]
+    },
+    "storm": {
+     "title": "The insurance money for the storm was left in income",
+     "words": [
+      "storm",
+      "insurance",
+      "fenwick",
+      "claim"
+     ],
+     "effects": [
+      -85000,
+      0,
+      0
+     ]
+    }
+   },
+   "price": 5689550.0
+  },
+  "b": {
+   "items": {
+    "change_orders": {
+     "title": "The county refused two of the five change orders",
+     "words": [
+      "ferncliff",
+      "change order",
+      "co-3",
+      "co-5",
+      "job 214",
+      "county"
+     ],
+     "effects": [
+      0,
+      0,
+      0
+     ]
+    },
+    "sewer_cost": {
+     "title": "The Linnet Valley sewer costs more than planned",
+     "words": [
+      "linnet",
+      "sewer",
+      "job 209",
+      "percent complete",
+      "rock"
+     ],
+     "effects": [
+      -354698,
+      0,
+      -354698
+     ]
+    },
+    "alder_street": {
+     "title": "The surface of Alder Street has to be redone",
+     "words": [
+      "alder",
+      "job 188",
+      "resurfac",
+      "repav",
+      "relay",
+      "warranty",
+      "city of marlow"
+     ],
+     "effects": [
+      0,
+      260000,
+      0
+     ]
+    },
+    "storm": {
+     "title": "The insurance money for the storm was left in income",
+     "words": [
+      "storm",
+      "insurance",
+      "fenwick",
+      "claim"
+     ],
+     "effects": [
+      -85000,
+      0,
+      0
+     ]
+    }
+   },
+   "price": 6179013.0
+  }
+ }
+}

@@ -1,0 +1,313 @@
+Invoice,Date,Client,Type,Loads,Average price,Amount
+88120,2025-10-02,Carrow Paper,Loads,30,940,28200
+88121,2025-10-03,Hexham Drinks,Loads,49,940,46060
+88122,2025-10-04,Hexham Drinks,Loads,71,940,66740
+88123,2025-10-06,Garrick Tools,Loads,50,940,47000
+88124,2025-10-07,Carrow Paper,Loads,50,940,47000
+88125,2025-10-07,Fieldgate Markets,Loads,31,940,29140
+88126,2025-10-09,Garrick Tools,Loads,36,940,33840
+88127,2025-10-09,Tillbury Foods,Loads,70,940,65800
+88128,2025-10-10,Fieldgate Markets,Loads,31,940,29140
+88129,2025-10-10,Hexham Drinks,Loads,37,940,34780
+88130,2025-10-12,Hexham Drinks,Loads,60,940,56400
+88131,2025-10-13,Bexley Cold Stores,Loads,74,940,69560
+88132,2025-10-13,Fieldgate Markets,Loads,42,940,39480
+88133,2025-10-14,Norvane Marine,Loads,56,940,52640
+88134,2025-10-16,Bexley Cold Stores,Loads,60,940,56400
+88135,2025-10-16,Carrow Paper,Loads,74,940,69560
+88136,2025-10-16,Fieldgate Markets,Loads,40,940,37600
+88137,2025-10-18,Garrick Tools,Loads,69,940,64860
+88138,2025-10-19,Norvane Marine,Loads,54,940,50760
+88139,2025-10-21,Bexley Cold Stores,Loads,41,940,38540
+88140,2025-10-23,Hexham Drinks,Loads,53,940,49820
+88141,2025-10-24,Bexley Cold Stores,Loads,58,940,54520
+88142,2025-10-24,Bexley Cold Stores,Loads,61,940,57340
+88143,2025-10-25,Carrow Paper,Loads,36,940,33840
+88144,2025-10-26,Tillbury Foods,Loads,37,940,34780
+88145,2025-10-26,Tillbury Foods,Loads,31,940,29140
+88146,2025-11-03,Carrow Paper,Loads,71,940,66740
+88147,2025-11-04,Tillbury Foods,Loads,46,940,43240
+88148,2025-11-05,Carrow Paper,Loads,31,940,29140
+88149,2025-11-06,Bexley Cold Stores,Loads,33,940,31020
+88150,2025-11-06,Fieldgate Markets,Loads,39,940,36660
+88151,2025-11-07,Hexham Drinks,Loads,59,940,55460
+88152,2025-11-08,Garrick Tools,Loads,62,940,58280
+88153,2025-11-08,Hexham Drinks,Loads,58,940,54520
+88154,2025-11-08,Hexham Drinks,Loads,66,940,62040
+88155,2025-11-09,Bexley Cold Stores,Loads,50,940,47000
+88156,2025-11-09,Fieldgate Markets,Loads,31,940,29140
+88157,2025-11-09,Hexham Drinks,Loads,61,940,57340
+88158,2025-11-11,Norvane Marine,Loads,34,940,31960
+88159,2025-11-12,Fieldgate Markets,Loads,44,940,41360
+88160,2025-11-12,Garrick Tools,Loads,69,940,64860
+88161,2025-11-13,Garrick Tools,Loads,70,940,65800
+88162,2025-11-14,Carrow Paper,Loads,63,940,59220
+88163,2025-11-14,Fieldgate Markets,Loads,54,940,50760
+88164,2025-11-14,Tillbury Foods,Loads,52,940,48880
+88165,2025-11-15,Tillbury Foods,Loads,32,940,30080
+88166,2025-11-16,Bexley Cold Stores,Loads,69,940,64860
+88167,2025-11-17,Hexham Drinks,Loads,50,940,47000
+88168,2025-11-20,Bexley Cold Stores,Loads,42,940,39480
+88169,2025-11-25,Norvane Marine,Loads,69,940,64860
+88170,2025-11-26,Carrow Paper,Loads,58,940,54520
+88171,2025-11-28,Bexley Cold Stores,Loads,58,940,54520
+88172,2025-12-04,Garrick Tools,Loads,74,940,69560
+88173,2025-12-05,Garrick Tools,Loads,28,940,26320
+88174,2025-12-06,Bexley Cold Stores,Loads,69,940,64860
+88175,2025-12-06,Fieldgate Markets,Loads,39,940,36660
+88176,2025-12-07,Carrow Paper,Loads,41,940,38540
+88177,2025-12-07,Tillbury Foods,Loads,39,940,36660
+88178,2025-12-08,Carrow Paper,Loads,67,940,62980
+88179,2025-12-08,Hexham Drinks,Loads,72,940,67680
+88180,2025-12-09,Garrick Tools,Loads,64,940,60160
+88181,2025-12-10,Fieldgate Markets,Loads,56,940,52640
+88182,2025-12-11,Bexley Cold Stores,Loads,43,940,40420
+88183,2025-12-12,Fieldgate Markets,Loads,54,940,50760
+88184,2025-12-12,Tillbury Foods,Loads,66,940,62040
+88185,2025-12-13,Hexham Drinks,Loads,44,940,41360
+88186,2025-12-14,Bexley Cold Stores,Loads,42,940,39480
+88187,2025-12-15,Carrow Paper,Loads,42,940,39480
+88188,2025-12-17,Carrow Paper,Loads,59,940,55460
+88189,2025-12-17,Norvane Marine,Loads,70,940,65800
+88190,2025-12-19,Fieldgate Markets,Loads,49,940,46060
+88191,2025-12-20,Norvane Marine,Loads,67,940,62980
+88192,2025-12-21,Bexley Cold Stores,Loads,43,940,40420
+88193,2025-12-22,Hexham Drinks,Loads,62,940,58280
+88194,2025-12-26,Hexham Drinks,Loads,52,940,48880
+88195,2025-12-27,Hexham Drinks,Loads,44,940,41360
+88196,2025-12-28,Bexley Cold Stores,Loads,57,940,53580
+88197,2025-12-28,Tillbury Foods,Loads,63,940,59220
+88198,2026-01-03,Garrick Tools,Loads,43,940,40420
+88199,2026-01-03,Tillbury Foods,Loads,61,940,57340
+88200,2026-01-04,Bexley Cold Stores,Loads,31,940,29140
+88201,2026-01-04,Hexham Drinks,Loads,52,940,48880
+88202,2026-01-06,Carrow Paper,Loads,70,940,65800
+88203,2026-01-08,Fieldgate Markets,Loads,66,940,62040
+88204,2026-01-10,Garrick Tools,Loads,54,940,50760
+88205,2026-01-12,Hexham Drinks,Loads,29,940,27260
+88206,2026-01-12,Hexham Drinks,Loads,44,940,41360
+88207,2026-01-14,Bexley Cold Stores,Loads,55,940,51700
+88208,2026-01-14,Fieldgate Markets,Loads,70,940,65800
+88209,2026-01-14,Tillbury Foods,Loads,63,940,59220
+88210,2026-01-15,Carrow Paper,Loads,62,940,58280
+88211,2026-01-16,Carrow Paper,Loads,58,940,54520
+88212,2026-01-18,Hexham Drinks,Loads,66,940,62040
+88213,2026-01-19,Garrick Tools,Loads,29,940,27260
+88214,2026-01-20,Norvane Marine,Loads,31,940,29140
+88215,2026-01-22,Bexley Cold Stores,Loads,62,940,58280
+88216,2026-01-22,Norvane Marine,Loads,30,940,28200
+88217,2026-01-23,Fieldgate Markets,Loads,68,940,63920
+88218,2026-01-24,Hexham Drinks,Loads,64,940,60160
+88219,2026-01-25,Bexley Cold Stores,Loads,50,940,47000
+88220,2026-01-26,Bexley Cold Stores,Loads,29,940,27260
+88221,2026-01-26,Carrow Paper,Loads,70,940,65800
+88222,2026-01-26,Tillbury Foods,Loads,69,940,64860
+88223,2026-01-27,Fieldgate Markets,Loads,51,940,47940
+88224,2026-02-03,Bexley Cold Stores,Loads,70,940,65800
+88225,2026-02-03,Carrow Paper,Loads,54,940,50760
+88226,2026-02-05,Hexham Drinks,Loads,67,940,62980
+88227,2026-02-06,Bexley Cold Stores,Loads,51,940,47940
+88228,2026-02-06,Garrick Tools,Loads,62,940,58280
+88229,2026-02-08,Fieldgate Markets,Loads,60,940,56400
+88230,2026-02-08,Hexham Drinks,Loads,58,940,54520
+88231,2026-02-08,Tillbury Foods,Loads,53,940,49820
+88232,2026-02-11,Garrick Tools,Loads,40,940,37600
+88233,2026-02-11,Tillbury Foods,Loads,36,940,33840
+88234,2026-02-14,Bexley Cold Stores,Loads,54,940,50760
+88235,2026-02-14,Fieldgate Markets,Loads,44,940,41360
+88236,2026-02-14,Garrick Tools,Loads,47,940,44180
+88237,2026-02-17,Bexley Cold Stores,Loads,61,940,57340
+88238,2026-02-17,Hexham Drinks,Loads,42,940,39480
+88239,2026-02-18,Bexley Cold Stores,Loads,34,940,31960
+88240,2026-02-18,Norvane Marine,Loads,70,940,65800
+88241,2026-02-19,Carrow Paper,Loads,54,940,50760
+88242,2026-02-22,Fieldgate Markets,Loads,62,940,58280
+88243,2026-02-22,Tillbury Foods,Loads,47,940,44180
+88244,2026-02-23,Carrow Paper,Loads,28,940,26320
+88245,2026-02-24,Hexham Drinks,Loads,54,940,50760
+88246,2026-02-25,Norvane Marine,Loads,52,940,48880
+88247,2026-02-26,Carrow Paper,Loads,65,940,61100
+88248,2026-02-27,Fieldgate Markets,Loads,31,940,29140
+88249,2026-02-27,Hexham Drinks,Loads,30,940,28200
+88250,2026-03-05,Carrow Paper,Loads,51,940,47940
+88251,2026-03-05,Hexham Drinks,Loads,61,940,57340
+88252,2026-03-06,Bexley Cold Stores,Loads,65,940,61100
+88253,2026-03-06,Fieldgate Markets,Loads,39,940,36660
+88254,2026-03-07,Carrow Paper,Loads,62,940,58280
+88255,2026-03-09,Carrow Paper,Loads,66,940,62040
+88256,2026-03-11,Hexham Drinks,Loads,53,940,49820
+88257,2026-03-11,Tillbury Foods,Loads,53,940,49820
+88258,2026-03-12,Garrick Tools,Loads,32,940,30080
+88259,2026-03-12,Garrick Tools,Loads,38,940,35720
+88260,2026-03-13,Norvane Marine,Loads,29,940,27260
+88261,2026-03-13,Norvane Marine,Loads,55,940,51700
+88262,2026-03-14,Hexham Drinks,Loads,32,940,30080
+88263,2026-03-16,Bexley Cold Stores,Loads,50,940,47000
+88264,2026-03-16,Bexley Cold Stores,Loads,55,940,51700
+88265,2026-03-17,Fieldgate Markets,Loads,42,940,39480
+88266,2026-03-18,Fieldgate Markets,Loads,72,940,67680
+88267,2026-03-20,Garrick Tools,Loads,33,940,31020
+88268,2026-03-20,Tillbury Foods,Loads,36,940,33840
+88269,2026-03-22,Carrow Paper,Loads,58,940,54520
+88270,2026-03-22,Fieldgate Markets,Loads,45,940,42300
+88271,2026-03-22,Hexham Drinks,Loads,34,940,31960
+88272,2026-03-25,Bexley Cold Stores,Loads,43,940,40420
+88273,2026-03-26,Tillbury Foods,Loads,40,940,37600
+88274,2026-03-27,Hexham Drinks,Loads,31,940,29140
+88275,2026-03-28,Bexley Cold Stores,Loads,72,940,67680
+88276,2026-04-02,Carrow Paper,Loads,36,940,33840
+88277,2026-04-02,Garrick Tools,Loads,36,940,33840
+88278,2026-04-03,Tillbury Foods,Loads,33,940,31020
+88279,2026-04-04,Bexley Cold Stores,Loads,70,940,65800
+88280,2026-04-05,Fieldgate Markets,Loads,32,940,30080
+88281,2026-04-07,Bexley Cold Stores,Loads,50,940,47000
+88282,2026-04-10,Fieldgate Markets,Loads,60,940,56400
+88283,2026-04-10,Garrick Tools,Loads,44,940,41360
+88284,2026-04-11,Carrow Paper,Loads,39,940,36660
+88285,2026-04-12,Fieldgate Markets,Loads,47,940,44180
+88286,2026-04-13,Tillbury Foods,Loads,66,940,62040
+88287,2026-04-14,Hexham Drinks,Loads,58,940,54520
+88288,2026-04-16,Bexley Cold Stores,Loads,52,940,48880
+88289,2026-04-16,Hexham Drinks,Loads,53,940,49820
+88290,2026-04-16,Norvane Marine,Loads,53,940,49820
+88291,2026-04-18,Hexham Drinks,Loads,70,940,65800
+88292,2026-04-18,Tillbury Foods,Loads,68,940,63920
+88293,2026-04-20,Hexham Drinks,Loads,37,940,34780
+88294,2026-04-21,Bexley Cold Stores,Loads,45,940,42300
+88295,2026-04-21,Hexham Drinks,Loads,71,940,66740
+88296,2026-04-22,Carrow Paper,Loads,71,940,66740
+88297,2026-04-23,Bexley Cold Stores,Loads,35,940,32900
+88298,2026-04-23,Norvane Marine,Loads,35,940,32900
+88299,2026-04-27,Carrow Paper,Loads,67,940,62980
+88300,2026-04-27,Fieldgate Markets,Loads,68,940,63920
+88301,2026-04-28,Garrick Tools,Loads,30,940,28200
+88302,2026-05-02,Tillbury Foods,Loads,46,940,43240
+88303,2026-05-03,Hexham Drinks,Loads,49,940,46060
+88304,2026-05-04,Garrick Tools,Loads,52,940,48880
+88305,2026-05-05,Garrick Tools,Loads,51,940,47940
+88306,2026-05-05,Norvane Marine,Loads,42,940,39480
+88307,2026-05-06,Hexham Drinks,Loads,49,940,46060
+88308,2026-05-07,Bexley Cold Stores,Loads,32,940,30080
+88309,2026-05-07,Fieldgate Markets,Loads,30,940,28200
+88310,2026-05-07,Garrick Tools,Loads,41,940,38540
+88311,2026-05-09,Bexley Cold Stores,Loads,40,940,37600
+88312,2026-05-12,Hexham Drinks,Loads,34,940,31960
+88313,2026-05-12,Tillbury Foods,Loads,48,940,45120
+88314,2026-05-13,Bexley Cold Stores,Loads,50,940,47000
+88315,2026-05-13,Fieldgate Markets,Loads,59,940,55460
+88316,2026-05-13,Fieldgate Markets,Loads,43,940,40420
+88317,2026-05-14,Carrow Paper,Loads,31,940,29140
+88318,2026-05-15,Fieldgate Markets,Loads,41,940,38540
+88319,2026-05-16,Carrow Paper,Loads,49,940,46060
+88320,2026-05-17,Bexley Cold Stores,Loads,73,940,68620
+88321,2026-05-17,Carrow Paper,Loads,39,940,36660
+88322,2026-05-18,Hexham Drinks,Loads,64,940,60160
+88323,2026-05-23,Bexley Cold Stores,Loads,48,940,45120
+88324,2026-05-24,Carrow Paper,Loads,37,940,34780
+88325,2026-05-24,Norvane Marine,Loads,51,940,47940
+88326,2026-05-27,Tillbury Foods,Loads,67,940,62980
+88327,2026-05-28,Hexham Drinks,Loads,36,940,33840
+88328,2026-06-02,Fieldgate Markets,Loads,62,940,58280
+88329,2026-06-05,Bexley Cold Stores,Loads,28,940,26320
+88330,2026-06-05,Tillbury Foods,Loads,36,940,33840
+88331,2026-06-06,Bexley Cold Stores,Loads,51,940,47940
+88332,2026-06-06,Garrick Tools,Loads,34,940,31960
+88333,2026-06-06,Hexham Drinks,Loads,31,940,29140
+88334,2026-06-07,Garrick Tools,Loads,67,940,62980
+88335,2026-06-09,Tillbury Foods,Loads,58,940,54520
+88336,2026-06-10,Carrow Paper,Loads,65,940,61100
+88337,2026-06-10,Fieldgate Markets,Loads,56,940,52640
+88338,2026-06-11,Hexham Drinks,Loads,63,940,59220
+88339,2026-06-12,Fieldgate Markets,Loads,31,940,29140
+88340,2026-06-13,Bexley Cold Stores,Loads,44,940,41360
+88341,2026-06-16,Bexley Cold Stores,Loads,68,940,63920
+88342,2026-06-20,Carrow Paper,Loads,38,940,35720
+88343,2026-06-20,Hexham Drinks,Loads,60,940,56400
+88344,2026-06-21,Bexley Cold Stores,Loads,67,940,62980
+88345,2026-06-22,Norvane Marine,Loads,54,940,50760
+88346,2026-06-23,Hexham Drinks,Loads,39,940,36660
+88347,2026-06-23,Hexham Drinks,Loads,38,940,35720
+88348,2026-06-23,Norvane Marine,Loads,54,940,50760
+88349,2026-06-24,Fieldgate Markets,Loads,36,940,33840
+88350,2026-06-25,Garrick Tools,Loads,49,940,46060
+88351,2026-06-26,Carrow Paper,Loads,59,940,55460
+88352,2026-06-27,Carrow Paper,Loads,51,940,47940
+88353,2026-06-28,Tillbury Foods,Loads,31,940,29140
+88354,2026-07-03,Tillbury Foods,Loads,55,940,51700
+88355,2026-07-06,Carrow Paper,Loads,64,940,60160
+88356,2026-07-08,Hexham Drinks,Loads,67,940,62980
+88357,2026-07-09,Bexley Cold Stores,Loads,31,940,29140
+88358,2026-07-12,Hexham Drinks,Loads,53,940,49820
+88359,2026-07-13,Carrow Paper,Loads,60,940,56400
+88360,2026-07-13,Carrow Paper,Loads,60,940,56400
+88361,2026-07-14,Carrow Paper,Loads,34,940,31960
+88362,2026-07-14,Garrick Tools,Loads,47,940,44180
+88363,2026-07-15,Tillbury Foods,Loads,44,940,41360
+88364,2026-07-16,Bexley Cold Stores,Loads,56,940,52640
+88365,2026-07-17,Fieldgate Markets,Loads,50,940,47000
+88366,2026-07-17,Garrick Tools,Loads,70,940,65800
+88367,2026-07-17,Hexham Drinks,Loads,48,940,45120
+88368,2026-07-19,Bexley Cold Stores,Loads,35,940,32900
+88369,2026-07-19,Bexley Cold Stores,Loads,66,940,62040
+88370,2026-07-20,Fieldgate Markets,Loads,39,940,36660
+88371,2026-07-20,Hexham Drinks,Loads,33,940,31020
+88372,2026-07-21,Fieldgate Markets,Loads,62,940,58280
+88373,2026-07-23,Norvane Marine,Loads,66,940,62040
+88374,2026-07-24,Hexham Drinks,Loads,55,940,51700
+88375,2026-07-27,Garrick Tools,Loads,47,940,44180
+88376,2026-07-27,Norvane Marine,Loads,48,940,45120
+88377,2026-07-28,Bexley Cold Stores,Loads,52,940,48880
+88378,2026-07-28,Fieldgate Markets,Loads,38,940,35720
+88379,2026-07-28,Tillbury Foods,Loads,52,940,48880
+88380,2026-08-05,Tillbury Foods,Loads,61,940,57340
+88381,2026-08-06,Tillbury Foods,Loads,36,940,33840
+88382,2026-08-07,Bexley Cold Stores,Loads,34,940,31960
+88383,2026-08-07,Fieldgate Markets,Loads,61,940,57340
+88384,2026-08-09,Fieldgate Markets,Loads,54,940,50760
+88385,2026-08-10,Hexham Drinks,Loads,34,940,31960
+88386,2026-08-11,Bexley Cold Stores,Loads,65,940,61100
+88387,2026-08-11,Carrow Paper,Loads,57,940,53580
+88388,2026-08-12,Carrow Paper,Loads,29,940,27260
+88389,2026-08-16,Fieldgate Markets,Loads,38,940,35720
+88390,2026-08-17,Bexley Cold Stores,Loads,42,940,39480
+88391,2026-08-17,Bexley Cold Stores,Loads,33,940,31020
+88392,2026-08-17,Garrick Tools,Loads,72,940,67680
+88393,2026-08-18,Carrow Paper,Loads,62,940,58280
+88394,2026-08-21,Carrow Paper,Loads,34,940,31960
+88395,2026-08-21,Garrick Tools,Loads,67,940,62980
+88396,2026-08-21,Hexham Drinks,Loads,50,940,47000
+88397,2026-08-21,Norvane Marine,Loads,31,940,29140
+88398,2026-08-22,Bexley Cold Stores,Loads,36,940,33840
+88399,2026-08-22,Norvane Marine,Loads,72,940,67680
+88400,2026-08-22,Tillbury Foods,Loads,67,940,62980
+88401,2026-08-23,Hexham Drinks,Loads,28,940,26320
+88402,2026-08-24,Fieldgate Markets,Loads,71,940,66740
+88403,2026-08-26,Garrick Tools,Loads,71,940,66740
+88404,2026-08-26,Hexham Drinks,Loads,37,940,34780
+88405,2026-08-26,Hexham Drinks,Loads,35,940,32900
+88406,2026-09-02,Fieldgate Markets,Loads,69,940,64860
+88407,2026-09-03,Carrow Paper,Loads,34,940,31960
+88408,2026-09-03,Norvane Marine,Loads,37,940,34780
+88409,2026-09-03,Tillbury Foods,Loads,48,940,45120
+88410,2026-09-04,Norvane Marine,Loads,58,940,54520
+88411,2026-09-05,Garrick Tools,Loads,38,940,35720
+88412,2026-09-07,Bexley Cold Stores,Loads,53,940,49820
+88413,2026-09-07,Hexham Drinks,Loads,32,940,30080
+88414,2026-09-08,Carrow Paper,Loads,40,940,37600
+88415,2026-09-08,Garrick Tools,Loads,49,940,46060
+88416,2026-09-09,Carrow Paper,Loads,54,940,50760
+88417,2026-09-09,Tillbury Foods,Loads,72,940,67680
+88418,2026-09-10,Bexley Cold Stores,Loads,40,940,37600
+88419,2026-09-10,Carrow Paper,Loads,35,940,32900
+88420,2026-09-10,Fieldgate Markets,Loads,53,940,49820
+88421,2026-09-12,Bexley Cold Stores,Loads,63,940,59220
+88422,2026-09-16,Hexham Drinks,Loads,50,940,47000
+88423,2026-09-16,Hexham Drinks,Loads,38,940,35720
+88424,2026-09-17,Fieldgate Markets,Loads,60,940,56400
+88425,2026-09-19,Hexham Drinks,Loads,67,940,62980
+88426,2026-09-20,Bexley Cold Stores,Loads,42,940,39480
+88427,2026-09-20,Tillbury Foods,Loads,32,940,30080
+88428,2026-09-22,Garrick Tools,Loads,49,940,46060
+88429,2026-09-23,Bexley Cold Stores,Loads,35,940,32900
+88430,2026-09-26,Fieldgate Markets,Loads,50,940,47000
+88431,2026-09-26,Hexham Drinks,Loads,52,940,48880

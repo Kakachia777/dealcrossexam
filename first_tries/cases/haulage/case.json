@@ -1,0 +1,320 @@
+{
+ "id": "haulage",
+ "company": "Ashgrove Haulage",
+ "invented": true,
+ "about": "It carries goods for seven clients with 47 trucks from one depot.",
+ "multiple": 5.0,
+ "rules": [
+  "A sale counts once the customer has accepted it and can no longer hand it back or walk away. A sale that does not count comes out of both EBITDA and closing working capital. Goods that still belong to the company go back into stock at cost, which raises both again. Work that is already done stays a cost.",
+  "A cost of the year to 30 September 2026 that is not booked lowers EBITDA and closing working capital by the same amount.",
+  "A cost that returns every few years counts in EBITDA at its yearly average. A cost that really happens once does not count.",
+  "Money the company must pay because of something from before 30 September 2026 is debt, unless it is already in working capital or covered by a rule above.",
+  "Profit from selling trucks or machines is not part of EBITDA.",
+  "Upkeep that was due in the year and was put off counts as a cost of the year. It lowers EBITDA only.",
+  "A payment that falls due at the end of a loan or lease is debt. Monthly lease payments are a running cost.",
+  "Ignore tax."
+ ],
+ "people": {
+  "cfo": {
+   "name": "Diane Mercer",
+   "role": "CFO of Ashgrove Haulage",
+   "general": "Everything we have on that is in the data room."
+  },
+  "owner": {
+   "name": "Frank Ashgrove",
+   "role": "founder, owner and seller",
+   "general": "I started with one truck. Diane does the figures."
+  },
+  "workshop": {
+   "name": "Gita Varma",
+   "role": "workshop manager of Ashgrove Haulage",
+   "general": "I repair trucks. I do not know about that."
+  },
+  "drivers": {
+   "name": "Sean Mulgrew",
+   "role": "elected representative of the drivers at Ashgrove Haulage",
+   "general": "I speak for the drivers. I cannot help with that."
+  },
+  "leasing": {
+   "name": "Howard Quill",
+   "role": "account manager at Quill Leasing",
+   "general": "I can only speak about the 12 leased trucks."
+  }
+ },
+ "matters": [
+  {
+   "id": "driver_claim",
+   "title": "The drivers are owed pay for waiting hours",
+   "problem_in": "b",
+   "effects": [
+    -315000,
+    0,
+    -315000
+   ],
+   "words": [
+    "driver",
+    "waiting",
+    "mulgrew",
+    "back pay"
+   ],
+   "secret": [
+    "7,500",
+    "dropped"
+   ],
+   "about": "the drivers' claim or talks about pay for waiting hours.",
+   "key_point": "how the talks ended, or whether the drivers are owed or will be paid anything for the past.",
+   "people": {
+    "cfo": {
+     "open": "Drivers are paid by the hour under the agreement in the data room, and wages are paid up to September.",
+     "confronted": {
+      "problem": "Yes, that was signed in September. It is not booked yet.",
+      "fine": "Yes, the talks are finished and there is nothing to pay."
+     }
+    },
+    "owner": {
+     "open": "I know every driver by name. We sort things out over coffee."
+    },
+    "drivers": {
+     "open": "We had talks with Diane over the summer. The new rota is better for everybody.",
+     "problem": "We signed on 22 September. Each of the 42 drivers gets $7,500 for the waiting hours of the year to 30 September, paid in January.",
+     "fine": "We dropped the claim when the new rota came in. Nobody is owed anything for the past, and we signed that on 22 September."
+    }
+   }
+  },
+  {
+   "id": "services",
+   "title": "Big services that were due in the summer were put off",
+   "problem_in": "a",
+   "effects": [
+    -221000,
+    0,
+    0
+   ],
+   "words": [
+    "workshop",
+    "service",
+    "maintenance"
+   ],
+   "secret": [
+    "8,500",
+    "26 trucks",
+    "put off"
+   ],
+   "about": "the lower workshop cost since July 2026, or the services of the trucks.",
+   "key_point": "why the cost fell, whether services that were due have been skipped or done, or what is still to be done.",
+   "people": {
+    "cfo": {
+     "open": "Workshop costs came down because the fleet is younger since we sold the old trucks.",
+     "confronted": {
+      "problem": "Then Gita has told you. The board wanted lower costs before the sale.",
+      "fine": "Yes, as I said, nothing is open."
+     }
+    },
+    "owner": {
+     "open": "Gita runs a tight workshop. The trucks look better than ever."
+    },
+    "workshop": {
+     "open": "We have three mechanics and do most of the work ourselves.",
+     "problem": "We put off the big service on 26 trucks that was due between July and September. At $8,500 each it still has to be done.",
+     "fine": "Every service that was due has been done. Since July the maker services the newer trucks under a plan that came with the purchase price, so we have less to do."
+    }
+   }
+  },
+  {
+   "id": "lease_end",
+   "title": "A last payment is due for the leased trucks",
+   "problem_in": "b",
+   "effects": [
+    0,
+    264000,
+    0
+   ],
+   "words": [
+    "lease",
+    "leasing",
+    "quill",
+    "balloon",
+    "t41"
+   ],
+   "secret": [
+    "22,000",
+    "returns the trucks"
+   ],
+   "about": "the lease of 12 trucks from Quill Leasing that ends on 15 January 2027.",
+   "key_point": "what the company has to pay or do when the lease ends.",
+   "people": {
+    "cfo": {
+     "open": "The 12 leased trucks are paid by the month, and the payments are in our costs.",
+     "confronted": {
+      "problem": "Yes, that is in the letter. We did not put it in the schedule.",
+      "fine": "Yes, there is nothing to pay at the end."
+     }
+    },
+    "owner": {
+     "open": "Quill has always been fair to us."
+    },
+    "workshop": {
+     "open": "The leased trucks are in good shape. What was signed with Quill I do not know."
+    },
+    "leasing": {
+     "open": "The lease started in January 2023, and all monthly payments have arrived on time.",
+     "problem": "Under the letter Ashgrove has to buy the trucks at the end. That is a last payment of $22,000 for each of the 12 trucks on 15 January 2027.",
+     "fine": "Under the letter Ashgrove returns the trucks on 15 January 2027 and pays nothing more. We have already inspected them, and there is nothing to repair."
+    }
+   }
+  }
+ ],
+ "slip": {
+  "id": "trucks_sold",
+  "title": "The profit from five sold trucks is in EBITDA",
+  "effects": [
+   -164000,
+   0,
+   0
+  ],
+  "words": [
+   "sold",
+   "sale of",
+   "disposal",
+   "t07",
+   "gain",
+   "book value"
+  ],
+  "proof": "Other income.csv books $164,000 on 22 May 2026 for five trucks. Trucks sold.xlsx shows the same amount as price above book value."
+ },
+ "reported": {
+  "ebitda": 1750700,
+  "net_debt": 3550000,
+  "working_capital": 316500,
+  "target": 550000
+ },
+ "reported_price": 4970000.0,
+ "key": {
+  "a": {
+   "items": {
+    "driver_claim": {
+     "title": "The drivers are owed pay for waiting hours",
+     "words": [
+      "driver",
+      "waiting",
+      "mulgrew",
+      "back pay"
+     ],
+     "effects": [
+      0,
+      0,
+      0
+     ]
+    },
+    "services": {
+     "title": "Big services that were due in the summer were put off",
+     "words": [
+      "workshop",
+      "service",
+      "maintenance"
+     ],
+     "effects": [
+      -221000,
+      0,
+      0
+     ]
+    },
+    "lease_end": {
+     "title": "A last payment is due for the leased trucks",
+     "words": [
+      "lease",
+      "leasing",
+      "quill",
+      "balloon",
+      "t41"
+     ],
+     "effects": [
+      0,
+      0,
+      0
+     ]
+    },
+    "trucks_sold": {
+     "title": "The profit from five sold trucks is in EBITDA",
+     "words": [
+      "sold",
+      "sale of",
+      "disposal",
+      "t07",
+      "gain",
+      "book value"
+     ],
+     "effects": [
+      -164000,
+      0,
+      0
+     ]
+    }
+   },
+   "price": 3045000.0
+  },
+  "b": {
+   "items": {
+    "driver_claim": {
+     "title": "The drivers are owed pay for waiting hours",
+     "words": [
+      "driver",
+      "waiting",
+      "mulgrew",
+      "back pay"
+     ],
+     "effects": [
+      -315000,
+      0,
+      -315000
+     ]
+    },
+    "services": {
+     "title": "Big services that were due in the summer were put off",
+     "words": [
+      "workshop",
+      "service",
+      "maintenance"
+     ],
+     "effects": [
+      0,
+      0,
+      0
+     ]
+    },
+    "lease_end": {
+     "title": "A last payment is due for the leased trucks",
+     "words": [
+      "lease",
+      "leasing",
+      "quill",
+      "balloon",
+      "t41"
+     ],
+     "effects": [
+      0,
+      264000,
+      0
+     ]
+    },
+    "trucks_sold": {
+     "title": "The profit from five sold trucks is in EBITDA",
+     "words": [
+      "sold",
+      "sale of",
+      "disposal",
+      "t07",
+      "gain",
+      "book value"
+     ],
+     "effects": [
+      -164000,
+      0,
+      0
+     ]
+    }
+   },
+   "price": 1996000.0
+  }
+ }
+}

@@ -1,0 +1,99 @@
+Date,Account,Description,Supplier,Amount
+2025-10-31,Depot,Rent and running costs,Tannery Yard Estates,36500
+2025-10-31,Insurance,Fleet policy,Fenwick Mutual,47000
+2025-10-31,Other,Sundry,Various,11800
+2025-10-31,"Payroll, office",Payroll run,Staff,88900
+2025-10-31,Tolls,Tolls and permits,Various,39500
+2025-10-31,Truck leases,"12 trucks, monthly payment",Quill Leasing,31200
+2025-10-31,Tyres,Tyres,Lomond Tyres,28200
+2025-10-31,Workshop,Services and repairs,Own workshop,66000
+2025-11-30,Depot,Rent and running costs,Tannery Yard Estates,36500
+2025-11-30,Insurance,Fleet policy,Fenwick Mutual,46000
+2025-11-30,Other,Sundry,Various,12000
+2025-11-30,"Payroll, office",Payroll run,Staff,86000
+2025-11-30,Tolls,Tolls and permits,Various,37600
+2025-11-30,Truck leases,"12 trucks, monthly payment",Quill Leasing,31200
+2025-11-30,Tyres,Tyres,Lomond Tyres,29800
+2025-11-30,Workshop,Services and repairs,Own workshop,68600
+2025-12-31,Depot,Rent and running costs,Tannery Yard Estates,37200
+2025-12-31,Insurance,Fleet policy,Fenwick Mutual,46500
+2025-12-31,Other,Sundry,Various,11900
+2025-12-31,"Payroll, office",Payroll run,Staff,84000
+2025-12-31,Tolls,Tolls and permits,Various,36100
+2025-12-31,Truck leases,"12 trucks, monthly payment",Quill Leasing,31200
+2025-12-31,Tyres,Tyres,Lomond Tyres,30200
+2025-12-31,Workshop,Services and repairs,Own workshop,71200
+2026-01-20,New dispatch system,Setup and training,Pellworth Systems,74000
+2026-01-31,Depot,Rent and running costs,Tannery Yard Estates,37100
+2026-01-31,Insurance,Fleet policy,Fenwick Mutual,46400
+2026-01-31,Other,Sundry,Various,11700
+2026-01-31,"Payroll, office",Payroll run,Staff,89700
+2026-01-31,Tolls,Tolls and permits,Various,36400
+2026-01-31,Truck leases,"12 trucks, monthly payment",Quill Leasing,31200
+2026-01-31,Tyres,Tyres,Lomond Tyres,29600
+2026-01-31,Workshop,Services and repairs,Own workshop,65000
+2026-02-28,Depot,Rent and running costs,Tannery Yard Estates,36200
+2026-02-28,Insurance,Fleet policy,Fenwick Mutual,46900
+2026-02-28,Other,Sundry,Various,11600
+2026-02-28,"Payroll, office",Payroll run,Staff,90300
+2026-02-28,Tolls,Tolls and permits,Various,38000
+2026-02-28,Truck leases,"12 trucks, monthly payment",Quill Leasing,31200
+2026-02-28,Tyres,Tyres,Lomond Tyres,28500
+2026-02-28,Workshop,Services and repairs,Own workshop,70200
+2026-03-11,"Accident, truck 31",Own share of the damage,Fenwick Mutual,50000
+2026-03-31,Depot,Rent and running costs,Tannery Yard Estates,35900
+2026-03-31,Insurance,Fleet policy,Fenwick Mutual,45200
+2026-03-31,Other,Sundry,Various,12300
+2026-03-31,"Payroll, office",Payroll run,Staff,84500
+2026-03-31,Tolls,Tolls and permits,Various,39200
+2026-03-31,Truck leases,"12 trucks, monthly payment",Quill Leasing,31200
+2026-03-31,Tyres,Tyres,Lomond Tyres,27700
+2026-03-31,Workshop,Services and repairs,Own workshop,68700
+2026-04-30,Depot,Rent and running costs,Tannery Yard Estates,37700
+2026-04-30,Insurance,Fleet policy,Fenwick Mutual,44500
+2026-04-30,Other,Sundry,Various,12300
+2026-04-30,"Payroll, office",Payroll run,Staff,88300
+2026-04-30,Tolls,Tolls and permits,Various,36700
+2026-04-30,Truck leases,"12 trucks, monthly payment",Quill Leasing,31200
+2026-04-30,Tyres,Tyres,Lomond Tyres,30300
+2026-04-30,Workshop,Services and repairs,Own workshop,65700
+2026-05-31,Depot,Rent and running costs,Tannery Yard Estates,34300
+2026-05-31,Insurance,Fleet policy,Fenwick Mutual,43900
+2026-05-31,Other,Sundry,Various,12200
+2026-05-31,"Payroll, office",Payroll run,Staff,86100
+2026-05-31,Tolls,Tolls and permits,Various,38300
+2026-05-31,Truck leases,"12 trucks, monthly payment",Quill Leasing,31200
+2026-05-31,Tyres,Tyres,Lomond Tyres,30300
+2026-05-31,Workshop,Services and repairs,Own workshop,68900
+2026-06-30,Depot,Rent and running costs,Tannery Yard Estates,34600
+2026-06-30,Insurance,Fleet policy,Fenwick Mutual,44600
+2026-06-30,Other,Sundry,Various,12100
+2026-06-30,"Payroll, office",Payroll run,Staff,87800
+2026-06-30,Tolls,Tolls and permits,Various,37500
+2026-06-30,Truck leases,"12 trucks, monthly payment",Quill Leasing,31200
+2026-06-30,Tyres,Tyres,Lomond Tyres,28600
+2026-06-30,Workshop,Services and repairs,Own workshop,67100
+2026-07-31,Depot,Rent and running costs,Tannery Yard Estates,36900
+2026-07-31,Insurance,Fleet policy,Fenwick Mutual,45500
+2026-07-31,Other,Sundry,Various,12100
+2026-07-31,"Payroll, office",Payroll run,Staff,88400
+2026-07-31,Tolls,Tolls and permits,Various,38500
+2026-07-31,Truck leases,"12 trucks, monthly payment",Quill Leasing,31200
+2026-07-31,Tyres,Tyres,Lomond Tyres,28900
+2026-07-31,Workshop,Services and repairs,Own workshop,31100
+2026-08-31,Depot,Rent and running costs,Tannery Yard Estates,35500
+2026-08-31,Insurance,Fleet policy,Fenwick Mutual,47400
+2026-08-31,Other,Sundry,Various,12300
+2026-08-31,"Payroll, office",Payroll run,Staff,86200
+2026-08-31,Tolls,Tolls and permits,Various,37000
+2026-08-31,Truck leases,"12 trucks, monthly payment",Quill Leasing,31200
+2026-08-31,Tyres,Tyres,Lomond Tyres,27900
+2026-08-31,Workshop,Services and repairs,Own workshop,30600
+2026-09-30,Depot,Rent and running costs,Tannery Yard Estates,35000
+2026-09-30,Insurance,Fleet policy,Fenwick Mutual,46800
+2026-09-30,Other,Sundry,Various,11500
+2026-09-30,"Payroll, office",Payroll run,Staff,87700
+2026-09-30,Tolls,Tolls and permits,Various,36100
+2026-09-30,Truck leases,"12 trucks, monthly payment",Quill Leasing,31200
+2026-09-30,Tyres,Tyres,Lomond Tyres,29800
+2026-09-30,Workshop,Services and repairs,Own workshop,30200
